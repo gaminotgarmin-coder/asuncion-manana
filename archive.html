@@ -6,49 +6,52 @@
 <title>아순시온의 아침 · 모아 보기</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
---bg:light-dark(#ffffff,#0e1530);--ink:light-dark(#141a2e,#eef0f8);--mute:light-dark(#4f566b,#a9b0c8);
---line:light-dark(#e3e5ee,#26305a);--blueD:light-dark(#1d3c8f,#132a6b);--blue:#1d3c8f;
---pink:light-dark(#c4366b,#f07aa4);--pinkBg:light-dark(#fcebf1,#2a1630);--panel:light-dark(#f4f6fb,#151e40);--yel:#f2b632}
+--bg:light-dark(#fff8ee,#1d1224);--card:light-dark(#ffffff,#2a1b35);--ink:light-dark(#2a1f1a,#f6eee6);--mute:light-dark(#6a5a50,#c9b9ad);
+--line:light-dark(#efdfcb,#43304f);--plum:light-dark(#4a1442,#2b0d28);--blue:#0f7b78;
+--pink:light-dark(#b82a65,#ff8fb5);--pinkBg:light-dark(#fdecd6,#2a1a30);--panel:light-dark(#fff0dc,#35233f);--yel:#f4b431;
+--shadow:light-dark(0 6px 22px rgba(120,60,20,.10),0 6px 22px rgba(0,0,0,.35))}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans KR",system-ui,sans-serif;word-break:keep-all;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "Noto Sans KR",system-ui,sans-serif;word-break:keep-all;overflow-x:clip}
 a{color:inherit}
 .pad{padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 .wrap{max-width:1040px;margin:0 auto}
-header{background:var(--blueD);color:#fff;padding-top:36px;padding-bottom:30px}
-header a.back{color:#d6ddf5;font-size:14px;text-decoration:none}
+header{background:radial-gradient(120% 160% at 85% 0,#b82a65 0,#7a1f5a 40%,var(--plum) 80%);color:#fff;padding-top:36px;padding-bottom:52px;position:relative}
+header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:24px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='24'%3E%3Cpath d='M0 0h30L15 24z' fill='%23f4b431'/%3E%3Cpath d='M30 0h30L45 24z' fill='%23e8663d'/%3E%3Cpath d='M60 0h30L75 24z' fill='%23fff8ee'/%3E%3Cpath d='M90 0h30L105 24z' fill='%234fd1c5'/%3E%3Cpath d='M120 0h30L135 24z' fill='%23ff8fb5'/%3E%3C/svg%3E") repeat-x}
+header a.back{color:#f3dcef;font-size:15px;text-decoration:none}
 header a.back:hover{text-decoration:underline}
-h1{font-family:"Gowun Batang",serif;font-size:clamp(32px,5vw,48px);line-height:1.1;margin:10px 0 8px;letter-spacing:-.02em}
-header p{margin:0;color:#e0e6f8}
-nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;gap:4px;overflow-x:auto}
-nav button{flex:none;font:inherit;font-weight:500;background:none;border:0;border-bottom:3px solid transparent;color:var(--mute);padding:14px 12px;cursor:pointer;min-height:48px}
-nav button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--pink)}
+h1{font-family:"Gowun Dodum","Noto Sans KR",sans-serif;font-weight:400;font-size:clamp(34px,5.5vw,54px);line-height:1.1;margin:12px 0 8px;letter-spacing:-.02em}
+header p{margin:0;color:#fff3e6}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:6px;overflow-x:auto;padding:8px 0}
+nav button{flex:none;font:inherit;font-weight:500;background:none;border:0;border-radius:999px;color:var(--mute);padding:0 18px;cursor:pointer;min-height:44px}
+nav button:hover{color:var(--ink)}
+nav button[aria-selected=true]{color:#fff;background:var(--pink)}
 nav button:focus-visible,.chip:focus-visible,input:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
-main{padding-top:28px;padding-bottom:60px}
+main{padding-top:30px;padding-bottom:70px}
 .tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:20px}
-input[type=search]{font:inherit;flex:1 1 240px;min-height:44px;padding:0 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+input[type=search]{font:inherit;flex:1 1 240px;min-height:48px;padding:0 18px;border:1.5px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
-.chip{font:inherit;font-size:14px;min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.chip{font:inherit;font-size:14px;min-height:40px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
 .chip[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
 .chip small{opacity:.75;margin-left:4px}
-.issue{display:grid;grid-template-columns:9em minmax(0,1fr);gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
-.issue .d{font-family:"Gowun Batang",serif;font-weight:700;font-size:18px}
+.issue{display:grid;grid-template-columns:9em minmax(0,1fr);gap:20px;padding:20px 24px;margin-bottom:14px;background:var(--card);border-radius:18px;box-shadow:var(--shadow)}
+.issue .d{font-family:"Gowun Dodum","Noto Sans KR",sans-serif;font-size:19px}
 .issue .n{font-size:13px;color:var(--mute)}
-.issue h3{font-family:"Gowun Batang",serif;font-size:21px;line-height:1.3;margin:0 0 6px}
+.issue h3{font-family:"Gowun Dodum","Noto Sans KR",sans-serif;font-weight:400;font-size:22px;line-height:1.35;margin:0 0 6px}
 .issue h3 a{text-decoration:none}.issue h3 a:hover{text-decoration:underline}
 .issue ul{margin:6px 0 0;padding-left:1.1em;color:var(--mute);font-size:15px}
 .meta{font-size:13px;color:var(--mute)}
-.tag{font-size:13px;font-weight:700;color:var(--pink);margin-right:6px}
-.item{padding:16px 0;border-bottom:1px solid var(--line)}
-.item h4{margin:2px 0 6px;font-size:17px;line-height:1.4}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--pink);background:color-mix(in srgb,var(--pink) 12%,transparent);padding:2px 12px;border-radius:999px;margin-right:6px;line-height:1.7}
+.item{padding:16px 22px;margin-bottom:12px;background:var(--card);border-radius:16px;box-shadow:var(--shadow)}
+.item h4{margin:4px 0 6px;font-size:17px;line-height:1.45}
 .item p{margin:0 0 6px;font-size:15px}
 .item details summary{cursor:pointer;font-size:14px;color:var(--mute)}
-.theme{margin:26px 0 8px;font-family:"Gowun Batang",serif;font-size:22px}
-.ph{background:var(--pinkBg);border-radius:10px;padding:14px 16px;margin-bottom:10px}
-.ph .es{font-family:"Gowun Batang",serif;font-weight:700;font-size:18px;margin:0 0 4px}
+.theme{margin:30px 0 10px;font-family:"Gowun Dodum","Noto Sans KR",sans-serif;font-weight:400;font-size:24px}
+.ph{background:var(--pinkBg);border-radius:16px;padding:14px 18px;margin-bottom:10px}
+.ph .es{font-family:"Gowun Dodum","Noto Sans KR",sans-serif;font-size:19px;margin:0 0 4px}
 .ph p{margin:0;font-size:15px}
 .empty{color:var(--mute);padding:20px 0}
 @media(max-width:600px){.issue{grid-template-columns:minmax(0,1fr);gap:4px}}
@@ -58,7 +61,7 @@ input[type=search]{font:inherit;flex:1 1 240px;min-height:44px;padding:0 14px;bo
 <header class="pad"><div class="wrap">
   <a class="back" href="index.html">← 오늘 호로 돌아가기</a>
   <h1>지난 호·모아 보기</h1>
-  <p id="sum">KOICA 파라과이 사무소 아침 브리핑 기록</p>
+  <p id="sum">파라과이 개발협력 아침 브리핑 기록</p>
 </div></header>
 <nav class="pad" aria-label="보기 방식"><div class="wrap" role="tablist">
   <button role="tab" data-v="issues" aria-selected="true">날짜별</button>

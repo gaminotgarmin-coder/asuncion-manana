@@ -6,119 +6,129 @@
 <title>아순시온의 아침</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE everyday briefing: a morning paper for one reader, calm, practical, warm
-   IDEA a Paraguayan ñandutí lace medallion pinned to the masthead of a local morning bulletin
-   PICTURE large hand-built ñandutí wheel, bright threads on deep Paraguay blue, cropped at the edge
-   COLOUR ground white / night ink-blue; dominant Paraguay blue #1d3c8f; support lapacho pink #d9467c; accent tajy yellow #f2b632; yerba green only for correct answers
-   TYPE Gowun Batang (headlines, Spanish lines) + Noto Sans KR (text)
-   LAYOUT blue masthead band with title left and medallion bleeding off right; on phone medallion above title. Then news, pink phrase band, blue quiz band */
+/* VOICE a warm, friendly morning note for one reader: sunny, lively, easy on the eyes. Not a newspaper.
+   IDEA Paraguayan ñandutí lace medallion over a sunset sky, with a papel-picado bunting edge
+   COLOUR ground warm cream / dark aubergine; plum #4a1442 masthead, lapacho magenta #c8326e, terracotta #e8663d, marigold #f4b431, teal #0f7b78 for the quiz
+   TYPE Gowun Dodum (soft rounded headlines and Spanish lines) + Noto Sans KR (text)
+   LAYOUT plum masthead with medallion bleeding off right and bunting at the bottom; rounded white cards on cream; sand phrase band; teal quiz band */
 :root{color-scheme:light dark;
---bg:light-dark(#ffffff,#0e1530);
---ink:light-dark(#141a2e,#eef0f8);
---mute:light-dark(#4f566b,#a9b0c8);
---line:light-dark(#e3e5ee,#26305a);
---blue:#1d3c8f;--blueD:light-dark(#1d3c8f,#132a6b);
---pink:light-dark(#c4366b,#f07aa4);
---pinkBg:light-dark(#fcebf1,#2a1630);
---panel:light-dark(#f4f6fb,#151e40);
---yel:#f2b632;
---green:light-dark(#2f7a2a,#8ad37f);
---red:light-dark(#b3261e,#ff8a80)}
+--bg:light-dark(#fff8ee,#1d1224);
+--card:light-dark(#ffffff,#2a1b35);
+--ink:light-dark(#2a1f1a,#f6eee6);
+--mute:light-dark(#6a5a50,#c9b9ad);
+--line:light-dark(#efdfcb,#43304f);
+--plum:light-dark(#4a1442,#2b0d28);
+--blue:#0f7b78;
+--pink:light-dark(#b82a65,#ff8fb5);
+--pinkBg:light-dark(#fdecd6,#2a1a30);
+--terra:light-dark(#d4502f,#ff9a78);
+--panel:light-dark(#fff0dc,#35233f);
+--yel:#f4b431;
+--green:light-dark(#1f7a3a,#8ad37f);
+--red:light-dark(#b3261e,#ff8a80);
+--shadow:light-dark(0 6px 22px rgba(120,60,20,.10),0 6px 22px rgba(0,0,0,.35))}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:64px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
 a{color:inherit}
-.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
-.wrap{max-width:1120px;margin:0 auto}
-.serif{font-family:"Gowun Batang",Georgia,serif}
-.mast{background:var(--blueD);color:#fff;position:relative;overflow:hidden;padding-bottom:28px}
+.band{padding-block:clamp(36px,5vw,68px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1080px;margin:0 auto}
+.serif{font-family:"Gowun Dodum","Noto Sans KR",sans-serif}
+.mast{background:radial-gradient(120% 140% at 85% 20%,#b82a65 0,#7a1f5a 38%,var(--plum) 75%);color:#fff;position:relative;overflow:hidden;padding-bottom:64px}
+.mast::after{content:"";position:absolute;left:0;right:0;bottom:0;height:24px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='24'%3E%3Cpath d='M0 0h30L15 24z' fill='%23f4b431'/%3E%3Cpath d='M30 0h30L45 24z' fill='%23e8663d'/%3E%3Cpath d='M60 0h30L75 24z' fill='%23fff8ee'/%3E%3Cpath d='M90 0h30L105 24z' fill='%234fd1c5'/%3E%3Cpath d='M120 0h30L135 24z' fill='%23ff8fb5'/%3E%3C/svg%3E") repeat-x;opacity:.95}
 .mast .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:24px;align-items:center;min-height:340px}
-.mast h1{font-family:"Gowun Batang",serif;font-weight:700;font-size:clamp(38px,6vw,60px);line-height:1.05;letter-spacing:-.02em;margin:10px 0 14px;text-wrap:balance}
-.mast .date{font-size:15px;color:#d6ddf5}
-.mast .sub{font-size:17px;color:#e8ecfa;max-width:30em;margin:0}
-.mast .note{margin-top:18px;font-size:14px;color:#c9d2f0;max-width:34em}
+.mast h1{font-family:"Gowun Dodum","Noto Sans KR",sans-serif;font-weight:400;font-size:clamp(42px,7vw,72px);line-height:1.05;letter-spacing:-.02em;margin:12px 0 16px;text-wrap:balance}
+.mast .date{display:inline-block;font-size:14px;color:#2a1f1a;background:var(--yel);padding:4px 14px;border-radius:999px;font-weight:700}
+.mast .sub{font-size:19px;color:#fff3e6;max-width:28em;margin:0}
+.mast .note{margin-top:18px;font-size:15px;color:#f3dcef;max-width:34em}
 .medal{position:relative;height:340px;margin-right:calc(-1 * max(5vw,16px))}
 .medal svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 #wheel{transform-origin:50% 50%;animation:spin 2.4s cubic-bezier(.2,.7,.2,1) both}
 @keyframes spin{from{transform:rotate(-24deg) scale(.94);opacity:.2}to{transform:none;opacity:1}}
-@media(prefers-reduced-motion:reduce){#wheel{animation:none}}
-nav.links{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
-nav.links .wrap{display:flex;gap:4px;overflow-x:auto;padding:0 max(5vw,16px);max-width:none}
-nav.links a{flex:none;text-decoration:none;padding:14px 12px;font-weight:500;color:var(--mute);border-bottom:3px solid transparent}
-nav.links a:hover,nav.links a:focus-visible{color:var(--ink);border-bottom-color:var(--pink);outline:none}
-nav.links .streak{margin-left:auto;align-self:center;font-size:14px;color:var(--mute);white-space:nowrap;padding-left:12px}
-h2{font-family:"Gowun Batang",serif;font-size:clamp(28px,3.6vw,38px);line-height:1.1;letter-spacing:-.02em;margin:0 0 6px}
-.lede{color:var(--mute);margin:0 0 26px;max-width:42em}
-.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--pink);margin-right:8px}
+@media(prefers-reduced-motion:reduce){#wheel{animation:none}html{scroll-behavior:auto}}
+nav.links{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.links .wrap{display:flex;gap:6px;overflow-x:auto;padding:8px max(5vw,16px);max-width:none;align-items:center}
+nav.links a{flex:none;text-decoration:none;padding:8px 16px;font-weight:500;color:var(--mute);border-radius:999px}
+nav.links a:hover,nav.links a:focus-visible{color:#fff;background:var(--pink);outline:none}
+nav.links .streak{margin-left:auto;font-size:14px;color:var(--terra);font-weight:700;white-space:nowrap;padding-left:12px}
+h2{font-family:"Gowun Dodum","Noto Sans KR",sans-serif;font-weight:400;font-size:clamp(30px,4vw,42px);line-height:1.15;letter-spacing:-.02em;margin:0 0 10px}
+h2::after{content:"";display:block;width:64px;height:8px;margin-top:12px;border-radius:9px;background:radial-gradient(circle,var(--terra) 3px,transparent 3.5px) 0 50%/16px 8px repeat-x}
+.lede{color:var(--mute);margin:0 0 28px;max-width:42em}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--pink);background:color-mix(in srgb,var(--pink) 12%,transparent);padding:2px 12px;border-radius:999px;margin-right:8px;line-height:1.7}
 .when{font-size:13px;color:var(--mute);white-space:nowrap}
-.lead{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;padding-bottom:28px;border-bottom:1px solid var(--line)}
-.lead h3{font-family:"Gowun Batang",serif;font-size:clamp(24px,2.8vw,30px);line-height:1.2;margin:6px 0 12px;text-wrap:balance}
+.lead{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;padding:clamp(20px,3vw,34px);background:var(--card);border-radius:24px;box-shadow:var(--shadow);border-top:6px solid var(--terra);margin-bottom:22px}
+.lead h3{font-family:"Gowun Dodum","Noto Sans KR",sans-serif;font-weight:400;font-size:clamp(25px,3vw,32px);line-height:1.3;margin:10px 0 14px;text-wrap:balance}
 .lead p{margin:0 0 12px}
-.memo{background:var(--panel);border-radius:10px;padding:18px 20px;align-self:start}
-.memo b{display:block;font-size:14px;margin-bottom:6px;color:var(--pink)}
+.memo{background:var(--panel);border-radius:18px;padding:20px 22px;align-self:start}
+.memo b{display:block;font-size:14px;margin-bottom:6px;color:var(--terra)}
 .src{font-size:14px;color:var(--mute)}
 .src a{color:var(--mute);text-underline-offset:3px}
-.briefs{list-style:none;margin:0;padding:0}
-.briefs li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
-.briefs h4{margin:0 0 6px;font-size:18px;line-height:1.35}
+.briefs{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.briefs li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:20px;padding:20px 24px;background:var(--card);border-radius:18px;box-shadow:var(--shadow)}
+.briefs h4{margin:0 0 6px;font-size:18px;line-height:1.45}
 .briefs p{margin:0 0 6px}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:34px}
-.two h3{font-size:19px;margin:0 0 12px}
-.ctx{padding:14px 0;border-top:1px solid var(--line)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:40px}
+.two h3{font-family:"Gowun Dodum","Noto Sans KR",sans-serif;font-weight:400;font-size:22px;margin:0 0 12px}
+.ctx{padding:16px 20px;margin-bottom:12px;background:var(--card);border-radius:16px;border-left:5px solid var(--yel)}
+#watch .ctx{border-left-color:var(--blue)}
 .ctx b{display:block;margin-bottom:4px}
 .ctx p{margin:0 0 4px;font-size:15px}
 .phr{background:var(--pinkBg)}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:16px}
-.card{background:var(--bg);border-radius:12px;padding:20px 20px 16px;border:1px solid color-mix(in srgb,var(--pink) 18%,transparent);display:flex;flex-direction:column}
-.card .es{font-family:"Gowun Batang",serif;font-size:22px;line-height:1.35;margin:4px 0 8px;font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:18px}
+.card{background:var(--card);border-radius:20px;padding:22px 22px 18px;box-shadow:var(--shadow);display:flex;flex-direction:column;border-top:5px solid var(--yel)}
+.card:nth-child(3n+2){border-top-color:var(--pink)}
+.card:nth-child(3n){border-top-color:var(--blue)}
+.card .es{font-family:"Gowun Dodum","Noto Sans KR",sans-serif;font-size:23px;line-height:1.4;margin:6px 0 8px}
 .card .en{margin:0 0 4px;font-size:15px}
 .card .ko{margin:0 0 10px;color:var(--mute);font-size:15px}
 .card .tip{font-size:14px;margin:auto 0 12px;padding-top:10px;border-top:1px dashed var(--line)}
 .row{display:flex;gap:8px;flex-wrap:wrap}
-button{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
-button:hover{border-color:var(--pink)}
+button{font:inherit;font-size:15px;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;transition:transform .12s,border-color .12s}
+button:hover{border-color:var(--pink);transform:translateY(-1px)}
 button:focus-visible,input:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
-button.pri{background:var(--blue);border-color:var(--blue);color:#fff}
-button.pri:hover{background:#163071}
-.gua{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center;margin-top:24px;background:var(--bg);border-radius:12px;padding:20px}
-.gua .w{font-family:"Gowun Batang",serif;font-size:30px;font-weight:700;color:var(--green);white-space:nowrap}
+button.pri{background:var(--pink);border-color:var(--pink);color:#fff}
+button.pri:hover{filter:brightness(1.08)}
+.gua{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center;margin-top:26px;background:var(--card);border-radius:20px;padding:22px 26px;box-shadow:var(--shadow);border-left:6px solid var(--green)}
+.gua .w{font-family:"Gowun Dodum","Noto Sans KR",sans-serif;font-size:34px;color:var(--green);white-space:nowrap}
 .gua p{margin:0 0 4px}
-.speak{margin-top:28px}
-.speak h3{font-size:19px;margin:0 0 4px}
-.sp{background:var(--bg);border-radius:12px;padding:16px 20px;margin-top:12px}
+.speak{margin-top:36px}
+.speak h3{font-family:"Gowun Dodum","Noto Sans KR",sans-serif;font-weight:400;font-size:24px;margin:0 0 4px}
+.sp{background:var(--card);border-radius:18px;padding:18px 22px;margin-top:12px;box-shadow:var(--shadow)}
 .sp .q{font-weight:500;margin:0 0 10px}
 .sp .a{display:none;margin-top:12px}
 .sp.open .a{display:block}
-.sp .a .es{font-family:"Gowun Batang",serif;font-size:20px;font-weight:700;margin:0 0 2px}
-.quiz{background:var(--blueD);color:#fff}
+.sp .a .es{font-family:"Gowun Dodum","Noto Sans KR",sans-serif;font-size:21px;margin:0 0 2px}
+.quiz{background:linear-gradient(160deg,#0b5f5c,#0f7b78);color:#fff}
 .quiz h2{color:#fff}
-.quiz .lede{color:#d6ddf5}
-.qbox{background:var(--bg);color:var(--ink);border-radius:14px;padding:clamp(18px,3vw,32px);max-width:760px}
-.bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden;margin:4px 0 18px}
-.bar i{display:block;height:100%;background:var(--pink);transition:width .3s}
+.quiz h2::after{background:radial-gradient(circle,var(--yel) 3px,transparent 3.5px) 0 50%/16px 8px repeat-x}
+.quiz .lede{color:#d4f1ee}
+.qbox{background:var(--card);color:var(--ink);border-radius:24px;padding:clamp(20px,3vw,34px);max-width:760px;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.bar{height:10px;background:var(--line);border-radius:9px;overflow:hidden;margin:6px 0 20px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--yel),var(--pink));border-radius:9px;transition:width .3s}
 .qtype{font-size:14px;color:var(--mute)}
-.qtext{font-family:"Gowun Batang",serif;font-size:clamp(20px,2.6vw,24px);font-weight:700;line-height:1.4;margin:6px 0 18px}
+.qtext{font-family:"Gowun Dodum","Noto Sans KR",sans-serif;font-size:clamp(21px,2.8vw,26px);line-height:1.45;margin:6px 0 18px}
 .opts{display:grid;gap:10px}
-.opts button{border-radius:10px;text-align:left;padding:10px 16px;height:auto;line-height:1.45}
-.opts button.ok{border-color:var(--green);background:color-mix(in srgb,var(--green) 12%,var(--bg))}
-.opts button.no{border-color:var(--red);background:color-mix(in srgb,var(--red) 10%,var(--bg))}
-input[type=text]{font:inherit;font-size:16px;width:100%;min-height:48px;padding:0 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+.opts button{border-radius:14px;text-align:left;padding:12px 18px;height:auto;line-height:1.5}
+.opts button.ok{border-color:var(--green);background:color-mix(in srgb,var(--green) 14%,var(--card))}
+.opts button.no{border-color:var(--red);background:color-mix(in srgb,var(--red) 10%,var(--card))}
+input[type=text]{font:inherit;font-size:16px;width:100%;min-height:50px;padding:0 16px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
 .fb{min-height:1.6em;margin:14px 0;font-weight:500}
 .fb.ok{color:var(--green)}.fb.no{color:var(--red)}
 .hist{display:flex;gap:6px;align-items:flex-end;height:48px;margin:10px 0}
-.hist span{flex:1;max-width:28px;background:var(--pink);border-radius:4px 4px 0 0}
+.hist span{flex:1;max-width:28px;background:var(--pink);border-radius:6px 6px 0 0}
 .wrong{margin:12px 0 0;padding-left:1.2em}
 .wrong li{margin-bottom:6px}
-footer{font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+footer{font-size:14px;color:var(--mute);background:var(--panel)}
 @media(max-width:760px){.lead,.two{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){
+body{font-size:16.5px}
 .mast .wrap{grid-template-columns:minmax(0,1fr);min-height:0;gap:0}
 .medal{order:-1;height:220px;margin:0 calc(-1 * max(5vw,16px)) 0}
-.briefs li{grid-template-columns:minmax(0,1fr);gap:4px}
+.briefs li{grid-template-columns:minmax(0,1fr);gap:4px;padding:18px}
 .gua{grid-template-columns:minmax(0,1fr);gap:6px}}
 </style>
 </head>
@@ -211,7 +221,7 @@ const srcLink = s => s ? '<a href="' + esc(s.url) + '" target="_blank" rel="noop
 const drawNandu = () => {
   const s = $('nandu'); const W = s.clientWidth, H = s.clientHeight; if(!W) return;
   const R = Math.min(H * 0.62, W * 0.72), cx = W - R * 0.55, cy = H / 2;
-  const cols = ['#ffffff', '#f07aa4', '#f2b632', '#8ad37f', '#9fc2ff'];
+  const cols = ['#ffffff', '#f07aa4', '#f2b632', '#4fd1c5', '#ffd3a6'];
   let g = '';
   const rings = [0.18, 0.34, 0.52, 0.72, 0.9];
   rings.forEach((r, i) => { g += '<circle cx="0" cy="0" r="' + (R*r) + '" fill="none" stroke="' + (i%2 ? 'rgba(255,255,255,.55)' : 'rgba(255,255,255,.85)') + '" stroke-width="' + (i===4 ? 2 : 1.2) + '"/>'; });
