@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>아순시온의 아침</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday briefing: a morning paper for one reader, calm, practical, warm
+   IDEA a Paraguayan ñandutí lace medallion pinned to the masthead of a local morning bulletin
+   PICTURE large hand-built ñandutí wheel, bright threads on deep Paraguay blue, cropped at the edge
+   COLOUR ground white / night ink-blue; dominant Paraguay blue #1d3c8f; support lapacho pink #d9467c; accent tajy yellow #f2b632; yerba green only for correct answers
+   TYPE Gowun Batang (headlines, Spanish lines) + Noto Sans KR (text)
+   LAYOUT blue masthead band with title left and medallion bleeding off right; on phone medallion above title. Then news, pink phrase band, blue quiz band */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0e1530);
+--ink:light-dark(#141a2e,#eef0f8);
+--mute:light-dark(#4f566b,#a9b0c8);
+--line:light-dark(#e3e5ee,#26305a);
+--blue:#1d3c8f;--blueD:light-dark(#1d3c8f,#132a6b);
+--pink:light-dark(#c4366b,#f07aa4);
+--pinkBg:light-dark(#fcebf1,#2a1630);
+--panel:light-dark(#f4f6fb,#151e40);
+--yel:#f2b632;
+--green:light-dark(#2f7a2a,#8ad37f);
+--red:light-dark(#b3261e,#ff8a80)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1120px;margin:0 auto}
+.serif{font-family:"Gowun Batang",Georgia,serif}
+.mast{background:var(--blueD);color:#fff;position:relative;overflow:hidden;padding-bottom:28px}
+.mast .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:24px;align-items:center;min-height:340px}
+.mast h1{font-family:"Gowun Batang",serif;font-weight:700;font-size:clamp(38px,6vw,60px);line-height:1.05;letter-spacing:-.02em;margin:10px 0 14px;text-wrap:balance}
+.mast .date{font-size:15px;color:#d6ddf5}
+.mast .sub{font-size:17px;color:#e8ecfa;max-width:30em;margin:0}
+.mast .note{margin-top:18px;font-size:14px;color:#c9d2f0;max-width:34em}
+.medal{position:relative;height:340px;margin-right:calc(-1 * max(5vw,16px))}
+.medal svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+#wheel{transform-origin:50% 50%;animation:spin 2.4s cubic-bezier(.2,.7,.2,1) both}
+@keyframes spin{from{transform:rotate(-24deg) scale(.94);opacity:.2}to{transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){#wheel{animation:none}}
+nav.links{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.links .wrap{display:flex;gap:4px;overflow-x:auto;padding:0 max(5vw,16px);max-width:none}
+nav.links a{flex:none;text-decoration:none;padding:14px 12px;font-weight:500;color:var(--mute);border-bottom:3px solid transparent}
+nav.links a:hover,nav.links a:focus-visible{color:var(--ink);border-bottom-color:var(--pink);outline:none}
+nav.links .streak{margin-left:auto;align-self:center;font-size:14px;color:var(--mute);white-space:nowrap;padding-left:12px}
+h2{font-family:"Gowun Batang",serif;font-size:clamp(28px,3.6vw,38px);line-height:1.1;letter-spacing:-.02em;margin:0 0 6px}
+.lede{color:var(--mute);margin:0 0 26px;max-width:42em}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--pink);margin-right:8px}
+.when{font-size:13px;color:var(--mute);white-space:nowrap}
+.lead{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;padding-bottom:28px;border-bottom:1px solid var(--line)}
+.lead h3{font-family:"Gowun Batang",serif;font-size:clamp(24px,2.8vw,30px);line-height:1.2;margin:6px 0 12px;text-wrap:balance}
+.lead p{margin:0 0 12px}
+.memo{background:var(--panel);border-radius:10px;padding:18px 20px;align-self:start}
+.memo b{display:block;font-size:14px;margin-bottom:6px;color:var(--pink)}
+.src{font-size:14px;color:var(--mute)}
+.src a{color:var(--mute);text-underline-offset:3px}
+.briefs{list-style:none;margin:0;padding:0}
+.briefs li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
+.briefs h4{margin:0 0 6px;font-size:18px;line-height:1.35}
+.briefs p{margin:0 0 6px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:34px}
+.two h3{font-size:19px;margin:0 0 12px}
+.ctx{padding:14px 0;border-top:1px solid var(--line)}
+.ctx b{display:block;margin-bottom:4px}
+.ctx p{margin:0 0 4px;font-size:15px}
+.phr{background:var(--pinkBg)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:16px}
+.card{background:var(--bg);border-radius:12px;padding:20px 20px 16px;border:1px solid color-mix(in srgb,var(--pink) 18%,transparent);display:flex;flex-direction:column}
+.card .es{font-family:"Gowun Batang",serif;font-size:22px;line-height:1.35;margin:4px 0 8px;font-weight:700}
+.card .en{margin:0 0 4px;font-size:15px}
+.card .ko{margin:0 0 10px;color:var(--mute);font-size:15px}
+.card .tip{font-size:14px;margin:auto 0 12px;padding-top:10px;border-top:1px dashed var(--line)}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+button{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--pink)}
+button:focus-visible,input:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+button.pri{background:var(--blue);border-color:var(--blue);color:#fff}
+button.pri:hover{background:#163071}
+.gua{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center;margin-top:24px;background:var(--bg);border-radius:12px;padding:20px}
+.gua .w{font-family:"Gowun Batang",serif;font-size:30px;font-weight:700;color:var(--green);white-space:nowrap}
+.gua p{margin:0 0 4px}
+.speak{margin-top:28px}
+.speak h3{font-size:19px;margin:0 0 4px}
+.sp{background:var(--bg);border-radius:12px;padding:16px 20px;margin-top:12px}
+.sp .q{font-weight:500;margin:0 0 10px}
+.sp .a{display:none;margin-top:12px}
+.sp.open .a{display:block}
+.sp .a .es{font-family:"Gowun Batang",serif;font-size:20px;font-weight:700;margin:0 0 2px}
+.quiz{background:var(--blueD);color:#fff}
+.quiz h2{color:#fff}
+.quiz .lede{color:#d6ddf5}
+.qbox{background:var(--bg);color:var(--ink);border-radius:14px;padding:clamp(18px,3vw,32px);max-width:760px}
+.bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden;margin:4px 0 18px}
+.bar i{display:block;height:100%;background:var(--pink);transition:width .3s}
+.qtype{font-size:14px;color:var(--mute)}
+.qtext{font-family:"Gowun Batang",serif;font-size:clamp(20px,2.6vw,24px);font-weight:700;line-height:1.4;margin:6px 0 18px}
+.opts{display:grid;gap:10px}
+.opts button{border-radius:10px;text-align:left;padding:10px 16px;height:auto;line-height:1.45}
+.opts button.ok{border-color:var(--green);background:color-mix(in srgb,var(--green) 12%,var(--bg))}
+.opts button.no{border-color:var(--red);background:color-mix(in srgb,var(--red) 10%,var(--bg))}
+input[type=text]{font:inherit;font-size:16px;width:100%;min-height:48px;padding:0 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+.fb{min-height:1.6em;margin:14px 0;font-weight:500}
+.fb.ok{color:var(--green)}.fb.no{color:var(--red)}
+.hist{display:flex;gap:6px;align-items:flex-end;height:48px;margin:10px 0}
+.hist span{flex:1;max-width:28px;background:var(--pink);border-radius:4px 4px 0 0}
+.wrong{margin:12px 0 0;padding-left:1.2em}
+.wrong li{margin-bottom:6px}
+footer{font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+@media(max-width:760px){.lead,.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){
+.mast .wrap{grid-template-columns:minmax(0,1fr);min-height:0;gap:0}
+.medal{order:-1;height:220px;margin:0 calc(-1 * max(5vw,16px)) 0}
+.briefs li{grid-template-columns:minmax(0,1fr);gap:4px}
+.gua{grid-template-columns:minmax(0,1fr);gap:6px}}
+</style>
+</head>
+<body>
+<header class="mast band">
+  <div class="wrap">
+    <div>
+      <div class="date" id="dateLine">파라과이 개발협력 아침 브리핑</div>
+      <h1>아순시온의 아침</h1>
+      <p class="sub">파라과이와 한국, KOICA 소식에 오늘 바로 쓸 스페인어 한 줌.</p>
+      <p class="note" id="note"></p>
+    </div>
+    <div class="medal" aria-hidden="true"><svg id="nandu"></svg></div>
+  </div>
+</header>
+
+<nav class="links" aria-label="섹션">
+  <div class="wrap">
+    <a href="#news">오늘의 소식</a>
+    <a href="#phrases">오늘의 표현</a>
+    <a href="#speak">말하기 연습</a>
+    <a href="#quiz">셀프 테스트</a>
+    <a href="archive.html">지난 호·모아 보기</a>
+    <span class="streak" id="streak"></span>
+  </div>
+</nav>
+
+<main>
+<section class="band" id="news">
+  <div class="wrap">
+    <h2>오늘의 소식</h2>
+    <p class="lede">기사 요약은 원문을 읽고 새로 쓴 것입니다. 날짜는 기사 기준이에요.</p>
+    <article class="lead" id="lead"></article>
+    <ul class="briefs" id="briefs"></ul>
+    <div class="two">
+      <div><h3>알고 가면 좋은 배경</h3><div id="ctx"></div></div>
+      <div><h3>계속 지켜볼 일</h3><div id="watch"></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band phr" id="phrases">
+  <div class="wrap">
+    <h2 id="theme">오늘의 표현</h2>
+    <p class="lede" id="pintro"></p>
+    <div class="cards" id="cards"></div>
+    <div class="gua" id="gua"></div>
+    <div class="speak" id="speak">
+      <h3>말하기 연습</h3>
+      <p class="lede" style="margin:0">상황을 읽고 소리 내어 먼저 말해 본 뒤 정답을 열어 보세요. 듣기 버튼으로 따라 읽기까지 하면 좋습니다.</p>
+      <div id="sps"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band quiz" id="quiz">
+  <div class="wrap">
+    <h2>셀프 테스트</h2>
+    <p class="lede">오늘 표현과 지난 표현에서 10문제. 틀린 문장은 이 기기에 기억해 두었다가 다음에 다시 나옵니다.</p>
+    <div class="qbox" id="qbox" aria-live="polite"></div>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <p id="upd"></p>
+    <p>매일 아침 새 호로 갱신됩니다. 발음 듣기는 기기에 설치된 스페인어 음성을 씁니다. 학습 기록은 지금 쓰는 브라우저에만 저장됩니다.</p>
+  </div>
+</footer>
+
+<script>
+(function(){var m=location.search.match(/[?&]d=(\d{4}-\d{2}-\d{2})/);
+document.write('<script src="'+(m?'editions/'+m[1]+'.js':'edition.js')+'"><\/script>');})();
+</script>
+<script>
+{
+const E = window.EDITION || {};
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store = {
+  get(k, d){ try { const v = localStorage.getItem('manana:' + k); return v ? JSON.parse(v) : d; } catch(e){ return d; } },
+  set(k, v){ try { localStorage.setItem('manana:' + k, JSON.stringify(v)); } catch(e){} }
+};
+const days = ['일','월','화','수','목','금','토'];
+const fmtDate = s => { if(!s) return ''; const p = s.split('-').map(Number); if(p.length < 3) return p[0] + '년 ' + p[1] + '월'; const d = new Date(p[0], p[1]-1, p[2]); return p[1] + '월 ' + p[2] + '일(' + days[d.getDay()] + ')'; };
+const srcLink = s => s ? '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.name) + '</a>' : '';
+
+/* ñandutí medallion */
+const drawNandu = () => {
+  const s = $('nandu'); const W = s.clientWidth, H = s.clientHeight; if(!W) return;
+  const R = Math.min(H * 0.62, W * 0.72), cx = W - R * 0.55, cy = H / 2;
+  const cols = ['#ffffff', '#f07aa4', '#f2b632', '#8ad37f', '#9fc2ff'];
+  let g = '';
+  const rings = [0.18, 0.34, 0.52, 0.72, 0.9];
+  rings.forEach((r, i) => { g += '<circle cx="0" cy="0" r="' + (R*r) + '" fill="none" stroke="' + (i%2 ? 'rgba(255,255,255,.55)' : 'rgba(255,255,255,.85)') + '" stroke-width="' + (i===4 ? 2 : 1.2) + '"/>'; });
+  const N = 32;
+  for(let k = 0; k < N; k++){ const a = k / N * Math.PI * 2; g += '<line x1="' + (Math.cos(a)*R*.18) + '" y1="' + (Math.sin(a)*R*.18) + '" x2="' + (Math.cos(a)*R) + '" y2="' + (Math.sin(a)*R) + '" stroke="rgba(255,255,255,.45)" stroke-width="1"/>'; }
+  const petal = (r, len, w, col, n, off) => { let o = ''; for(let k = 0; k < n; k++){ const a = (k + off) / n * 360; o += '<ellipse cx="0" cy="' + (-r) + '" rx="' + w + '" ry="' + len + '" fill="' + col + '" transform="rotate(' + a + ')"/>'; } return o; };
+  g += petal(R*.09, R*.075, R*.03, cols[1], 8, 0);
+  g += '<circle r="' + (R*.045) + '" fill="' + cols[2] + '"/>';
+  g += petal(R*.26, R*.07, R*.022, cols[0], 16, .5);
+  g += petal(R*.43, R*.08, R*.026, cols[2], 16, 0);
+  g += petal(R*.43, R*.05, R*.014, cols[1], 16, .5);
+  g += petal(R*.62, R*.085, R*.03, cols[3], 32, .25);
+  g += petal(R*.81, R*.075, R*.024, cols[1], 32, .75);
+  g += petal(R*.81, R*.05, R*.014, cols[4], 32, .25);
+  for(let k = 0; k < 64; k++){ const a = k / 64 * Math.PI * 2, r1 = R*.9, r2 = R*.97; g += '<path d="M' + (Math.cos(a)*r1) + ' ' + (Math.sin(a)*r1) + ' Q' + (Math.cos(a + .049)*r2*1.03) + ' ' + (Math.sin(a + .049)*r2*1.03) + ' ' + (Math.cos(a + .098)*r1) + ' ' + (Math.sin(a + .098)*r1) + '" fill="none" stroke="#fff" stroke-width="1.4"/>'; }
+  for(let k = 0; k < 16; k++){ const a = k / 16 * Math.PI * 2; g += '<circle cx="' + (Math.cos(a)*R*.52) + '" cy="' + (Math.sin(a)*R*.52) + '" r="' + (R*.016) + '" fill="#fff"/>'; }
+  s.innerHTML = '<g transform="translate(' + cx + ' ' + cy + ')"><g id="wheel">' + g + '</g></g>';
+};
+const roN = new ResizeObserver(drawNandu); roN.observe($('nandu'));
+
+/* header */
+if(E.date){ const p = E.date.split('-').map(Number); const d = new Date(p[0], p[1]-1, p[2]); $('dateLine').textContent = p[0] + '년 ' + p[1] + '월 ' + p[2] + '일 ' + days[d.getDay()] + '요일, 제' + (E.issue || 1) + '호'; }
+$('note').textContent = E.note || '';
+$('upd').textContent = E.updated ? '이번 호 갱신: ' + E.updated : '';
+
+/* news */
+const L = E.lead;
+if(L){ $('lead').innerHTML = '<div><span class="tag">' + esc(L.tag) + '</span><span class="when">' + esc(fmtDate(L.date)) + '</span><h3>' + esc(L.title) + '</h3><p>' + esc(L.summary) + '</p><div class="src">출처 ' + (L.sources || []).map(srcLink).join(', ') + '</div></div>' + (L.memo ? '<aside class="memo"><b>부소장 메모</b>' + esc(L.memo) + '</aside>' : ''); }
+$('briefs').innerHTML = (E.briefs || []).map(b => '<li><div><span class="tag">' + esc(b.tag) + '</span><br><span class="when">' + esc(fmtDate(b.date)) + '</span></div><div><h4>' + esc(b.title) + '</h4><p>' + esc(b.summary) + '</p><div class="src">' + srcLink(b.source) + '</div></div></li>').join('');
+const blk = x => '<div class="ctx"><b>' + esc(x.title) + '</b><p>' + esc(x.text) + '</p><div class="src">' + srcLink(x.source) + '</div></div>';
+$('ctx').innerHTML = (E.context || []).map(blk).join('');
+$('watch').innerHTML = (E.watch || []).map(blk).join('');
+
+/* speech */
+const synth = window.speechSynthesis;
+let voice = null;
+const pickVoice = () => { try { const vs = synth.getVoices(); voice = vs.find(v => /es[-_](PY|AR|UY)/i.test(v.lang)) || vs.find(v => /es[-_](419|MX|US|CO|CL)/i.test(v.lang)) || vs.find(v => /^es/i.test(v.lang)) || null; } catch(e){} };
+if(synth){ pickVoice(); synth.onvoiceschanged = pickVoice; }
+const say = (t, rate, lang) => { if(!synth) return; try { synth.cancel(); const u = new SpeechSynthesisUtterance(t); u.lang = lang || (voice ? voice.lang : 'es-419'); if(!lang && voice) u.voice = voice; u.rate = rate; synth.speak(u); } catch(e){} };
+const sayBtns = (es, en) => synth ? '<div class="row"><button data-say="' + esc(es) + '" data-rate="0.9">듣기</button><button data-say="' + esc(es) + '" data-rate="0.6">천천히</button>' + (en ? '<button data-say="' + esc(en) + '" data-rate="0.95" data-lang="en-US">영어</button>' : '') + '</div>' : '';
+document.addEventListener('click', e => { const b = e.target.closest('[data-say]'); if(b) say(b.dataset.say, +b.dataset.rate, b.dataset.lang); });
+
+/* phrases */
+const P = E.phrases || {items: []};
+$('theme').textContent = '오늘의 표현: ' + (P.theme || '');
+$('pintro').textContent = P.intro || '';
+$('cards').innerHTML = P.items.map(x => '<div class="card"><span class="when">' + esc(x.when) + '</span><p class="es" lang="es">' + esc(x.es) + '</p><p class="en" lang="en">' + esc(x.en) + '</p><p class="ko">' + esc(x.ko) + '</p><p class="tip">' + esc(x.tip) + '</p>' + sayBtns(x.es, x.en) + '</div>').join('');
+const G = E.guarani;
+if(G){ $('gua').innerHTML = '<div class="w" lang="gn">' + esc(G.word) + '</div><div><p><b>오늘의 과라니어</b> ' + esc(G.say) + ', ' + esc(G.meaning) + '</p><p>대답: <b lang="gn">' + esc(G.reply) + '</b> ' + esc(G.reply_ko) + '</p><p class="src">' + esc(G.use) + '</p></div>'; } else $('gua').remove();
+$('sps').innerHTML = (E.speaking || []).map((x, i) => '<div class="sp" id="sp' + i + '"><p class="q">' + esc(x.ko) + '</p><button data-open="sp' + i + '">정답 보기</button><div class="a"><p class="es" lang="es">' + esc(x.es) + '</p><p class="en" lang="en" style="margin:0 0 10px">' + esc(x.en) + '</p>' + sayBtns(x.es) + '</div></div>').join('');
+document.addEventListener('click', e => { const b = e.target.closest('[data-open]'); if(b){ const c = $(b.dataset.open); c.classList.toggle('open'); b.textContent = c.classList.contains('open') ? '정답 접기' : '정답 보기'; } });
+
+/* quiz */
+const norm = s => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-zñ0-9 ]/g, '').trim();
+const today = P.items.map(x => ({...x, d: E.date}));
+const pool = today.concat((E.review || []).filter(r => r && r.es && r.blank));
+const shuffle = a => { const b = a.slice(); for(let i = b.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
+const others = (x, key, n) => shuffle(pool.filter(p => p.es !== x.es)).slice(0, n).map(p => p[key]);
+let Q = [], qi = 0, score = 0, missed = [];
+const build = onlyWrong => {
+  const bank = store.get('wrong', []);
+  let src = onlyWrong ? pool.filter(p => bank.includes(p.es)) : shuffle(today).concat(shuffle(pool.filter(p => bank.includes(p.es) && p.d !== E.date)), shuffle(pool.filter(p => p.d !== E.date)));
+  const seen = new Set(); src = src.filter(p => !seen.has(p.es) && seen.add(p.es));
+  const types = ['ko', 'cloze', 'en2es', 'cloze', 'ko'];
+  Q = src.slice(0, 10).map((x, i) => ({x, t: types[i % types.length]}));
+  while(Q.length < 10 && src.length){ const x = src[Q.length % src.length]; Q.push({x, t: Q.length % 2 ? 'cloze' : 'en2es'}); }
+  qi = 0; score = 0; missed = []; renderQ();
+};
+const qbox = $('qbox');
+const prog = () => '<div class="qtype">' + (qi + 1) + ' / ' + Q.length + '</div><div class="bar"><i style="width:' + (qi / Q.length * 100) + '%"></i></div>';
+const renderQ = () => {
+  if(!Q.length){ qbox.innerHTML = '<p>문제를 만들 표현이 아직 없어요.</p>'; return; }
+  if(qi >= Q.length) return finish();
+  const {x, t} = Q[qi];
+  if(t === 'cloze'){
+    const shown = x.es.replace(new RegExp(x.blank.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i'), '_____');
+    qbox.innerHTML = prog() + '<div class="qtype">빈칸에 들어갈 단어를 쓰세요</div><p class="qtext" lang="es">' + esc(shown) + '</p><p class="src" style="margin-top:-8px">' + esc(x.ko) + '</p><form id="cf"><input type="text" id="ans" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="스페인어로 입력" aria-label="정답 입력"><div class="fb" id="fb"></div><div class="row"><button class="pri" type="submit" id="go">확인</button><button type="button" id="skip">모르겠어요</button></div></form>';
+    const inp = $('ans'); inp.focus({preventScroll: true});
+    const check = given => {
+      const ok = given != null && norm(given) === norm(x.blank);
+      const exact = given != null && given.trim().toLowerCase() === x.blank.toLowerCase();
+      $('fb').className = 'fb ' + (ok ? 'ok' : 'no');
+      $('fb').innerHTML = ok ? (exact ? '정답입니다.' : '정답. 철자와 악센트는 <b lang="es">' + esc(x.blank) + '</b>') : '정답은 <b lang="es">' + esc(x.blank) + '</b>';
+      mark(ok, x); inp.disabled = true; $('skip').remove();
+      $('go').textContent = '다음'; $('go').type = 'button'; $('go').onclick = () => { qi++; renderQ(); }; $('go').focus();
+    };
+    $('cf').onsubmit = e => { e.preventDefault(); if(!inp.disabled && inp.value.trim()) check(inp.value); };
+    $('skip').onclick = () => check(null);
+    return;
+  }
+  const ask = t === 'ko' ? {q: x.es, a: x.ko, k: 'ko', lab: '이 문장의 뜻은?', lang: 'es'} : {q: x.en, a: x.es, k: 'es', lab: '스페인어로 가장 알맞은 것은?', lang: 'en'};
+  const opts = shuffle([ask.a].concat(others(x, ask.k, 3)));
+  qbox.innerHTML = prog() + '<div class="qtype">' + ask.lab + '</div><p class="qtext" lang="' + ask.lang + '">' + esc(ask.q) + '</p><div class="opts">' + opts.map(o => '<button type="button" data-o="' + esc(o) + '"' + (ask.k === 'es' ? ' lang="es"' : '') + '>' + esc(o) + '</button>').join('') + '</div><div class="fb" id="fb"></div><div class="row" id="nx"></div>';
+  qbox.querySelectorAll('[data-o]').forEach(b => b.onclick = () => {
+    const ok = b.dataset.o === ask.a;
+    qbox.querySelectorAll('[data-o]').forEach(c => { c.disabled = true; if(c.dataset.o === ask.a) c.classList.add('ok'); });
+    if(!ok) b.classList.add('no');
+    $('fb').className = 'fb ' + (ok ? 'ok' : 'no'); $('fb').textContent = ok ? '정답입니다.' : '아쉬워요. 초록색이 정답이에요.';
+    mark(ok, x);
+    $('nx').innerHTML = (synth ? '<button data-say="' + esc(x.es) + '" data-rate="0.9">문장 듣기</button>' : '') + '<button class="pri" id="go">다음</button>';
+    $('go').onclick = () => { qi++; renderQ(); }; $('go').focus();
+  });
+};
+const mark = (ok, x) => {
+  let bank = store.get('wrong', []);
+  if(ok){ score++; bank = bank.filter(s => s !== x.es); }
+  else { if(!missed.some(m => m.es === x.es)) missed.push(x); if(!bank.includes(x.es)) bank.push(x.es); }
+  store.set('wrong', bank.slice(-80));
+};
+const finish = () => {
+  const hist = store.get('hist', []); hist.push({d: E.date, s: score, n: Q.length}); store.set('hist', hist.slice(-14));
+  const done = store.get('days', []); if(!done.includes(E.date)){ done.push(E.date); store.set('days', done.slice(-60)); }
+  streak();
+  const bank = store.get('wrong', []);
+  const pct = Math.round(score / Q.length * 100);
+  qbox.innerHTML = '<div class="qtype">오늘 결과</div><p class="qtext" style="font-size:40px;margin:4px 0">' + score + ' / ' + Q.length + '</p><p>' + (pct >= 90 ? '완벽해요. 내일은 말하기 연습을 소리 내서 한 번 더.' : pct >= 60 ? '좋아요. 틀린 문장은 듣기를 세 번 따라 읽고 다시 풀어 보세요.' : '오늘 표현 카드를 한 번 더 소리 내 읽고 다시 도전해 보세요.') + '</p><div class="qtype">최근 기록</div><div class="hist" aria-label="최근 점수">' + hist.slice(-14).map(h => '<span title="' + esc(h.d) + ' ' + h.s + '/' + h.n + '" style="height:' + Math.max(6, h.s / h.n * 100) + '%"></span>').join('') + '</div>' + (missed.length ? '<div class="qtype">이번에 틀린 문장</div><ul class="wrong">' + missed.map(m => '<li><span lang="es"><b>' + esc(m.es) + '</b></span><br><span class="src">' + esc(m.ko) + '</span></li>').join('') + '</ul>' : '') + '<div class="row" style="margin-top:18px"><button class="pri" id="again">다시 풀기</button>' + (bank.length ? '<button id="wr">틀린 것만 (' + bank.filter(b => pool.some(p => p.es === b)).length + ')</button>' : '') + '</div>';
+  $('again').onclick = () => build(false);
+  if($('wr')) $('wr').onclick = () => build(true);
+};
+const streak = () => {
+  const done = store.get('days', []); if(!done.length){ $('streak').textContent = ''; return; }
+  $('streak').textContent = '테스트 ' + done.length + '일째';
+};
+streak(); build(false);
+}
+</script>
+</body>
+</html>
