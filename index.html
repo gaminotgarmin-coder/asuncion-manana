@@ -249,7 +249,7 @@ $('upd').textContent = E.updated ? '이번 호 갱신: ' + E.updated : '';
 
 /* news */
 const L = E.lead;
-if(L){ $('lead').innerHTML = '<div><span class="tag">' + esc(L.tag) + '</span><span class="when">' + esc(fmtDate(L.date)) + '</span><h3>' + esc(L.title) + '</h3><p>' + esc(L.summary) + '</p><div class="src">출처 ' + (L.sources || []).map(srcLink).join(', ') + '</div></div>' + (L.memo ? '<aside class="memo"><b>부소장 메모</b>' + esc(L.memo) + '</aside>' : ''); }
+if(L){ $('lead').innerHTML = '<div><span class="tag">' + esc(L.tag) + '</span><span class="when">' + esc(fmtDate(L.date)) + '</span><h3>' + esc(L.title) + '</h3><p>' + esc(L.summary) + '</p><div class="src">출처 ' + (L.sources || []).map(srcLink).join(', ') + '</div></div>' + (L.memo ? '<aside class="memo"><b>실무 메모</b>' + esc(L.memo) + '</aside>' : ''); }
 $('briefs').innerHTML = (E.briefs || []).map(b => '<li><div><span class="tag">' + esc(b.tag) + '</span><br><span class="when">' + esc(fmtDate(b.date)) + '</span></div><div><h4>' + esc(b.title) + '</h4><p>' + esc(b.summary) + '</p><div class="src">' + srcLink(b.source) + '</div></div></li>').join('');
 const blk = x => '<div class="ctx"><b>' + esc(x.title) + '</b><p>' + esc(x.text) + '</p><div class="src">' + srcLink(x.source) + '</div></div>';
 $('ctx').innerHTML = (E.context || []).map(blk).join('');

@@ -115,12 +115,12 @@ window.EDITION = {
     "intro": "파라과이에서는 공무원과도 전화와 WhatsApp으로 일이 빠르게 굴러갑니다. 연결 부탁부터 끊긴 통화, 메시지 남기기까지 그대로 쓸 수 있는 여섯 문장입니다.",
     "items": [
       {
-        "es": "Buenos días, le habla el subdirector de la oficina. ¿Podría comunicarme con el director?",
-        "en": "Good morning, this is the Deputy Director of the office. Could you put me through to the Director?",
-        "ko": "안녕하세요, 사무소 부소장입니다. 국장님 좀 연결해 주시겠어요?",
+        "es": "Buenos días, le llamo de la oficina de cooperación. ¿Podría comunicarme con el director?",
+        "en": "Good morning, I'm calling from the cooperation office. Could you put me through to the Director?",
+        "ko": "안녕하세요, 협력사무소에서 전화드립니다. 국장님 좀 연결해 주시겠어요?",
         "when": "기관 대표번호로 전화해 담당자를 찾을 때",
         "blank": "comunicarme",
-        "tip": "le habla + 이름/직함은 전화에서 '저는 ~입니다'라는 정중한 틀입니다. 영어로는 I am...이 아니라 this is...라고 하고, '연결해 주세요'는 put me through to가 자연스럽습니다."
+        "tip": "le llamo de + 기관은 전화를 건 쪽이 쓰는 정중한 틀입니다. 영어로는 I'm calling from...이 자연스럽고, '연결해 주세요'는 put me through to입니다."
       },
       {
         "es": "Disculpe, se cortó la llamada. ¿Me escucha bien ahora?",
@@ -353,12 +353,12 @@ window.EDITION = {
       "d": "2026-12-03"
     },
     {
-      "es": "Mucho gusto. Soy el nuevo subdirector de la oficina.",
-      "en": "Nice to meet you. I'm the new Deputy Director of the office.",
-      "ko": "처음 뵙겠습니다. 이 사무소 신임 부소장입니다.",
+      "es": "Mucho gusto. Acabo de llegar a la oficina de cooperación.",
+      "en": "Nice to meet you. I just joined the cooperation office.",
+      "ko": "처음 뵙겠습니다. 이 협력사무소에 새로 왔습니다.",
       "when": "첫 인사, 명함 건넬 때",
-      "blank": "subdirector",
-      "tip": "여성이라면 la nueva subdirectora. 소장은 director(a) de país라고 합니다.",
+      "blank": "llegar",
+      "tip": "acabo de + 동사원형은 '방금 ~했다'는 뜻입니다. 사무소 소장은 director(a) de país라고 합니다.",
       "d": "2026-12-03"
     },
     {

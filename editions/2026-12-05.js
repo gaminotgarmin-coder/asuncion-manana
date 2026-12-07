@@ -307,12 +307,12 @@ window.EDITION = {
       "d": "2026-12-03"
     },
     {
-      "es": "Mucho gusto. Soy el nuevo subdirector de la oficina.",
-      "en": "Nice to meet you. I'm the new Deputy Director of the office.",
-      "ko": "처음 뵙겠습니다. 이 사무소 신임 부소장입니다.",
+      "es": "Mucho gusto. Acabo de llegar a la oficina de cooperación.",
+      "en": "Nice to meet you. I just joined the cooperation office.",
+      "ko": "처음 뵙겠습니다. 이 협력사무소에 새로 왔습니다.",
       "when": "첫 인사, 명함 건넬 때",
-      "blank": "subdirector",
-      "tip": "여성이라면 la nueva subdirectora. 소장은 director(a) de país라고 합니다.",
+      "blank": "llegar",
+      "tip": "acabo de + 동사원형은 '방금 ~했다'는 뜻입니다. 사무소 소장은 director(a) de país라고 합니다.",
       "d": "2026-12-03"
     },
     {

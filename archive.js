@@ -83,9 +83,9 @@ window.ARCHIVE = {
    "theme": "전화와 메신저",
    "phrases": [
     {
-     "es": "Buenos días, le habla el subdirector de la oficina. ¿Podría comunicarme con el director?",
-     "en": "Good morning, this is the Deputy Director of the office. Could you put me through to the Director?",
-     "ko": "안녕하세요, 사무소 부소장입니다. 국장님 좀 연결해 주시겠어요?",
+     "es": "Buenos días, le llamo de la oficina de cooperación. ¿Podría comunicarme con el director?",
+     "en": "Good morning, I'm calling from the cooperation office. Could you put me through to the Director?",
+     "ko": "안녕하세요, 협력사무소에서 전화드립니다. 국장님 좀 연결해 주시겠어요?",
      "when": "기관 대표번호로 전화해 담당자를 찾을 때"
     },
     {
