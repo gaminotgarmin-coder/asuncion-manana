@@ -82,6 +82,7 @@ h2::after{content:"";display:block;width:64px;height:8px;margin-top:12px;border-
 .card{background:var(--card);border-radius:20px;padding:22px 22px 18px;box-shadow:var(--shadow);display:flex;flex-direction:column;border-top:5px solid var(--yel)}
 .card:nth-child(3n+2){border-top-color:var(--pink)}
 .card:nth-child(3n){border-top-color:var(--blue)}
+.tag.kind-life{color:var(--green);background:color-mix(in srgb,var(--green) 14%,transparent)}
 .card .es{font-family:"Gowun Dodum","Noto Sans KR",sans-serif;font-size:23px;line-height:1.4;margin:6px 0 8px}
 .card .en{margin:0 0 4px;font-size:15px}
 .card .ko{margin:0 0 10px;color:var(--mute);font-size:15px}
@@ -268,7 +269,7 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-say]
 const P = E.phrases || {items: []};
 $('theme').textContent = '오늘의 표현: ' + (P.theme || '');
 $('pintro').textContent = P.intro || '';
-$('cards').innerHTML = P.items.map(x => '<div class="card"><span class="when">' + esc(x.when) + '</span><p class="es" lang="es">' + esc(x.es) + '</p><p class="en" lang="en">' + esc(x.en) + '</p><p class="ko">' + esc(x.ko) + '</p><p class="tip">' + esc(x.tip) + '</p>' + sayBtns(x.es, x.en) + '</div>').join('');
+$('cards').innerHTML = P.items.map(x => '<div class="card">' + (x.kind ? '<span class="tag kind-' + (x.kind === '생활' ? 'life' : 'work') + '">' + esc(x.kind) + '</span>' : '') + '<span class="when">' + esc(x.when) + '</span><p class="es" lang="es">' + esc(x.es) + '</p><p class="en" lang="en">' + esc(x.en) + '</p><p class="ko">' + esc(x.ko) + '</p><p class="tip">' + esc(x.tip) + '</p>' + sayBtns(x.es, x.en) + '</div>').join('');
 const G = E.guarani;
 if(G){ $('gua').innerHTML = '<div class="w" lang="gn">' + esc(G.word) + '</div><div><p><b>오늘의 과라니어</b> ' + esc(G.say) + ', ' + esc(G.meaning) + '</p><p>대답: <b lang="gn">' + esc(G.reply) + '</b> ' + esc(G.reply_ko) + '</p><p class="src">' + esc(G.use) + '</p></div>'; } else $('gua').remove();
 $('sps').innerHTML = (E.speaking || []).map((x, i) => '<div class="sp" id="sp' + i + '"><p class="q">' + esc(x.ko) + '</p><button data-open="sp' + i + '">정답 보기</button><div class="a"><p class="es" lang="es">' + esc(x.es) + '</p><p class="en" lang="en" style="margin:0 0 10px">' + esc(x.en) + '</p>' + sayBtns(x.es) + '</div></div>').join('');
