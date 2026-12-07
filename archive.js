@@ -11,6 +11,140 @@ window.ARCHIVE = {
  ],
  "issues": [
   {
+   "issue": 6,
+   "date": "2026-12-07",
+   "note": "7일(월)·8일(화)은 카아쿠페 성모 축일 연휴입니다. 오늘부터 표현은 업무 3문장과 생활 3문장으로 나뉘고, 뉴스도 업무와 생활을 섞었습니다. 오늘 주제는 연휴 뒤 일정 조정과 시장 장보기입니다.",
+   "news": [
+    {
+     "kind": "lead",
+     "tag": "KOICA",
+     "cat": "KOICA",
+     "date": "2026-11-12",
+     "title": "KOICA·보건부, 감염병 대응 사업 진행 발표…국가 표준검사실은 상세설계 단계",
+     "summary": "11월 12일(목) 보건부와 KOICA가 감염병 진단·감시·대응 역량을 키우는 협력 사업의 진행 상황을 발표했습니다. 아순시온에 지을 새 국가 표준검사실은 기본설계를 마치고 상세설계를 만드는 중이고, 중앙공중보건검사소는 품질관리 역량 평가와 절차 점검을 거쳐 기술 매뉴얼을 고칠 예정입니다. 검체 요청부터 결과 전달까지 전 과정을 전산화하는 검사실 정보시스템 최종안도 나왔고, 국가 역학망 인력에게 데이터 분석과 위기 대응 교육도 합니다. 이사이아스 프레테스 보건부 장관은 목표 달성을 위해 계속 힘써 달라고 당부했습니다.",
+     "url": "https://www.lanacion.com.py/pais/2026/11/12/koica-coopera-con-salud-para-modernizar-laboratorios-y-mejorar-la-vigilancia-epidemiologica/",
+     "src": "La Nación"
+    },
+    {
+     "kind": "brief",
+     "tag": "정치",
+     "cat": "정치·외교",
+     "date": "2026-12-06",
+     "title": "알리아나 대통령 취임 한 달…예금자 보호와 내각 정비에 집중",
+     "summary": "페드로 알리아나 대통령이 11월 6일 취임한 지 한 달이 됐습니다. 정부와 중앙은행은 우에노 은행 해산 결정으로 피해를 본 예금자에게 돈을 빨리 돌려주도록 지급을 서두르고 있고, 국세청은 관련 납세자와 근로자를 위한 세금 완화 조치를 내놨습니다. 우에노 전 직원 약 4,000명의 정산을 앞당기도록 620억 과라니를 배정하는 법(제7751호)도 공포했습니다. 내무장관에는 아리엘 마르티네스를 임명했습니다.",
+     "url": "https://www.hoy.com.py/nacionales/2026/12/06/un-mes-de-pedro-alliana-foco-en-el-alivio-economico-y-el-orden-institucional",
+     "src": "Hoy"
+    },
+    {
+     "kind": "brief",
+     "tag": "공여기관",
+     "cat": "공여기관",
+     "date": "2026-11-13",
+     "title": "BID·CAF 총재, 알리아나 대통령과 통화…\"파라과이 지원 계속\"",
+     "summary": "알리아나 대통령은 11월 13일(금) 외교·경제재정·산업통상 장관이 함께한 자리에서 일리안 골드판 BID 총재와 세르히오 디아스그라나도스 CAF 총재의 전화를 받았다고 밝혔습니다. 두 기관장은 새 정부에 덕담을 건네며 공공·민간 금융 사업을 계속 돕겠다는 뜻을 다시 확인했습니다. 취임 뒤 다자개발은행 수장들과의 첫 공식 접촉이라고 합니다.",
+     "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/11/15/representantes-del-bid-y-caf-ratifican-respaldo-a-paraguay/",
+     "src": "La Nación"
+    },
+    {
+     "kind": "brief",
+     "tag": "급식",
+     "cat": "보건·교육·사회",
+     "date": "2026-12-05",
+     "title": "감사원, 학교급식 Hambre Cero 현장 점검서 부실 확인",
+     "summary": "감사원(CGR)이 2026년 여러 지역 학교를 점검한 결과, 메뉴에 고기가 있는데 실제로는 고기 없이 나오거나 배식량이 신고와 다른 사례가 나왔습니다. 9월 4일 야과론의 한 학교에서는 옥수숫가루 경단 수프 보리보리(vori vori) 90인분에 고기가 들어 있지 않았습니다. 보관 시설과 위생, 인력 부족 문제도 지적됐고, 2024~2025년 계약은 네 업체에 약 4.98조 과라니가 몰렸다고 합니다.",
+     "url": "https://www.ultimahora.com/cgr-hambre-cero-se-aplaza-con-ingredientes-fantasmas-condiciones-insalubres-y-fallas-de-calculo-en-raciones",
+     "src": "Última Hora"
+    },
+    {
+     "kind": "brief",
+     "tag": "도로",
+     "cat": "인프라·디지털",
+     "date": "2026-12-06",
+     "title": "PY02 국도 페드로소 고가도로 개통…순례길 사고 지점 신호등 없어져",
+     "summary": "공공사업부(MOPC)가 12월 6일(일) 이파카라이 페드로소의 PY02 47km 지점 고가도로를 열었습니다. 이곳에서는 최근 벽돌 트럭이 브레이크가 풀려 6명이 숨진 사고가 있었습니다. 이제 신호등 교차로가 없어져 대기 시간이 줄고 안전해지며, 주변 약 5만 6천 명이 혜택을 본다고 합니다. 알리아나 대통령은 카아쿠페로 가는 순례객에게도 도움이 될 것이라고 말했습니다.",
+     "url": "https://www.ultimahora.com/mopc-habilita-esperado-viaducto-en-pedrozo-ypacarai",
+     "src": "Última Hora"
+    },
+    {
+     "kind": "brief",
+     "tag": "순례",
+     "cat": "생활·일정",
+     "date": "2026-12-06",
+     "title": "카아쿠페 순례 갈 때 현금은 얼마나? 최소 약 14만 5천 과라니",
+     "summary": "아순시온에서 버스로 가면 편도 1만 과라니, 왕복 2만 과라니입니다. 치파는 3천·5천·1만 과라니, 부티파라 3개가 1만 과라니, 코시도 한 잔이 5천 과라니라고 합니다. 화장실 3천~5천, 샤워 1만~1만 5천, 물통은 5천~1만 5천 과라니이고, 박물관 입장료는 5천, 전망대는 4천 과라니입니다. 하나씩 합치면 최소 14만 5천 과라니라서 15만 과라니쯤 챙기라는 기사입니다.",
+     "url": "https://www.ultimahora.com/caacupe-entre-traslado-comida-y-recuerdos-una-persona-puede-gastar-al-menos-g-150-000",
+     "src": "Última Hora"
+    },
+    {
+     "kind": "brief",
+     "tag": "홍수",
+     "cat": "생활·일정",
+     "date": "2026-12-06",
+     "title": "아순시온 바냐도스 침수 이재민, 군 지원으로 이주 계속",
+     "summary": "파라과이강 범람으로 피해를 입은 아순시온 북·남 바냐도스 주민들이 12월 6일(일)에도 임시 대피소로 옮겨지고 있습니다. 육군·해군·공군·군수사령부가 트럭과 구급차로 짐 옮기는 일을 돕고, 국가비상사무국(SEN)과 아순시온시가 함께 움직입니다. 차카리타, 타쿰부 등 저지대 동네가 포함됩니다.",
+     "url": "https://www.hoy.com.py/nacionales/2026/12/06/prosigue-mudanza-de-familias-afectadas-por-la-crecida-en-banados-de-asuncion",
+     "src": "Hoy"
+    }
+   ],
+   "context": [
+    {
+     "title": "카아쿠페 순례 보건 대응은 노랑·초록·빨강 3단계",
+     "text": "보건부는 순례 기간 보건 대응을 3단계로 나눕니다. 노랑은 11월 28~30일, 초록은 12월 1~3일과 9~15일, 가장 붐비는 12월 4~8일은 빨강으로 인력을 늘립니다. 고정 진료소 33곳, 임시 진료소 44곳, 이동 클리닉 5대, 구급차 53대와 헬기 1대가 배치되고, 약 2,400명이 참여합니다. 보건부는 물을 충분히 마시고, 더운 시간을 피하고, 모기 기피제를 바르라고 권합니다. 파라과이에서는 이렇게 행사마다 단계별 보건 운영 계획을 세우는 방식이 행정 체계의 한 단면입니다.",
+     "url": "https://www.hoy.com.py/nacionales/2026/11/29/cobertura-amarilla-en-caacupe-salud-brinda-tips-a-peregrinos",
+     "src": "Hoy"
+    },
+    {
+     "title": "바냐도스: 파라과이강 가까운 아순시온 저지대",
+     "text": "오늘 기사에 나온 마라카나이, 차카리타, 타쿰부 같은 동네는 파라과이강 가까운 저지대입니다. 강이 불어나면 주민을 임시 대피소로 옮기는 일을 국가비상사무국(SEN)이 시청과 군과 함께 맡습니다. 사무소 직원이나 봉사단원이 현장 방문을 할 때는 도로 사정과 대피 소식을 먼저 확인하는 편이 안전합니다.",
+     "url": "https://www.hoy.com.py/nacionales/2026/12/06/prosigue-mudanza-de-familias-afectadas-por-la-crecida-en-banados-de-asuncion",
+     "src": "Hoy"
+    }
+   ],
+   "theme": "일정 조정과 연기 / 시장에서 장보기",
+   "phrases": [
+    {
+     "es": "¿Sería posible reprogramar la reunión para la próxima semana?",
+     "en": "Would it be possible to reschedule the meeting for next week?",
+     "ko": "회의를 다음 주로 옮길 수 있을까요?",
+     "when": "회의 일정을 바꾸고 싶을 때"
+    },
+    {
+     "es": "Por el feriado del lunes, ¿podemos vernos el miércoles?",
+     "en": "Since Monday is a holiday, could we meet on Wednesday instead?",
+     "ko": "월요일이 공휴일이니 수요일에 뵐까요?",
+     "when": "연휴 때문에 약속을 조정할 때"
+    },
+    {
+     "es": "Lamento mucho el cambio de último momento.",
+     "en": "I'm so sorry for the last-minute change.",
+     "ko": "막판에 바꿔서 정말 죄송합니다.",
+     "when": "직전에 일정을 바꿔야 할 때"
+    },
+    {
+     "es": "¿A cuánto está el kilo de tomate?",
+     "en": "How much is a kilo of tomatoes?",
+     "ko": "토마토 1킬로에 얼마예요?",
+     "when": "시장에서 가격을 물을 때"
+    },
+    {
+     "es": "Deme medio kilo de mandioca, por favor.",
+     "en": "Could I get half a kilo of cassava, please?",
+     "ko": "만디오카 반 킬로 주세요.",
+     "when": "시장에서 물건을 살 때"
+    },
+    {
+     "es": "¿Aceptan tarjeta o solo efectivo?",
+     "en": "Do you take cards, or is it cash only?",
+     "ko": "카드 되나요, 현금만 되나요?",
+     "when": "계산하기 전에"
+    }
+   ],
+   "guarani": {
+    "word": "Aguyje!",
+    "meaning": "감사합니다 (Gracias)"
+   }
+  },
+  {
    "issue": 5,
    "date": "2026-12-06",
    "note": "내일(7일·월)과 모레(8일·화)는 카아쿠페 성모 축일 연휴입니다. 오늘 표현은 연휴 중 연락에 바로 쓸 수 있는 전화·메신저 문장입니다.",
