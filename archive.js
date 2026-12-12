@@ -11,6 +11,120 @@ window.ARCHIVE = {
  ],
  "issues": [
   {
+   "issue": 11,
+   "date": "2026-12-12",
+   "note": "폭풍 사망자가 13명이 됐고, 파라과이강은 아순시온에서 6.08m까지 올라 연말에 2015년 기록(7.88m)을 넘을 수 있다는 전망이 나왔습니다. 동부·차코 9개 주에 폭풍 특보가 이어지고 비는 적어도 일요일까지 온다고 합니다. 오늘 표현 주제는 문제 제기와 정중한 거절입니다.",
+   "news": [
+    {
+     "kind": "lead",
+     "tag": "재난·홍수",
+     "cat": "정치·외교",
+     "date": "2026-12-11",
+     "title": "사망 13명, 파라과이강 6.08m…기상청 \"연말 8m, 2015년 기록 넘을 수도\"",
+     "summary": "10일(목) 밤 아순시온 산타아나 지역에서 물에 잠긴 집에 짐을 가지러 들어간 51세 남성이 감전돼 숨지면서 폭풍 관련 사망자는 13명이 됐습니다. 아순시온만(灣) 수위는 6.08m로 전날 보도(5.87m)보다 20cm 넘게 올랐고, 기상청은 연말 전에 8m까지 올라 2015년 12월 기록(7.88m)과 같거나 넘을 수 있다고 봤습니다. 국가비상사무국(SEN)은 피해 가족 3,637가구를 집계해 2,536가구에 지주목·합판·함석·천막 등을 나눠 줬고, 아직 약 1,100가구는 지원을 받지 못했습니다. 정부는 비상사태를 30일 연장하면서 콘셉시온·산페드로 주를 대상에 추가했고, ANDE는 수도권 전력의 약 70%를 복구했습니다.",
+     "url": "https://www.ultimahora.com/el-nino-se-elevan-a-13-los-fallecidos-tras-fenomenos-severos-en-paraguay",
+     "src": "Última Hora (사망 13명)"
+    },
+    {
+     "kind": "brief",
+     "tag": "국제 지원",
+     "cat": "정치·외교",
+     "date": "2026-12-11",
+     "title": "대만 인도적 지원 발표, EU는 지원 검토…SEN 장관 \"돈보다 물자로\"",
+     "summary": "대만 대사관은 10일 성명으로 피해 가족에게 인도적 지원을 하겠다고 밝혔지만 규모와 품목은 내놓지 않았습니다. EU 대표부는 11일 애도 메시지와 함께 EU 인도적 지원 체계를 통한 지원 가능성을 검토 중이라고 했고, 우루과이·칠레·멕시코 등은 애도를 표했습니다. 아르세니오 사라테 SEN 장관은 국제기관들의 협력 제안을 언급하며 현금은 유혹이 되기 쉬워 현물 기부를 선호한다고, 필요 물품 목록을 보내겠다고 말했습니다.",
+     "url": "https://www.ultimahora.com/titular-de-la-sen-prefiere-donacion-de-insumos-porque-el-dinero-es-tentador",
+     "src": "Última Hora"
+    },
+    {
+     "kind": "brief",
+     "tag": "조세",
+     "cat": "정치·외교",
+     "date": "2026-12-11",
+     "title": "국세청(DNIT), 12월 세금 신고·납부 기한 전체 재조정 검토",
+     "summary": "DNIT는 이미 7~11일 마감분을 14일(월)로 미뤘고, 폭풍 영향이 이어지자 12월 나머지 기한까지 모두 다시 짜는 방안을 금·토 이틀 상황을 보고 결정하겠다고 했습니다. 오스카르 오루에 청장은 연기된 기한에는 가산세나 이자를 물리지 않겠다고 했습니다. 사무소 현지 직원 급여 원천징수나 협력업체 세금 일정에 영향이 있을 수 있습니다.",
+     "url": "https://www.abc.com.py/economia/2026/12/11/temporal-en-paraguay-dnit-evalua-reprogramar-todos-los-vencimientos-de-impuestos-de-diciembre/",
+     "src": "ABC Color"
+    },
+    {
+     "kind": "brief",
+     "tag": "조달·정책",
+     "cat": "보건·교육·사회",
+     "date": "2026-12-11",
+     "title": "알리아나 대통령, 학교급식 '기아 제로' 3개 지역 입찰 취소",
+     "summary": "대통령은 아순시온·센트랄·프레시덴테아예스의 2027~2030년 학교급식 공급 입찰(약 3.4조 과라니, 약 5억 4천만 달러)을 결의로 취소하고, 지금 경제 사정과 새 예산 전망에 맞춰 더 싼 조건으로 다시 입찰하겠다고 했습니다. 상원은 앞서 이 입찰이 경쟁적이지 않고 기존 대형 낙찰 업체에 유리하다며 무효화를 촉구했습니다. 급식 품질과 내년 학기 급식 공백이 없도록 하겠다는 약속도 함께 내놨습니다.",
+     "url": "https://www.ultimahora.com/hambre-cero-alliana-cancela-licitacion-en-tres-departamentos-y-promete-llamados-a-menor-costo",
+     "src": "Última Hora"
+    },
+    {
+     "kind": "brief",
+     "tag": "정부 인사",
+     "cat": "정치·외교",
+     "date": "2026-12-11",
+     "title": "공공사업통신부(MOPC) 장관 교체…바루하 주택부 장관이 이동",
+     "summary": "클라우디아 센투리온 MOPC 장관이 해임되고 후안 카를로스 바루하 주택부 장관이 그 자리로 옮겼습니다. 주택부 장관에는 빅토르 우고 비야스보아 차관이 승진해 11일 취임할 예정이었습니다. 기사는 두 인사의 배경이나 새 장관들의 우선순위는 밝히지 않았습니다.",
+     "url": "https://www.ultimahora.com/confirman-a-victor-villasboa-como-ministro-de-la-vivienda-en-reemplazo-de-juan-carlos-baruja",
+     "src": "Última Hora"
+    }
+   ],
+   "context": [
+    {
+     "title": "레이더가 모자란 기상 예보 체계",
+     "text": "에두아르도 밍고 기상수문청장은 단시간 조기 경보를 하려면 기상 레이더가 8대 필요하다고 말했고, 하원에서는 위험 기상 때 경보 전파를 의무화하는 법안이 발의됐습니다. 이번 폭풍을 계기로 기상 관측·조기경보가 공여기관 협력 분야로 떠오를 가능성이 있습니다(추측). 세계기상기구(WMO) 미주 지역 책임자인 훌리안 바에스는 2주 전 바예미 근처에 한 달 평균(120mm)의 다섯 배 가까운 약 600mm 비가 왔다고 설명했습니다.",
+     "url": "https://www.ultimahora.com/rio-paraguay-alcanzaria-el-record-de-8-metros-en-asuncion-antes-de-finalizar-el-2026",
+     "src": "Última Hora"
+    },
+    {
+     "title": "SEN이 지금까지 나눠 준 물자",
+     "text": "SEN 11일 집계로 지주목 3만 387개, 합판 1만 9,678장, 함석 1만 4,912장, 섬유시멘트판 1만 292장, 비닐 천막 577개, 청소 키트 500개, 매트리스 70개가 아순시온·프레시덴테아예스·센트랄에 나갔습니다. 매트리스와 천막이 상대적으로 적다는 점은 현물 지원 품목을 고를 때 참고가 됩니다.",
+     "url": "https://www.ultimahora.com/rio-paraguay-sube-a-6-08-metros-en-asuncion-y-la-sen-reporta-mas-de-2-000-familias-asistidas",
+     "src": "Última Hora"
+    }
+   ],
+   "theme": "문제 제기와 정중한 거절",
+   "phrases": [
+    {
+     "es": "Quisiera plantear una preocupación sobre el cronograma.",
+     "en": "I'd like to raise a concern about the timeline.",
+     "ko": "일정과 관련해 한 가지 우려를 말씀드리고 싶습니다.",
+     "when": "회의에서 문제를 처음 꺼낼 때"
+    },
+    {
+     "es": "Entiendo su pedido, pero lamentablemente no podemos hacerlo.",
+     "en": "I understand the request, but unfortunately that's not something we can do.",
+     "ko": "요청하신 취지는 이해하지만, 아쉽게도 그건 어렵습니다.",
+     "when": "요청을 정중하게 거절할 때"
+    },
+    {
+     "es": "Ese gasto no está en el acuerdo, así que no podemos cubrirlo.",
+     "en": "That cost isn't in the agreement, so we can't cover it.",
+     "ko": "그 비용은 협약에 들어 있지 않아서 저희가 부담할 수 없습니다.",
+     "when": "협약 범위 밖의 비용 요청을 거절할 때"
+    },
+    {
+     "es": "En vez de efectivo, preferimos apoyar con donaciones en especie.",
+     "en": "Rather than cash, we'd prefer to help with in-kind donations.",
+     "ko": "현금보다는 현물로 지원하는 쪽이 좋겠습니다.",
+     "when": "현금 지원 요청에 대안을 제시할 때"
+    },
+    {
+     "es": "Me temo que ese plazo es demasiado ajustado para nosotros.",
+     "en": "I'm afraid that deadline is a bit too tight for us.",
+     "ko": "죄송하지만 그 기한은 저희에게 너무 빠듯합니다.",
+     "when": "무리한 마감을 받았을 때"
+    },
+    {
+     "es": "¿Podríamos buscar juntos una alternativa?",
+     "en": "Could we look at some other options together?",
+     "ko": "다른 방법을 함께 찾아보면 어떨까요?",
+     "when": "거절 뒤 대화를 이어 갈 때"
+    }
+   ],
+   "guarani": {
+    "word": "Ndaikatúi",
+    "meaning": "안 돼요, 할 수 없어요 (No se puede / No puedo)"
+   }
+  },
+  {
    "issue": 6,
    "date": "2026-12-07",
    "note": "7일(월)·8일(화)은 카아쿠페 성모 축일 연휴입니다. 오늘부터 표현은 업무 3문장과 생활 3문장으로 나뉘고, 뉴스도 업무와 생활을 섞었습니다. 오늘 주제는 연휴 뒤 일정 조정과 시장 장보기입니다.",
