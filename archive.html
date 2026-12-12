@@ -89,6 +89,7 @@ button:focus-visible,.chip:focus-visible,input:focus-visible,a:focus-visible{out
 </div></header>
 <nav class="pad" aria-label="보기 방식"><div class="wrap" role="tablist">
   <button role="tab" data-v="issues" aria-selected="true">날짜별</button>
+  <button role="tab" data-v="month" aria-selected="false">이달의 주요 소식</button>
   <button role="tab" data-v="cats" aria-selected="false">분야별 기사</button>
   <button role="tab" data-v="phrases" aria-selected="false">표현 DB</button>
   <button role="tab" data-v="context" aria-selected="false">배경 지식</button>
@@ -107,7 +108,7 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 const days = ['일','월','화','수','목','금','토'];
 const fd = s => { if(!s) return ''; const p = s.split('-').map(Number); if(p.length < 3) return p[0] + '년 ' + p[1] + '월'; return p[0] + '. ' + p[1] + '. ' + p[2] + '.(' + days[new Date(p[0], p[1]-1, p[2]).getDay()] + ')'; };
 const store = { get(k, d){ try { return JSON.parse(localStorage.getItem('manana-arc:' + k)) ?? d; } catch(e){ return d; } }, set(k, v){ try { localStorage.setItem('manana-arc:' + k, JSON.stringify(v)); } catch(e){} } };
-let view = store.get('view', 'issues'), cat = store.get('cat', '전체'), kind = store.get('kind', '전체');
+let view = store.get('view', 'issues'), cat = store.get('cat', '전체'), kind = store.get('kind', '전체'), mon = store.get('mon', '');
 const hit = (q, ...xs) => !q || xs.join(' ').toLowerCase().includes(q);
 const nNews = A.issues.reduce((a, i) => a + i.news.length, 0);
 $('stats').innerHTML = [A.issues.length + '개 호', '기사 ' + nNews + '건', '표현 ' + (A.db || []).length + '개', '과라니어 ' + (A.gua || []).length + '개'].map(t => '<span class="stat">' + esc(t) + '</span>').join('');
@@ -118,12 +119,23 @@ const seen = new Set(); const news = allNews.filter(n => { const k = n.url + '|'
 const render = () => {
   const q = $('q').value.trim().toLowerCase();
   document.querySelectorAll('[role=tab]').forEach(b => b.setAttribute('aria-selected', b.dataset.v === view));
-  $('chips').hidden = view !== 'cats' && view !== 'phrases';
+  $('chips').hidden = view !== 'cats' && view !== 'phrases' && view !== 'month';
   let h = '';
   if(view === 'issues'){
     const L = A.issues.filter(i => hit(q, i.theme, i.note, ...i.news.map(n => n.title + ' ' + n.summary)));
     h = L.map(i => { const lead = i.news.find(n => n.kind === 'lead') || i.news[0] || {};
       return '<div class="issue"><div><div class="d">' + esc(fd(i.date)) + '</div><div class="n">제' + esc(i.issue) + '호</div></div><div><h3><a href="index.html?d=' + esc(i.date) + '">' + esc(lead.title || '') + '</a></h3><div class="meta">오늘의 표현: ' + esc(i.theme) + (i.guarani ? ' · 과라니어 ' + esc(i.guarani.word) : '') + '</div><ul>' + i.news.filter(n => n !== lead).map(n => '<li>' + esc(n.title) + '</li>').join('') + '</ul></div></div>'; }).join('');
+  } else if(view === 'month'){
+    const months = [...new Set(A.issues.map(i => i.date.slice(0, 7)))].sort().reverse();
+    if(!months.includes(mon)) mon = months[0];
+    $('chips').innerHTML = months.map(m => '<button class="chip" data-m="' + m + '" aria-pressed="' + (m === mon) + '">' + m.replace('-', '년 ') + '월<small>' + A.issues.filter(i => i.date.startsWith(m)).length + '개 호</small></button>').join('');
+    const IS = A.issues.filter(i => i.date.startsWith(mon)).sort((a, b) => a.date.localeCompare(b.date));
+    const all = IS.flatMap(i => i.news.map(n => ({...n, issueDate: i.date})));
+    const byCat = A.cats.map(c => [c, all.filter(n => n.cat === c).length]).filter(x => x[1]);
+    const top = IS.map(i => ({ i, n: i.news.find(n => n.kind === 'lead') || i.news[0] })).filter(x => x.n && hit(q, x.n.title, x.n.summary));
+    h = '<h3 class="theme">' + esc(mon.replace('-', '년 ')) + '월 한눈에 보기</h3><p class="lede">' + IS.length + '개 호, 기사 ' + all.length + '건. 매일의 머리기사를 날짜순으로 모았습니다.</p>' +
+      '<div class="chips">' + byCat.map(x => '<span class="chip" style="cursor:default">' + esc(x[0]) + '<small>' + x[1] + '</small></span>').join('') + '</div>' +
+      top.map(({i, n}) => '<div class="item"><span class="tag' + (n.cat === '생활·일정' ? ' life' : '') + '">' + esc(n.cat) + '</span><span class="meta">' + esc(fd(i.date)) + ' · 제' + esc(i.issue) + '호</span><h4>' + esc(n.title) + '</h4><details><summary>요약 보기</summary><p>' + esc(n.summary) + '</p></details><div class="meta">' + (n.url ? '<a href="' + esc(n.url) + '" target="_blank" rel="noopener">' + esc(n.src || '원문') + '</a> · ' : '') + '<a href="index.html?d=' + esc(i.date) + '">그날 호 보기</a></div></div>').join('');
   } else if(view === 'cats'){
     const count = c => news.filter(n => c === '전체' || n.cat === c).length;
     $('chips').innerHTML = ['전체'].concat(A.cats).filter(c => count(c)).map(c => '<button class="chip" data-c="' + esc(c) + '" aria-pressed="' + (c === cat) + '">' + esc(c) + '<small>' + count(c) + '</small></button>').join('');
@@ -144,7 +156,7 @@ const render = () => {
   $('out').innerHTML = h || '<p class="empty">해당하는 내용이 없습니다.</p>';
 };
 document.querySelector('[role=tablist]').addEventListener('click', e => { const b = e.target.closest('[data-v]'); if(b){ view = b.dataset.v; store.set('view', view); render(); } });
-$('chips').addEventListener('click', e => { const b = e.target.closest('[data-c],[data-k]'); if(!b) return; if(b.dataset.c){ cat = b.dataset.c; store.set('cat', cat); } else { kind = b.dataset.k; store.set('kind', kind); } render(); });
+$('chips').addEventListener('click', e => { const b = e.target.closest('[data-c],[data-k],[data-m]'); if(!b) return; if(b.dataset.m){ mon = b.dataset.m; store.set('mon', mon); } else if(b.dataset.c){ cat = b.dataset.c; store.set('cat', cat); } else { kind = b.dataset.k; store.set('kind', kind); } render(); });
 document.addEventListener('click', e => { const b = e.target.closest('[data-say]'); if(!b) return; try { const sy = window.speechSynthesis; sy.cancel(); const u = new SpeechSynthesisUtterance(b.dataset.say); const v = sy.getVoices().find(v => /^es/i.test(v.lang)); u.lang = v ? v.lang : 'es-419'; if(v) u.voice = v; u.rate = 0.9; sy.speak(u); } catch(err){} });
 $('q').addEventListener('input', render);
 render();
