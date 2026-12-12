@@ -131,6 +131,422 @@ window.ARCHIVE = {
    }
   },
   {
+   "issue": 10,
+   "date": "2026-12-11",
+   "note": "폭풍 이후 전기·물 복구와 이재민 지원이 이어지는 가운데 급식 입찰 취소가 발표됐습니다. 이 호의 기사는 나중에 원문을 다시 확인해 채웠고, 표현은 당시 그대로입니다.",
+   "news": [
+    {
+     "kind": "lead",
+     "tag": "급식",
+     "cat": "보건·교육·사회",
+     "date": "2026-12-11",
+     "title": "알리아나 대통령, 학교급식 Hambre Cero 3개 지역 입찰 취소 지시",
+     "summary": "알리아나 대통령은 11일(금) 사회개발부(장관 타데오 로하스)에 2027~2030년 학교급식 Hambre Cero 입찰 가운데 아순시온·센트랄·프레시덴테 아예스 지역분을 취소하라고 지시했다고 밝혔습니다. 결정은 결의 1149/2026호로 이루어졌습니다. 새 예산 전망에 맞춰 자원 효율을 높이고, 식품 질과 내년 급식 연속성은 지키겠다는 설명입니다. 이 사업은 15개 주정부가 운영하며 2026년에 3억 7천만 달러가 넘는 자금을 다뤘습니다.",
+     "url": "https://www.lanacion.com.py/politica/2026/12/11/alliana-ordeno-cancelar-licitacion-de-hambre-cero-en-busca-de-mayor-eficiencia/",
+     "src": "La Nación"
+    },
+    {
+     "kind": "brief",
+     "tag": "교육",
+     "cat": "정치·외교",
+     "date": "2026-12-11",
+     "title": "마이다나, 교육과학부 장관 취임 선서…학교를 이재민 대피소로 제공",
+     "summary": "알리아나 대통령이 11일(금) 변호사 데를리스 마이다나에게 교육과학부 장관 취임 선서를 받았습니다. 마이다나 장관은 폭풍과 침수 피해자를 위해 아순시온, 리삼보, 콘셉시온의 학교 세 곳이 이미 대피소로 쓰이고 있다고 밝혔습니다. 아순시온에서는 시청과 협의해 쿠바 공화국 학교 등을 질서 있게 열고 있다고 합니다.",
+     "url": "https://www.lanacion.com.py/politica/2026/12/11/maidana-jura-como-titular-del-mec-y-pone-a-disposicion-escuelas-para-refugios/",
+     "src": "La Nación"
+    },
+    {
+     "kind": "brief",
+     "tag": "수출",
+     "cat": "경제·금융",
+     "date": "2026-12-11",
+     "title": "11월까지 수출·수입 총액 24.2% 증가…대두류가 견인",
+     "summary": "중앙은행의 무역 보고서에 따르면 1~11월 총 교역액은 194억 9,490만 달러로 전년 동기보다 24.2% 늘었습니다. 등록 수출은 123억 4,710만 달러로 19.0% 늘었고, 재수출은 48억 8,140만 달러로 16.8% 늘었습니다. 증가는 대두와 대두박, 대두유 등 대두 계열이 주도했습니다.",
+     "url": "https://www.lanacion.com.py/negocios/2026/12/11/exportaciones-mantienen-dinamismo-con-crecimiento-de-242-al-cierre-de-noviembre/",
+     "src": "La Nación"
+    },
+    {
+     "kind": "brief",
+     "tag": "보건",
+     "cat": "보건·교육·사회",
+     "date": "2026-12-11",
+     "title": "뎅기 확진 3주째 없지만 의심 신고 주 383건으로 늘어",
+     "summary": "보건부는 46~48주차에 뎅기 확진이 없었고 집단 발생이나 사망도 없다고 밝혔습니다. 다만 의심 신고는 주 평균 383건으로 늘고 있고, 아순시온, 센트랄 등 11개 지역에서 두드러집니다. 올해 누적 확진은 294건이며 치쿤구니야는 변화가 없습니다. 보건부는 모기 번식지를 없애고 자가 약 복용을 피하라고 당부했습니다.",
+     "url": "https://www.lanacion.com.py/pais/2026/12/11/dengue-en-paraguay-sin-casos-confirmados-pero-con-promedio-de-383-sospechas-por-semana/",
+     "src": "La Nación"
+    },
+    {
+     "kind": "brief",
+     "tag": "전력",
+     "cat": "생활·일정",
+     "date": "2026-12-11",
+     "title": "ANDE \"토요일까지 거의 전부 복구\"…수도권 11만 가구는 아직 정전",
+     "summary": "안데(ANDE) 사장 펠릭스 소사는 병원 100%와 아순시온의 상수도 처리장 100%에 전기가 들어왔다고 밝혔습니다. 수도권에서는 아직 11만 가구가 전기가 없고, 밤과 토요일 새벽까지 복구를 이어 거의 전부 되살리겠다는 목표입니다. 복구 순서는 병원처럼 민감한 시설과 물 공급 시설이 먼저였습니다.",
+     "url": "https://www.lanacion.com.py/politica/2026/12/11/ande-garantiza-reposicion-casi-total-del-servicio-para-manana-sabado/",
+     "src": "La Nación"
+    }
+   ],
+   "context": [],
+   "theme": "성과 보고와 평가",
+   "phrases": [
+    {
+     "es": "¿Podría darnos un panorama de los principales resultados del proyecto?",
+     "en": "Could you give us an overview of the project's main results?",
+     "ko": "사업의 주요 성과를 간단히 짚어 주시겠어요?",
+     "when": "성과 보고 회의를 시작할 때",
+     "kind": ""
+    },
+    {
+     "es": "Comparado con la línea de base, el indicador mejoró un 15 %.",
+     "en": "That's a 15 percent improvement over the baseline.",
+     "ko": "기초선과 비교하면 지표가 15% 좋아졌습니다.",
+     "when": "수치로 성과를 보고할 때",
+     "kind": ""
+    },
+    {
+     "es": "El temporal retrasó algunas actividades, pero mantenemos el cronograma general.",
+     "en": "The storm set a few activities back, but we're still on track overall.",
+     "ko": "폭풍으로 일부 활동이 늦어졌지만 전체 일정은 지키고 있습니다.",
+     "when": "외부 요인으로 생긴 지연을 설명할 때",
+     "kind": ""
+    },
+    {
+     "es": "¿Qué factores explican que no se haya alcanzado la meta?",
+     "en": "What do you think kept us from hitting the target?",
+     "ko": "목표에 못 미친 이유가 뭐라고 보세요?",
+     "when": "달성률이 낮은 지표를 짚을 때",
+     "kind": ""
+    },
+    {
+     "es": "El mantenimiento de los equipos será clave para la sostenibilidad.",
+     "en": "Keeping the equipment well maintained will be key to sustainability.",
+     "ko": "장비를 꾸준히 유지보수하는 것이 지속가능성의 핵심입니다.",
+     "when": "기자재 지원 사업을 평가할 때",
+     "kind": ""
+    },
+    {
+     "es": "Sería bueno recoger las lecciones aprendidas en la evaluación final.",
+     "en": "It'd be good to capture the lessons learned in the final evaluation.",
+     "ko": "최종 평가에 이번 사업에서 얻은 교훈도 정리해 두면 좋겠습니다.",
+     "when": "평가 범위를 협의할 때",
+     "kind": ""
+    }
+   ],
+   "guarani": null
+  },
+  {
+   "issue": 9,
+   "date": "2026-12-10",
+   "note": "폭풍의 정체가 사이클론으로 확인되고 복구가 이어진 날입니다. 이 호의 기사는 나중에 원문을 다시 확인해 채웠고, 표현은 당시 그대로입니다.",
+   "news": [
+    {
+     "kind": "lead",
+     "tag": "기상",
+     "cat": "생활·일정",
+     "date": "2026-12-10",
+     "title": "기상청 \"8~9일 폭풍은 사이클론\"…12명 사망, 나무 수천 그루 쓰러져",
+     "summary": "기상수문청은 아순시온과 센트랄을 덮친 현상이 단순한 강한 폭풍이 아니라 사이클론이었다고 확인했습니다. 이 일로 12명이 숨지고 나무 수천 그루가 쓰러졌으며 물적 피해가 컸습니다. 담당자 에두아르도 밍고는 토네이도는 아니지만 기압이 급격히 떨어지며 시속 100km 이상 바람이 불었다고 설명했습니다. 폭풍 구름이 도시보다 북쪽에 있어 바람이 그 빈 곳을 메우려 몰려든 것이라는 설명입니다.",
+     "url": "https://www.lanacion.com.py/pais/2026/12/10/meteorologia-confirma-que-el-temporal-fue-un-ciclon/",
+     "src": "La Nación"
+    },
+    {
+     "kind": "brief",
+     "tag": "재난",
+     "cat": "생활·일정",
+     "date": "2026-12-10",
+     "title": "SEN, 침수·강우 피해 6,000여 가구 지원…비상 예산 약 840억 과라니",
+     "summary": "아르세니오 사라테 SEN 장관에 따르면 12월 4일까지 6,000가구(3만 명 이상)를 지원했습니다. 콘셉시온, 산 페드로, 프레시덴테 아예스, 아순시온, 알토 파라나 등지에 식량, 매트리스, 함석판, 합판, 기둥을 보냈습니다. 접근이 어려운 산 페르난도에는 12,800kg을 공중 수송으로 전달했습니다. 제목에는 쓸 수 있는 자금이 약 840억 과라니(G. 84.000 millones)라고 적혀 있습니다.",
+     "url": "https://www.lanacion.com.py/pais/2026/12/10/sen-asiste-a-mas-de-6000-familias-ante-inundaciones-y-dispone-de-g-84000-millones/",
+     "src": "La Nación"
+    },
+    {
+     "kind": "brief",
+     "tag": "외교",
+     "cat": "정치·외교",
+     "date": "2026-12-10",
+     "title": "대만 대사관, 폭풍 피해에 인도적 지원 발표…대통령은 로마 방문 취소",
+     "summary": "대만(중화민국) 대사관이 10일(목) 파라과이에 인도적 지원을 하겠다고 밝혔습니다. 12명이 숨지고 전기와 상수도가 끊긴 상황에서 동맹국으로서 돕겠다는 내용입니다. 알리아나 대통령은 30일 비상사태를 선포하고 수요일 새벽 비상 내각을 꾸렸으며, 피해 가족을 돕고 복구를 조율하기 위해 로마 방문을 취소했다고 합니다. 지원 규모와 품목은 이 기사에 나오지 않습니다.",
+     "url": "https://www.lanacion.com.py/politica/2026/12/10/taiwan-brindara-ayuda-humanitaria-a-paraguay-tras-temporal/",
+     "src": "La Nación"
+    },
+    {
+     "kind": "brief",
+     "tag": "금융",
+     "cat": "경제·금융",
+     "date": "2026-12-10",
+     "title": "중앙은행, 우에노 자산·부채 이전 입찰 마감 11일로 연장",
+     "summary": "중앙은행(BCP)은 우에노 은행의 자산과 부채를 이전받을 금융기관의 제안 접수 기한을 11일(금)까지로 늦췄습니다. 폭풍으로 전기와 인터넷, 전산망이 끊겨 절차를 지키기 어려웠기 때문입니다. 예금자들의 돈이 돌아오는 시점이 이 절차에 달려 있습니다.",
+     "url": "https://www.lanacion.com.py/negocios/2026/12/10/bcp-extiende-plazo-para-recibir-ofertas-sobre-activos-y-pasivos-de-ueno-bank/",
+     "src": "La Nación"
+    },
+    {
+     "kind": "brief",
+     "tag": "인프라",
+     "cat": "인프라·디지털",
+     "date": "2026-12-10",
+     "title": "루케 메가 고가도로, 상판 콘크리트 타설 시작",
+     "summary": "시공사 연합 \"루타스 델 에스테\"가 루케 시내를 가로지르는 메가 고가도로의 상판 콘크리트 타설을 시작했다고 밝혔습니다. 총연장은 3,740m, 편도 2차로 2개 차도이고 지상에서 11~12m 높이입니다. 보 설치를 위해 포르투갈에서 거치 장비를 들여왔다고 합니다. 완공되면 아순시온과 루케, 이파카라이 사이 이동이 나아질 것으로 보입니다.",
+     "url": "https://www.lanacion.com.py/negocios/2026/12/10/megaviaducto-de-luque-avanza-con-el-hormigonado-de-la-estructura/",
+     "src": "La Nación"
+    }
+   ],
+   "context": [],
+   "theme": "현장 방문과 모니터링",
+   "phrases": [
+    {
+     "es": "Nos gustaría visitar el sitio del proyecto la próxima semana.",
+     "en": "We'd love to come out and see the project site next week.",
+     "ko": "다음 주에 사업 현장을 한번 둘러보고 싶습니다.",
+     "when": "현장 방문 일정을 처음 제안할 때",
+     "kind": ""
+    },
+    {
+     "es": "¿Quién nos va a acompañar durante el recorrido?",
+     "en": "Who'll be showing us around?",
+     "ko": "현장은 어느 분이 안내해 주시나요?",
+     "when": "현장 도착 전, 안내자를 확인할 때",
+     "kind": ""
+    },
+    {
+     "es": "¿El temporal causó algún daño en las instalaciones?",
+     "en": "Did the storm do any damage to the facilities?",
+     "ko": "이번 폭풍으로 시설에 피해는 없었나요?",
+     "when": "재난 뒤 현장 상태를 먼저 물을 때",
+     "kind": ""
+    },
+    {
+     "es": "¿Podría mostrarnos cómo se usa el equipo en la práctica?",
+     "en": "Could you walk us through how you actually use the equipment?",
+     "ko": "장비를 실제로 어떻게 쓰시는지 보여 주시겠어요?",
+     "when": "기증 장비의 활용 실태를 확인할 때",
+     "kind": ""
+    },
+    {
+     "es": "Me gustaría hablar también con algunos beneficiarios.",
+     "en": "I'd also like to hear from some of the people the project serves.",
+     "ko": "수혜자 몇 분과도 직접 이야기를 나눠 보고 싶습니다.",
+     "when": "담당자 설명 외에 현장 목소리를 듣고 싶을 때",
+     "kind": ""
+    },
+    {
+     "es": "Vamos a dejar constancia de esto en el informe de monitoreo.",
+     "en": "We'll make a note of this in the monitoring report.",
+     "ko": "이 내용은 모니터링 보고서에 기록해 두겠습니다.",
+     "when": "현장에서 확인한 문제를 공식화할 때",
+     "kind": ""
+    }
+   ],
+   "guarani": null
+  },
+  {
+   "issue": 8,
+   "date": "2026-12-09",
+   "note": "8일 밤 아순시온을 덮친 폭풍의 피해 수습이 시작된 날입니다. 이 호의 기사는 나중에 원문을 다시 확인해 채웠고, 표현은 당시 그대로입니다.",
+   "news": [
+    {
+     "kind": "lead",
+     "tag": "보건",
+     "cat": "보건·교육·사회",
+     "date": "2026-12-09",
+     "title": "폭풍 뒤 보건부, 응급·필수 진료 우선…예정 수술과 외래는 다시 잡는다",
+     "summary": "8일 밤부터 9일 새벽까지 이어진 폭풍으로 지금까지 11명이 숨졌습니다. 보건부 산하 전문병원들은 응급 진료와 필수 서비스 유지를 최우선으로 두고, 예정된 수술과 외래 진료는 운영 여건이 회복된 뒤 다시 잡기로 했습니다. 급한 수술은 병원 사정에 따라 하고 필요하면 다른 병원으로 연계합니다. 정부는 대통령령 제7320호로 아순시온과 센트랄·코르디예라·프레시덴테 아예스·보케론·알토 파라과이 주에 30일간 비상사태를 선포했습니다.",
+     "url": "https://www.lanacion.com.py/pais/2026/12/09/tras-el-temporal-salud-publica-priorizara-urgencias-y-servicios-esenciales/",
+     "src": "La Nación"
+    },
+    {
+     "kind": "brief",
+     "tag": "세금",
+     "cat": "경제·금융",
+     "date": "2026-12-09",
+     "title": "국세청, 7~10일 납부기한을 11일로 미뤄…정전·인터넷 장애 반영",
+     "summary": "국세청(DNIT)은 12월 7·8·9·10일이던 세금 납부기한을 모두 11일(금)로 옮겼습니다. 폭풍으로 인터넷과 전력이 끊겨 신고와 납부가 어려워졌기 때문입니다. 해당 기간 납세자는 11일을 새 기한으로 보면 됩니다.",
+     "url": "https://www.lanacion.com.py/negocios/2026/12/09/dnit-posterga-vencimientos-impositivos-hasta-el-11-de-diciembre/",
+     "src": "La Nación"
+    },
+    {
+     "kind": "brief",
+     "tag": "공여",
+     "cat": "공여기관",
+     "date": "2026-12-09",
+     "title": "산업통상부, UAE 기증 발표…지붕 자재 20만 장과 매트리스 1만 3,500개를 SEN에 전달",
+     "summary": "산업통상부(MIC)는 아랍에미리트 정부와 협력해 함석판 20만 장과 매트리스 1만 3,500개를 국가비상사무국에 제공한다고 밝혔습니다. 집에 피해를 본 가구를 돕는 물품입니다. 부처는 전기톱 인력이 탄 트럭 11대도 보내 주요 도로의 나무를 치우게 했고, 기업에는 근로자가 안전하게 이동할 수 있도록 근무 시간을 유연하게 해 달라고 요청했습니다.",
+     "url": "https://www.lanacion.com.py/negocios/2026/12/09/mic-anuncia-donacion-de-emiratos-arabes-unidos-y-solicita-flexibilidad-para-los-trabajadores/",
+     "src": "La Nación"
+    },
+    {
+     "kind": "brief",
+     "tag": "도로",
+     "cat": "인프라·디지털",
+     "date": "2026-12-09",
+     "title": "공공사업부, 자체 인력과 계약업체를 동원해 쓰러진 나무 치우기",
+     "summary": "공공사업통신부(MOPC)는 대통령 지시에 따라 아순시온으로 들어오는 주요 도로를 먼저 치우고 있습니다. 바루하 장관은 계약업체에도 지원을 요청했고, 아순시온과 수도권의 큰 도로와 연결 도로에 인력을 집중하고 있다고 밝혔습니다. 통신이 불안해 피해 규모 진단은 아직 내놓지 않았습니다.",
+     "url": "https://www.lanacion.com.py/negocios/2026/12/09/mopc-moviliza-cuadrillas-propias-y-de-contratistas-para-despejar-rutas-y-avenidas/",
+     "src": "La Nación"
+    },
+    {
+     "kind": "brief",
+     "tag": "노동",
+     "cat": "경제·금융",
+     "date": "2026-12-09",
+     "title": "노동부, 우에노·바스케스 그룹 전 근로자 퇴직금 선지급 신청 접수",
+     "summary": "노동부(MTESS)가 우에노 은행과 바스케스 그룹 전 근로자를 위한 선지급 신청 시스템을 열었습니다. 전자신원으로 로그인해 조건을 읽고 신청하며, 접수는 9일부터 15일 밤 11시 59분까지입니다. 선지급은 최저임금 5배, 즉 1,522만 과라니까지이고 초과분은 각 회사의 청산 절차를 기다려야 합니다.",
+     "url": "https://www.lanacion.com.py/negocios/2026/12/09/mtess-habilita-sistema-para-el-pago-de-adelanto-a-exempleados-del-grupo-vazquez/",
+     "src": "La Nación"
+    }
+   ],
+   "context": [],
+   "theme": "협의의사록(R/D)·MOU 협상",
+   "phrases": [
+    {
+     "es": "Quisiéramos revisar juntos el borrador del Registro de Discusiones.",
+     "en": "We'd like to go through the draft Record of Discussions together.",
+     "ko": "협의의사록(R/D) 초안을 함께 한번 검토했으면 합니다.",
+     "when": "R/D 협의 회의를 시작할 때",
+     "kind": ""
+    },
+    {
+     "es": "¿Podríamos ajustar un poco la redacción del artículo 3?",
+     "en": "Could we tweak the wording in Article 3 a bit?",
+     "ko": "3조 문구를 조금 다듬어도 될까요?",
+     "when": "문안의 표현을 고치자고 제안할 때",
+     "kind": ""
+    },
+    {
+     "es": "Esa cláusula tendríamos que consultarla con la sede en Seúl.",
+     "en": "We'd need to run that clause by our headquarters in Seoul.",
+     "ko": "그 조항은 서울 본부와 상의해 봐야 할 것 같습니다.",
+     "when": "그 자리에서 답할 수 없는 조항이 나왔을 때",
+     "kind": ""
+    },
+    {
+     "es": "Proponemos que el ministerio asuma los costos de mantenimiento del laboratorio.",
+     "en": "We'd suggest that the ministry cover the lab's maintenance costs.",
+     "ko": "실험실 유지관리비는 보건부가 맡는 것으로 제안드립니다.",
+     "when": "현지 측 부담 사항을 문안에 넣자고 할 때",
+     "kind": ""
+    },
+    {
+     "es": "En ese punto todavía no hay consenso; lo dejamos pendiente.",
+     "en": "We're not quite there yet on that point, so let's park it for now.",
+     "ko": "그 부분은 아직 의견이 모이지 않았으니 일단 보류하죠.",
+     "when": "합의가 안 된 쟁점을 다음으로 넘길 때",
+     "kind": ""
+    },
+    {
+     "es": "Una vez acordado el texto, fijamos la fecha de la firma.",
+     "en": "Once we've agreed on the text, we can set a date for the signing.",
+     "ko": "문안이 합의되면 서명 날짜를 잡도록 하겠습니다.",
+     "when": "협상 마무리 단계에서 다음 순서를 정할 때",
+     "kind": ""
+    }
+   ],
+   "guarani": null
+  },
+  {
+   "issue": 7,
+   "date": "2026-12-08",
+   "note": "카아쿠페 성모 축일 연휴가 끝나고 폭풍 경보가 이어진 날입니다. 이 호의 기사는 나중에 원문을 다시 확인해 채웠고, 표현은 당시 그대로입니다.",
+   "news": [
+    {
+     "kind": "lead",
+     "tag": "순례",
+     "cat": "생활·일정",
+     "date": "2026-12-08",
+     "title": "카아쿠페 성모 축제에 약 300만 명 추산…지역 경제 효과 약 3천만 달러",
+     "summary": "카아쿠페 시장은 최근 끝난 성모 축제에 약 300만 명이 다녀갔다고 추산했습니다. 이 인파가 지역에 약 3천만 달러의 경제 효과를 냈다고 보고, 규모가 예년을 넘어섰다고 평가했습니다. 그는 우에노 은행 사태 이후 힘든 사람들이 의지할 곳을 찾아 더 많이 왔다고 설명했습니다. 12월 7일(월)이 공휴일이어서 방문이 주말 내내 나뉘어 몰렸다는 점도 짚었습니다.",
+     "url": "https://www.lanacion.com.py/negocios/2026/12/08/alrededor-de-3-millones-de-fieles-asistieron-a-la-fiesta-mariana-de-caacupe-segun-intendente/",
+     "src": "La Nación"
+    },
+    {
+     "kind": "brief",
+     "tag": "선거",
+     "cat": "정치·외교",
+     "date": "2026-12-08",
+     "title": "선거법원 로셀 위원, 2027년 의장 취임…2028년 선거 준비 투명성 강조",
+     "summary": "선거법원(TSJE) 위원 세사르 로셀이 2027년에 의장을 맡습니다. 2027년은 2028년 총선 후보를 정할 동시 내부 경선과 여당 ANR 당직 개편 선거를 치르는 해입니다. 그는 인터뷰에서 기술 기반을 현대화하고 상시 통제와 감사로 믿을 수 있는 선거 절차를 만들겠다고 밝혔습니다. 의장직은 대외 대표와 조정 역할이 중심이고, 결정은 세 위원이 합의로 한다는 점도 설명했습니다.",
+     "url": "https://www.lanacion.com.py/politica/2026/12/08/presidencia-tsje-rossel-apunta-a-garantizar-transparencia-de-cara-a-las-elecciones-de-2028/",
+     "src": "La Nación"
+    },
+    {
+     "kind": "brief",
+     "tag": "금융",
+     "cat": "경제·금융",
+     "date": "2026-12-08",
+     "title": "우에노 은행 이사진 일부, 외부감사 법인 출신…\"감사가 왜 못 짚었나\" 의문",
+     "summary": "공개 문서를 보면 지금 기소된 우에노 이사진 일부는 은행을 감사한 대형 회계법인 등에서 일한 경력이 있습니다. 은행의 지급여력은 마지막 시점에 허용 기준에 못 미쳤는데, 반기마다 검토한 외부감사가 이를 왜 지적하지 못했는지가 쟁점입니다. 기사는 공시 자료를 근거로 사실관계를 짚은 것이고, 책임 판단은 재판 몫입니다.",
+     "url": "https://www.lanacion.com.py/negocios/2026/12/08/exempleada-de-auditora-que-avalo-numeros-de-ueno-era-directora-del-banco/",
+     "src": "La Nación"
+    },
+    {
+     "kind": "brief",
+     "tag": "기상",
+     "cat": "생활·일정",
+     "date": "2026-12-08",
+     "title": "기상청, 화요일 오후 아순시온·9개 주에 강한 비와 돌풍 특별 경보",
+     "summary": "기상수문청(DMH)은 8일(화) 오후 1시가 지나 특별 경보를 냈습니다. 동부 북·중부와 차코 중·남부에 강한 비와 천둥번개, 강한 돌풍, 우박이 올 수 있다고 했습니다. 아침 예보는 강수량 50~90mm, 돌풍 시속 약 90km를 내다봤습니다. 다음 날도 덥고 습하며 비가 이어지고, 주 후반까지 날씨가 불안정하겠다고 합니다.",
+     "url": "https://www.lanacion.com.py/pais/2026/12/08/emiten-aviso-especial-por-probables-lluvias-intensas-en-asuncion-y-nueve-departamentos/",
+     "src": "La Nación"
+    },
+    {
+     "kind": "brief",
+     "tag": "홍수",
+     "cat": "생활·일정",
+     "date": "2026-12-08",
+     "title": "SEN, 차코 600가구 구호 마치고 아순시온 바냐도스 대피 지원 계속",
+     "summary": "국가비상사무국(SEN)은 프레시덴테 아예스 주 푸에르토 피나스코의 11개 마을, 600가구에 식량 지원을 마쳤습니다. 아순시온에서는 타쿰부 남쪽 바냐도스에서 18가구를 대피시키고 13가구에 생필품 꾸러미를 전했습니다. 유키티 지역 18가구에는 지붕 자재를 나눠 줬습니다. 12세 소녀와 어머니는 구급차로 병원에 급히 옮겼다고 합니다.",
+     "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/08/sen-asiste-a-familias-en-el-chaco-y-sigue-evacuando-en-los-banados/",
+     "src": "La Nación"
+    }
+   ],
+   "context": [],
+   "theme": "예산과 집행률",
+   "phrases": [
+    {
+     "es": "¿Cuál es el nivel de ejecución presupuestaria a la fecha?",
+     "en": "How much of the budget have we spent so far?",
+     "ko": "지금까지 예산 집행률이 어느 정도인가요?",
+     "when": "사업 점검 회의에서 집행 현황을 물을 때",
+     "kind": ""
+    },
+    {
+     "es": "Llevamos un 68 % de ejecución, un poco por debajo de lo previsto.",
+     "en": "We're at 68 percent, a little behind where we planned to be.",
+     "ko": "현재 집행률은 68%로, 계획보다 조금 늦습니다.",
+     "when": "집행 현황을 보고할 때",
+     "kind": ""
+    },
+    {
+     "es": "Necesitamos que el saldo se ejecute antes del cierre del año fiscal.",
+     "en": "We need to get the remaining balance spent before the fiscal year closes.",
+     "ko": "남은 잔액은 회계연도 마감 전에 집행해야 합니다.",
+     "when": "연말 잔액 처리를 당부할 때",
+     "kind": ""
+    },
+    {
+     "es": "¿Sería posible reasignar parte del presupuesto a la emergencia por la crecida?",
+     "en": "Would it be possible to reallocate some of the budget to the flood response?",
+     "ko": "예산 일부를 이번 홍수 대응에 돌릴 수 있을까요?",
+     "when": "예산 전용 가능성을 조심스럽게 물을 때",
+     "kind": ""
+    },
+    {
+     "es": "La contrapartida local todavía no está incluida en el presupuesto 2027.",
+     "en": "The local counterpart contribution still hasn't been included in the 2027 budget.",
+     "ko": "현지 측 분담금이 아직 2027년 예산에 반영되지 않았습니다.",
+     "when": "카운터파트 기관의 분담금 확보를 점검할 때",
+     "kind": ""
+    },
+    {
+     "es": "Le pedimos que nos envíe el informe de gastos con los comprobantes.",
+     "en": "Could you send us the expense report along with the receipts?",
+     "ko": "지출 보고서를 증빙 서류와 함께 보내 주시겠어요?",
+     "when": "정산 서류를 요청할 때",
+     "kind": ""
+    }
+   ],
+   "guarani": null
+  },
+  {
    "issue": 6,
    "date": "2026-12-07",
    "note": "7일(월)·8일(화)은 카아쿠페 성모 축일 연휴입니다. 오늘부터 표현은 업무 3문장과 생활 3문장으로 나뉘고, 뉴스도 업무와 생활을 섞었습니다. 오늘 주제는 연휴 뒤 일정 조정과 시장 장보기입니다.",
@@ -580,7 +996,7 @@ window.ARCHIVE = {
    "tip": "panorama = 전체 그림, 개요. 영어로 give us a panorama라고 하지 않고 give us an overview 또는 take us through the main results라고 합니다.",
    "kind": "",
    "d": "2026-12-11",
-   "theme": ""
+   "theme": "성과 보고와 평가"
   },
   {
    "es": "Comparado con la línea de base, el indicador mejoró un 15 %.",
@@ -590,7 +1006,7 @@ window.ARCHIVE = {
    "tip": "línea de base = 기초선(baseline). 파라과이 문서에는 de 없이 línea base도 자주 보입니다. 영어는 the indicator improved by 15%보다 a 15 percent improvement over the baseline이 보고에서 자연스럽습니다.",
    "kind": "",
    "d": "2026-12-11",
-   "theme": ""
+   "theme": "성과 보고와 평가"
   },
   {
    "es": "El temporal retrasó algunas actividades, pero mantenemos el cronograma general.",
@@ -600,7 +1016,7 @@ window.ARCHIVE = {
    "tip": "cronograma = 일정표, retrasar = 늦추다. 영어로 we maintain the general schedule이라고 직역하면 어색하고, still on track overall이 실제로 쓰는 말입니다.",
    "kind": "",
    "d": "2026-12-11",
-   "theme": ""
+   "theme": "성과 보고와 평가"
   },
   {
    "es": "¿Qué factores explican que no se haya alcanzado la meta?",
@@ -610,7 +1026,7 @@ window.ARCHIVE = {
    "tip": "explicar que 뒤에 부정 사실이 오면 접속법(se haya alcanzado)을 씁니다. 영어로 What factors explain...은 보고서 문체라, 회의에서는 What kept us from...? 또는 What got in the way?라고 묻습니다.",
    "kind": "",
    "d": "2026-12-11",
-   "theme": ""
+   "theme": "성과 보고와 평가"
   },
   {
    "es": "El mantenimiento de los equipos será clave para la sostenibilidad.",
@@ -620,7 +1036,7 @@ window.ARCHIVE = {
    "tip": "오늘 IPS 장비 감사 기사와 바로 이어지는 문장입니다. ser clave para = ~에 핵심이다. 영어도 be key to 다음에 명사나 -ing가 옵니다.",
    "kind": "",
    "d": "2026-12-11",
-   "theme": ""
+   "theme": "성과 보고와 평가"
   },
   {
    "es": "Sería bueno recoger las lecciones aprendidas en la evaluación final.",
@@ -630,7 +1046,7 @@ window.ARCHIVE = {
    "tip": "Sería bueno + 동사원형은 부드러운 제안입니다. recoger는 '모아 담다'로, 영어로는 collect보다 capture the lessons learned가 개발협력 업계에서 굳어진 표현입니다.",
    "kind": "",
    "d": "2026-12-11",
-   "theme": ""
+   "theme": "성과 보고와 평가"
   },
   {
    "es": "Nos gustaría visitar el sitio del proyecto la próxima semana.",
@@ -640,7 +1056,7 @@ window.ARCHIVE = {
    "tip": "Nos gustaría + 동사원형은 Queremos보다 부드러운 희망 표현입니다. 영어로 visit the site도 맞지만, 말로는 come out and see가 더 자연스럽고 따뜻하게 들립니다.",
    "kind": "",
    "d": "2026-12-10",
-   "theme": ""
+   "theme": "현장 방문과 모니터링"
   },
   {
    "es": "¿Quién nos va a acompañar durante el recorrido?",
@@ -650,7 +1066,7 @@ window.ARCHIVE = {
    "tip": "recorrido = 둘러보기, 순회 동선. 영어로 accompany us during the tour라고 직역하면 딱딱하고, show us around가 실제로 쓰는 말입니다.",
    "kind": "",
    "d": "2026-12-10",
-   "theme": ""
+   "theme": "현장 방문과 모니터링"
   },
   {
    "es": "¿El temporal causó algún daño en las instalaciones?",
@@ -660,7 +1076,7 @@ window.ARCHIVE = {
    "tip": "temporal은 강풍과 비가 함께 오는 폭풍우로, 요즘 파라과이 뉴스에 매일 나옵니다. algún은 의문문에서 '혹시 무슨'이라는 느낌을 줍니다.",
    "kind": "",
    "d": "2026-12-10",
-   "theme": ""
+   "theme": "현장 방문과 모니터링"
   },
   {
    "es": "¿Podría mostrarnos cómo se usa el equipo en la práctica?",
@@ -670,7 +1086,7 @@ window.ARCHIVE = {
    "tip": "mostrar + nos를 동사 뒤에 붙여 mostrarnos가 됩니다. 영어로는 show us도 되지만 단계별로 보여 달라는 뜻이면 walk us through가 딱 맞습니다.",
    "kind": "",
    "d": "2026-12-10",
-   "theme": ""
+   "theme": "현장 방문과 모니터링"
   },
   {
    "es": "Me gustaría hablar también con algunos beneficiarios.",
@@ -680,7 +1096,7 @@ window.ARCHIVE = {
    "tip": "개발협력 영어에서도 beneficiaries를 쓰지만, 대화에서는 the people the project serves처럼 사람 중심으로 말하는 경우가 많습니다. hear from은 '의견을 듣다'라는 뜻입니다.",
    "kind": "",
    "d": "2026-12-10",
-   "theme": ""
+   "theme": "현장 방문과 모니터링"
   },
   {
    "es": "Vamos a dejar constancia de esto en el informe de monitoreo.",
@@ -690,7 +1106,7 @@ window.ARCHIVE = {
    "tip": "dejar constancia de = 공식 기록으로 남기다. 영어로 leave a record라고 직역하기보다 make a note of 또는 note this in the report라고 합니다.",
    "kind": "",
    "d": "2026-12-10",
-   "theme": ""
+   "theme": "현장 방문과 모니터링"
   },
   {
    "es": "Quisiéramos revisar juntos el borrador del Registro de Discusiones.",
@@ -700,7 +1116,7 @@ window.ARCHIVE = {
    "tip": "R/D는 스페인어 문서에서 흔히 Registro de Discusiones라고 씁니다. Quisiéramos(querer 접속법 과거)는 Queremos보다 훨씬 부드러운 '~했으면 합니다'입니다.",
    "kind": "",
    "d": "2026-12-09",
-   "theme": ""
+   "theme": "협의의사록(R/D)·MOU 협상"
   },
   {
    "es": "¿Podríamos ajustar un poco la redacción del artículo 3?",
@@ -710,7 +1126,7 @@ window.ARCHIVE = {
    "tip": "redacción = 문구, 표현 방식. 내용 자체를 바꾸자는 게 아니라는 뜻을 담으려면 modificar보다 ajustar가 덜 부담스럽습니다. 영어도 modify보다 tweak가 가볍게 들립니다.",
    "kind": "",
    "d": "2026-12-09",
-   "theme": ""
+   "theme": "협의의사록(R/D)·MOU 협상"
   },
   {
    "es": "Esa cláusula tendríamos que consultarla con la sede en Seúl.",
@@ -720,7 +1136,7 @@ window.ARCHIVE = {
    "tip": "목적어(Esa cláusula)를 앞으로 빼면 동사 뒤에 대명사 la를 다시 붙입니다(consultarla). 영어로 consult it with headquarters보다 run it by headquarters가 실무에서 훨씬 자연스럽습니다.",
    "kind": "",
    "d": "2026-12-09",
-   "theme": ""
+   "theme": "협의의사록(R/D)·MOU 협상"
   },
   {
    "es": "Proponemos que el ministerio asuma los costos de mantenimiento del laboratorio.",
@@ -730,7 +1146,7 @@ window.ARCHIVE = {
    "tip": "proponer que 뒤에는 접속법(asuma)이 옵니다. 오늘 소개한 KOICA 보건 실험실 사업과 바로 이어지는 문장입니다. 영어로 assume the costs라고 직역하기보다 cover the costs라고 합니다.",
    "kind": "",
    "d": "2026-12-09",
-   "theme": ""
+   "theme": "협의의사록(R/D)·MOU 협상"
   },
   {
    "es": "En ese punto todavía no hay consenso; lo dejamos pendiente.",
@@ -740,7 +1156,7 @@ window.ARCHIVE = {
    "tip": "dejar pendiente = 미결로 두다, 보류하다. 영어로 There is no consensus라고 하면 딱 잘라 말하는 느낌이라, 회의에서는 We're not quite there yet처럼 돌려 말합니다.",
    "kind": "",
    "d": "2026-12-09",
-   "theme": ""
+   "theme": "협의의사록(R/D)·MOU 협상"
   },
   {
    "es": "Una vez acordado el texto, fijamos la fecha de la firma.",
@@ -750,7 +1166,7 @@ window.ARCHIVE = {
    "tip": "Una vez + 과거분사 = ~하고 나면. firma는 '서명'이고 서명식은 ceremonia de firma라고 합니다.",
    "kind": "",
    "d": "2026-12-09",
-   "theme": ""
+   "theme": "협의의사록(R/D)·MOU 협상"
   },
   {
    "es": "¿Cuál es el nivel de ejecución presupuestaria a la fecha?",
@@ -760,7 +1176,7 @@ window.ARCHIVE = {
    "tip": "ejecución presupuestaria = 예산 집행, a la fecha = 현재까지. 영어로 What is the level of budget execution?라고 직역하면 딱딱하고, 회의에서는 How much have we spent so far?라고 묻습니다.",
    "kind": "",
    "d": "2026-12-08",
-   "theme": ""
+   "theme": "예산과 집행률"
   },
   {
    "es": "Llevamos un 68 % de ejecución, un poco por debajo de lo previsto.",
@@ -770,7 +1186,7 @@ window.ARCHIVE = {
    "tip": "llevar + 수치 = 지금까지 ~만큼 했다. por debajo de lo previsto = 예상보다 낮게. 반대는 por encima de lo previsto입니다.",
    "kind": "",
    "d": "2026-12-08",
-   "theme": ""
+   "theme": "예산과 집행률"
   },
   {
    "es": "Necesitamos que el saldo se ejecute antes del cierre del año fiscal.",
@@ -780,7 +1196,7 @@ window.ARCHIVE = {
    "tip": "Necesitamos que 뒤에는 접속법(se ejecute)이 옵니다. saldo = 잔액. 영어는 execute the balance가 아니라 spend the balance라고 합니다.",
    "kind": "",
    "d": "2026-12-08",
-   "theme": ""
+   "theme": "예산과 집행률"
   },
   {
    "es": "¿Sería posible reasignar parte del presupuesto a la emergencia por la crecida?",
@@ -790,7 +1206,7 @@ window.ARCHIVE = {
    "tip": "crecida는 강물이 불어 넘치는 것으로, 요즘 파라과이 뉴스에 매일 나옵니다. 영어에서 예산은 reallocate, 사람은 reassign이라 구분해 씁니다.",
    "kind": "",
    "d": "2026-12-08",
-   "theme": ""
+   "theme": "예산과 집행률"
   },
   {
    "es": "La contrapartida local todavía no está incluida en el presupuesto 2027.",
@@ -800,7 +1216,7 @@ window.ARCHIVE = {
    "tip": "contrapartida (local) = 현지 정부가 내는 분담금으로, R/D와 사업 협의에서 자주 나옵니다. 영어로는 counterpart contribution 또는 counterpart funding이라고 합니다.",
    "kind": "",
    "d": "2026-12-08",
-   "theme": ""
+   "theme": "예산과 집행률"
   },
   {
    "es": "Le pedimos que nos envíe el informe de gastos con los comprobantes.",
@@ -810,7 +1226,7 @@ window.ARCHIVE = {
    "tip": "pedir que + 접속법(envíe). comprobante는 영수증·증빙 전반을, factura는 세금 영수증을 말합니다. 영어로 We ask you to send...는 지시처럼 들려서 Could you send...?로 부탁합니다.",
    "kind": "",
    "d": "2026-12-08",
-   "theme": ""
+   "theme": "예산과 집행률"
   },
   {
    "es": "¿Sería posible reprogramar la reunión para la próxima semana?",
