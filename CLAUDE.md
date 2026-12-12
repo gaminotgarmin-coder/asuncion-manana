@@ -4,12 +4,12 @@
 
 ## 파일
 - `editions/YYYY-MM-DD.js` 각 호 데이터 (`window.EDITION = {...}`). **매일 새 파일 하나만 추가.**
-- `edition.js`, `archive.js` 는 `node build.js` 가 자동 생성 (손으로 고치지 않음)
+- `edition.js`, `archive.js` 는 `node build.js` 가 자동 생성 (손으로 고치지 않음). archive.js 에는 날짜별 호, 분야별 기사, 표현 DB(모든 호의 표현 + review 에 남은 표현), 과라니어 목록이 들어감
 - `index.html`, `archive.html`, `build.js` 는 요청 없이 고치지 않음
 
 ## 매일 절차
 1. `editions/` 에서 가장 최근 파일을 읽어 issue 번호, phrases.items, phrases.theme, review, watch 를 파악.
-2. 뉴스 조사. **업무 5 : 생활 5 정도로 균형**: 업무(KOICA·외교·정책·공여기관)와 생활(날씨·교통·물가·치안·보건 경보·공휴일·축제·음식·축구·문화·여행) 기사를 반반 섞음. briefs 4~6개면 업무 2~3 + 생활 2~3. lead 는 그날 더 중요한 쪽. 생활 기사는 `cat` 을 생활·일정(또는 보건·교육·사회)로 하고, 사무소 밖 일상에서 쓸 만한 정보(조심할 점, 가볼 만한 곳, 먹거리)를 요약에 담음. (스페인어·한국어·영어로 각각 따로 웹 검색. 예: "KOICA Paraguay", "Corea Paraguay cooperación", "embajada de Corea Paraguay", "코이카 파라과이", "파라과이 한국", "Paraguay noticias economía hoy").
+2. 뉴스 조사. **업무 5 : 생활 5 정도로 균형**: 업무(KOICA·외교·정책·공여기관)와 생활(날씨·교통·물가·치안·보건 경보·공휴일·축제·음식·축구·문화·여행) 기사를 반반 섞음. briefs 4~6개면 업무 2~3 + 생활 2~3. lead 는 그날 더 중요한 쪽. 생활 기사는 `cat` 을 생활·일정(또는 보건·교육·사회)로 하고, 사무소 밖 일상에서 쓸 만한 정보(조심할 점, 가볼 만한 곳, 먹거리)를 요약에 담음. (스페인어·한국어·영어로 각각 따로 웹 검색. 예: "KOICA Paraguay", 한국 기사는 연합뉴스(www.yna.co.kr)·코리아헤럴드(www.koreaherald.com)에서 "코이카 파라과이"·"파라과이" 검색, "Corea Paraguay cooperación", "embajada de Corea Paraguay", "코이카 파라과이", "파라과이 한국", "Paraguay noticias economía hoy").
    우선순위: ① KOICA 파라과이 사업·봉사단·연수 ② 한-파라과이 외교·통상·투자(쇠고기 수출, 철도, KSP, EDCF 등) ③ 개발협력에 영향 주는 파라과이 정부 정책(보건, 교통, 디지털정부, 농업, 기후) ④ 다른 공여기관(JICA, IDB, EU 등) 동향 ⑤ 생활·일정(공휴일, 파업, 날씨 경보).
    지난 7일 기사 우선, 없으면 30일. 원문을 열어 날짜와 사실을 확인한 것만 씀. 전날 호에 실린 기사는 새 진전이 없으면 다시 싣지 않음. 지어내지 않음. 소식이 적으면 기사 수를 줄이고 context 에 KOICA 사업이나 파라과이 행정 체계 설명.
 3. 기사 요약은 한국어로 완전히 새로 씀(직접 인용 없음), 각 2~4문장. lead 에는 현장 실무 관점의 memo(왜 중요한지, 누구와 무슨 대화를 할지), 추측은 추측이라고 표시.

@@ -34,12 +34,23 @@ const issues = files.map(f => {
     news,
     context: (E.context || []).map(c => ({ title: c.title, text: c.text, url: c.source?.url, src: c.source?.name })),
     theme: E.phrases?.theme || '',
-    phrases: (E.phrases?.items || []).map(p => ({ es: p.es, en: p.en, ko: p.ko, when: p.when })),
+    phrases: (E.phrases?.items || []).map(p => ({ es: p.es, en: p.en, ko: p.ko, when: p.when, kind: p.kind || '' })),
     guarani: E.guarani ? { word: E.guarani.word, meaning: E.guarani.meaning } : null
   };
 }).reverse();
 
-fs.writeFileSync(path.join(__dirname, 'archive.js'), 'window.ARCHIVE = ' + JSON.stringify({ cats: CATS, issues }, null, 1) + ';\n');
+// 표현 DB: 모든 호의 오늘의 표현 + 각 호 review 에 남은 표현(원문 호가 없는 날짜 포함)을 문장 단위로 합침
+const db = new Map(), themeOf = {}, guaDb = new Map();
+files.forEach(f => {
+  const E = load(f);
+  themeOf[E.date] = E.phrases?.theme || '';
+  if (E.guarani && !guaDb.has(E.guarani.word)) guaDb.set(E.guarani.word, { word: E.guarani.word, say: E.guarani.say, meaning: E.guarani.meaning, d: E.date });
+  (E.phrases?.items || []).forEach(p => db.set(p.es, { es: p.es, en: p.en, ko: p.ko, when: p.when, tip: p.tip || '', kind: p.kind || '', d: E.date }));
+});
+files.forEach(f => (load(f).review || []).forEach(p => { if (p && p.es && !db.has(p.es)) db.set(p.es, { es: p.es, en: p.en, ko: p.ko, when: p.when, tip: p.tip || '', kind: p.kind || '', d: p.d || '' }); }));
+const dbList = [...db.values()].map(p => ({ ...p, theme: themeOf[p.d] || '' })).sort((a, b) => (b.d || '').localeCompare(a.d || ''));
+
+fs.writeFileSync(path.join(__dirname, 'archive.js'), 'window.ARCHIVE = ' + JSON.stringify({ cats: CATS, issues, db: dbList, gua: [...guaDb.values()].reverse() }, null, 1) + ';\n');
 // 최신 호를 edition.js로 복사 (index.html 기본 표시용)
 if (files.length) fs.copyFileSync(path.join(dir, files[files.length - 1]), path.join(__dirname, 'edition.js'));
 console.log('archive.js: ' + issues.length + '개 호, 최신 ' + (issues[0]?.date || '-'));

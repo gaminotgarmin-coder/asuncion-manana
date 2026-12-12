@@ -3,7 +3,7 @@
 파라과이 개발협력 실무용 개인 아침 브리핑. GitHub Pages로 배포합니다.
 
 - `index.html` 오늘 호 (`?d=YYYY-MM-DD`를 붙이면 지난 호)
-- `archive.html` 지난 호·분야별 기사·표현 모음·배경 지식
+- `archive.html` 지난 호·분야별 기사·표현 DB(업무/생활 필터, 검색, 듣기)·배경 지식
 - `editions/YYYY-MM-DD.js` 각 호 데이터 (`window.EDITION = {...}`)
 - `edition.js`, `archive.js` 는 `node build.js`가 만듭니다
 
