@@ -11,6 +11,146 @@ window.ARCHIVE = {
  ],
  "issues": [
   {
+   "issue": 12,
+   "date": "2026-12-13",
+   "note": "오늘은 월·화에 다시 오는 폭풍 경보, 닷새째 이어지는 정전·단수 항의, 대피소로 쓰이는 학교 소식을 담았습니다. 한국 쪽(연합뉴스·코리아헤럴드)에서는 파라과이·코이카 관련 새 기사를 찾지 못했습니다. 표현 주제는 행사 축사와 건배사, 그리고 식당·테레레 주문입니다.",
+   "news": [
+    {
+     "kind": "lead",
+     "tag": "기상 경보",
+     "cat": "생활·일정",
+     "date": "2026-12-13",
+     "title": "기상청 특별경보: 14~15일 최대 100mm 비와 시속 90km 돌풍",
+     "summary": "기상수문국(DMH)은 13일 오전 8시 갱신한 특별 보고서에서 14일 월요일 새벽 동부 남쪽부터 폭풍이 들어와 전국으로 번지고, 화요일 밤까지 이어지며 곳에 따라 더 강해진다고 밝혔습니다. 누적 강수량은 60~100mm, 돌풍은 시속 90km 안팎이고 잦은 번개와 우박 가능성도 있습니다. 일요일인 오늘은 33~38도의 덥고 습한 날씨이며 비는 곳곳에서 소나기 수준으로 예보됐습니다. 이미 나무와 전선이 쓰러진 곳이 많아 또 한 번의 폭풍이 오면 복구가 더뎌질 수 있습니다.",
+     "url": "https://www.hoy.com.py/nacionales/2026/12/13/alerta-por-tormentas-con-viento-de-90-kmh-y-granizo",
+     "src": "Diario HOY (폭풍 경보)"
+    },
+    {
+     "kind": "brief",
+     "tag": "정전·단수",
+     "cat": "생활·일정",
+     "date": "2026-12-13",
+     "title": "람바레·비야 엘리사 주민들, 닷새째 전기·물 없다며 도로 점거",
+     "summary": "8일 폭풍 이후 전기와 수돗물이 끊긴 람바레의 쿠아트로 모호네스·산타 로사 지역 주민들이 13일 데펜소레스 델 차코 대로를 막고 항의했습니다. 람바레와 비야 엘리사를 잇는 주요 도로가 막혀 주변 통행이 어려워졌습니다. 다른 지역에서도 주민들이 길을 막고 복구를 요구하고 있습니다. 이 방면으로 이동할 일이 있다면 우회로를 확인하는 편이 좋습니다.",
+     "url": "https://www.hoy.com.py/nacionales/2026/12/13/vecinos-de-lambare-y-villa-elisa-cortan-rutas-y-exigen-luz-y-agua-tras-cinco-dias-sin-servicios",
+     "src": "Diario HOY"
+    },
+    {
+     "kind": "brief",
+     "tag": "교통",
+     "cat": "생활·일정",
+     "date": "2026-12-13",
+     "title": "아순시온 신호등 54%만 복구…교통경찰이 교차로에서 수신호",
+     "summary": "폭풍 이후 아순시온 신호등 가운데 54%만 다시 작동합니다. 시 교통국장은 새 폭풍이 오면 고쳐 놓은 신호등도 다시 꺼질 수 있다고 경고했습니다. 신호가 꺼진 교차로에는 시 교통경찰(PMT)이 나와 차량을 정리하고, 시는 길 상황을 확인하고 신고하는 데 지도 앱 웨이즈(Waze)를 쓰라고 안내했습니다.",
+     "url": "https://www.hoy.com.py/nacionales/2026/12/13/asuncion-sigue-con-casi-la-mitad-de-sus-semaforos-fuera-de-servicio",
+     "src": "Diario HOY"
+    },
+    {
+     "kind": "brief",
+     "tag": "교육·재난 대응",
+     "cat": "보건·교육·사회",
+     "date": "2026-12-13",
+     "title": "교육부, 학교 51곳을 임시 대피소로 개방…아직 모두 사용 중은 아냐",
+     "summary": "데를리스 마이다나 교육과학부 장관은 아순시온과 7개 도에서 학교와 고등학교 51곳이 임시 대피 공간으로 열려 있다고 밝혔습니다. 대피소는 잠자리뿐 아니라 위생과 식사를 위한 장소로 쓰이며, 아직 모든 곳에 이재민이 들어오지는 않았습니다. 교육부는 주지사 사무소 등 다른 기관과 협력하고 있다고 설명했습니다.",
+     "url": "https://www.hoy.com.py/nacionales/2026/12/13/mec-habilita-51-instituciones-educativas-como-albergues-temporales-tras-el-temporal",
+     "src": "Diario HOY"
+    },
+    {
+     "kind": "brief",
+     "tag": "상수도·위생",
+     "cat": "인프라·디지털",
+     "date": "2026-12-13",
+     "title": "상수도공사(ESSAP), 아순시온 대피소에 공용 샤워장 설치한다",
+     "summary": "ESSAP 사장은 강물이 불어 집을 떠난 가족들이 머무는 대피소 전체에 공동 샤워 시설을 설치하겠다고 밝혔습니다. 현재 수도 공급기관은 수도 시설이 설치된 대피소 18곳에서 약 2,700가구가 마실 물을 받고 있다고 설명했습니다. 이재민이 물통을 채우려고 먼 곳까지 걸어가지 않게 하려는 조치입니다.",
+     "url": "https://www.hoy.com.py/nacionales/2026/12/13/instalaran-duchas-comunitarias-en-refugios-de-asuncion-para-familias-damnificadas",
+     "src": "Diario HOY"
+    },
+    {
+     "kind": "brief",
+     "tag": "지원 사기 주의",
+     "cat": "정치·외교",
+     "date": "2026-12-12",
+     "title": "비상사태청(SEN), 구호품 대가로 돈 받으면 신고하라…전용 번호 개설",
+     "summary": "SEN은 정부가 주는 아연 지붕판, 합판, 식량 꾸러미, 담요, 매트리스, 위생 키트는 전부 무료이며 팔거나 돈을 받는 것이 금지돼 있다고 알렸습니다. 부정 요구를 신고할 번호로 0986 111 001을 열었습니다. 외부 기관이 물자를 기부하거나 전달할 때는 공식 창구를 통했는지 확인하는 것이 좋겠습니다.",
+     "url": "https://www.hoy.com.py/nacionales/2026/12/12/sen-habilita-linea-para-denunciar-cobros-indebidos-por-ayuda-humanitaria",
+     "src": "Diario HOY"
+    },
+    {
+     "kind": "brief",
+     "tag": "금융",
+     "cat": "경제·금융",
+     "date": "2026-12-12",
+     "title": "중앙은행, 우에노 은행 자산 이전 또 지연…다음 주 초 첫 이전 예상",
+     "summary": "지난주에 최대 2억 5천만 과라니를 돌려받았어야 할 우에노 은행 첫 예금자 집단이 정전과 전산 장애로 아직 답을 받지 못했습니다. 은행·금융사에 자산과 부채를 넘기는 입찰은 마무리 단계이며, 계약 절차가 끝나는 다음 주 초에 첫 이전이 가능할 것으로 중앙은행(BCP)이 전망했습니다. 예정이 이미 한 번 밀렸으므로 이 일정도 달라질 수 있습니다.",
+     "url": "https://www.hoy.com.py/nacionales/2026/12/12/bcp-sigue-con-atrasos-y-estima-para-la-proxima-semana-primer-traspaso-a-bancos",
+     "src": "Diario HOY"
+    }
+   ],
+   "context": [
+    {
+     "title": "비상 대응 기사에 자주 나오는 기관 이름",
+     "text": "SEN(Secretaría de Emergencia Nacional)은 재난 대응과 구호품 배분을 맡는 비상사태청이고, DMH는 기상수문국, ANDE는 전력공사, ESSAP는 상수도공사입니다. PMT는 아순시온시 교통경찰, MEC는 교육과학부입니다. 기사 제목에서 약어를 먼저 알아보면 읽는 속도가 빨라집니다.",
+     "url": "https://www.hoy.com.py/nacionales/2026/12/12/sen-habilita-linea-para-denunciar-cobros-indebidos-por-ayuda-humanitaria",
+     "src": "Diario HOY (SEN)"
+    },
+    {
+     "title": "이번 폭풍의 피해 규모(12일 기준)",
+     "text": "8일 폭풍으로 아순시온에서 나무 약 2,000그루가 쓰러졌습니다. 이는 시 당국이 말한 종전 한 번의 폭풍 기록 800그루를 크게 넘습니다. 파라과이강 범람으로 약 4,356가구, 2만 1,700명이 집을 떠났고, 사망자는 14명으로 늘었습니다.",
+     "url": "https://www.hoy.com.py/nacionales/2026/12/12/asuncion-21700-evacuados-2000-arboles-caidos-y-unos-200-semaforos-danados",
+     "src": "Diario HOY"
+    }
+   ],
+   "theme": "행사 축사와 건배사 / 식당·테레레·카페 주문",
+   "phrases": [
+    {
+     "es": "Es un honor estar aquí con ustedes en esta ocasión.",
+     "en": "It's a real honor to be here with you all today.",
+     "ko": "오늘 이 자리에서 여러분과 함께하게 되어 영광입니다.",
+     "when": "행사 축사를 시작할 때",
+     "kind": "업무"
+    },
+    {
+     "es": "Quiero agradecer a todos los que hicieron posible este proyecto.",
+     "en": "I'd like to thank everyone who made this project possible.",
+     "ko": "이 사업을 가능하게 해 주신 모든 분께 감사드립니다.",
+     "when": "축사에서 협력 기관과 관계자에게 감사할 때",
+     "kind": "업무"
+    },
+    {
+     "es": "Brindemos por la amistad entre Corea y Paraguay.",
+     "en": "Let's raise a glass to the friendship between Korea and Paraguay.",
+     "ko": "한국과 파라과이의 우정을 위해 건배합시다.",
+     "when": "만찬이나 행사 마지막에 건배를 제의할 때",
+     "kind": "업무"
+    },
+    {
+     "es": "Una mesa para cuatro, por favor.",
+     "en": "A table for four, please.",
+     "ko": "네 명 자리로 부탁드려요.",
+     "when": "식당에 들어가서 자리를 부탁할 때",
+     "kind": "생활"
+    },
+    {
+     "es": "¿Me trae un tereré bien frío, por favor?",
+     "en": "Could I get a nice cold tereré, please?",
+     "ko": "아주 시원한 테레레 한 잔 부탁드려요.",
+     "when": "더운 날 카페나 가게에서 테레레를 시킬 때",
+     "kind": "생활"
+    },
+    {
+     "es": "¿Qué me recomienda? Hoy hace mucho calor y quiero algo fresco.",
+     "en": "What would you recommend? It's so hot today, and I'd like something refreshing.",
+     "ko": "추천해 주실래요? 오늘 너무 더워서 시원한 게 좋겠어요.",
+     "when": "메뉴를 못 고르겠을 때, 더운 날씨 이야기를 곁들여서",
+     "kind": "생활"
+    }
+   ],
+   "guarani": {
+    "word": "Eguahé porã",
+    "meaning": "어서 오세요, 환영합니다"
+   }
+  },
+  {
    "issue": 11,
    "date": "2026-12-12",
    "note": "폭풍 사망자가 13명이 됐고, 파라과이강은 아순시온에서 6.08m까지 올라 연말에 2015년 기록(7.88m)을 넘을 수 있다는 전망이 나왔습니다. 동부·차코 9개 주에 폭풍 특보가 이어지고 비는 적어도 일요일까지 온다고 합니다. 오늘 표현 주제는 문제 제기와 정중한 거절입니다.",
@@ -929,6 +1069,66 @@ window.ARCHIVE = {
  ],
  "db": [
   {
+   "es": "Es un honor estar aquí con ustedes en esta ocasión.",
+   "en": "It's a real honor to be here with you all today.",
+   "ko": "오늘 이 자리에서 여러분과 함께하게 되어 영광입니다.",
+   "when": "행사 축사를 시작할 때",
+   "tip": "en esta ocasión은 '이번 기회에'라는 뜻의 축사 단골 표현입니다. 영어는 on this occasion보다 today가 훨씬 자연스럽습니다.",
+   "kind": "업무",
+   "d": "2026-12-13",
+   "theme": "행사 축사와 건배사 / 식당·테레레·카페 주문"
+  },
+  {
+   "es": "Quiero agradecer a todos los que hicieron posible este proyecto.",
+   "en": "I'd like to thank everyone who made this project possible.",
+   "ko": "이 사업을 가능하게 해 주신 모든 분께 감사드립니다.",
+   "when": "축사에서 협력 기관과 관계자에게 감사할 때",
+   "tip": "hicieron posible = made possible 그대로입니다. 지난 일이므로 hicieron(과거)을 씁니다.",
+   "kind": "업무",
+   "d": "2026-12-13",
+   "theme": "행사 축사와 건배사 / 식당·테레레·카페 주문"
+  },
+  {
+   "es": "Brindemos por la amistad entre Corea y Paraguay.",
+   "en": "Let's raise a glass to the friendship between Korea and Paraguay.",
+   "ko": "한국과 파라과이의 우정을 위해 건배합시다.",
+   "when": "만찬이나 행사 마지막에 건배를 제의할 때",
+   "tip": "brindar por = ~을 위해 건배하다. Brindemos는 '우리 함께 ~합시다'(권유)입니다. 건배 구호는 ¡Salud!",
+   "kind": "업무",
+   "d": "2026-12-13",
+   "theme": "행사 축사와 건배사 / 식당·테레레·카페 주문"
+  },
+  {
+   "es": "Una mesa para cuatro, por favor.",
+   "en": "A table for four, please.",
+   "ko": "네 명 자리로 부탁드려요.",
+   "when": "식당에 들어가서 자리를 부탁할 때",
+   "tip": "인원은 para 뒤에 숫자만 붙이면 됩니다(para dos, para seis). 밖 자리는 afuera, 안쪽은 adentro라고 덧붙이세요.",
+   "kind": "생활",
+   "d": "2026-12-13",
+   "theme": "행사 축사와 건배사 / 식당·테레레·카페 주문"
+  },
+  {
+   "es": "¿Me trae un tereré bien frío, por favor?",
+   "en": "Could I get a nice cold tereré, please?",
+   "ko": "아주 시원한 테레레 한 잔 부탁드려요.",
+   "when": "더운 날 카페나 가게에서 테레레를 시킬 때",
+   "tip": "tereré는 얼음물에 우려 마시는 파라과이식 찬 마테차입니다. bien frío의 bien은 '아주'라는 강조입니다.",
+   "kind": "생활",
+   "d": "2026-12-13",
+   "theme": "행사 축사와 건배사 / 식당·테레레·카페 주문"
+  },
+  {
+   "es": "¿Qué me recomienda? Hoy hace mucho calor y quiero algo fresco.",
+   "en": "What would you recommend? It's so hot today, and I'd like something refreshing.",
+   "ko": "추천해 주실래요? 오늘 너무 더워서 시원한 게 좋겠어요.",
+   "when": "메뉴를 못 고르겠을 때, 더운 날씨 이야기를 곁들여서",
+   "tip": "날씨는 hace + 명사(hace calor, hace frío)로 말합니다. 오늘 기사처럼 33~38도가 되는 날 바로 쓸 수 있습니다.",
+   "kind": "생활",
+   "d": "2026-12-13",
+   "theme": "행사 축사와 건배사 / 식당·테레레·카페 주문"
+  },
+  {
    "es": "Quisiera plantear una preocupación sobre el cronograma.",
    "en": "I'd like to raise a concern about the timeline.",
    "ko": "일정과 관련해 한 가지 우려를 말씀드리고 싶습니다.",
@@ -1650,6 +1850,12 @@ window.ARCHIVE = {
   }
  ],
  "gua": [
+  {
+   "word": "Eguahé porã",
+   "say": "에구아헤 포라",
+   "meaning": "어서 오세요, 환영합니다",
+   "d": "2026-12-13"
+  },
   {
    "word": "Ndaikatúi",
    "say": "은다이카투이(첫 nd는 코로 살짝 '은' 하고 다)",
