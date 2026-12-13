@@ -142,13 +142,28 @@ header.top h1{margin-top:28px}
 .briefs li>*,.card>*,.card>:not(.tag):not(.when),.briefs h4,.briefs p,.briefs .src{grid-column:1!important;grid-row:auto!important}
 .briefs li>.tag,.briefs li>.when,.card>.tag,.card>.when{display:inline-block;margin-right:10px}
 .gua{grid-template-columns:minmax(0,1fr);gap:6px}}
+
+/* HTML-in-Canvas: 지원하는 브라우저에서만 쓰는 부가 효과 */
+.stitchCv{display:block;width:100%}
+.share{width:640px;padding:0;background:var(--paper);color:var(--ink);font:17px/1.7 "IBM Plex Sans KR","Noto Sans KR",system-ui,sans-serif}
+.share .st{height:12px}
+.share .in{padding:34px 40px 30px}
+.share .k{font-size:14px;font-weight:600;color:var(--blue)}
+.share .k.life{color:var(--green)}
+.share .e{font-family:"Literata",Georgia,"Noto Serif KR",serif;font-weight:600;font-size:34px;line-height:1.4;margin:10px 0 14px;letter-spacing:-.01em}
+.share .n{margin:0 0 4px;font-size:19px}
+.share .o{margin:0 0 18px;font-size:19px;color:var(--mute)}
+.share .t{margin:0 0 22px;padding-left:12px;border-left:2px solid var(--line);font-size:15px;color:var(--mute)}
+.share .f{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--line);padding-top:14px;font-size:14px;color:var(--mute)}
+.share .f b{color:var(--ink)}
+button.save{border-color:var(--line)}
 </style>
 </head>
 <body>
 <div class="stitch" aria-hidden="true"></div>
 <header class="top band">
   <div class="wrap">
-    <div>
+    <div id="heroText">
       <div class="brand">아순시온의 아침<span>Buenos días</span></div>
       <h1 id="dateLine">오늘 호</h1>
       <p class="note" id="note"></p>
@@ -256,6 +271,71 @@ const drawNandu = () => {
   set('dp1', nb + '건', '기사 기준 날짜');
   set('dp2', items.length + '문장', (w || l) ? '업무 ' + w + ' · 생활 ' + l : '듣기·따라 말하기');
   set('dp4', '10문제', '틀린 문장은 다시 나옵니다'); }
+
+/* ---- HTML-in-Canvas (지원 브라우저에서만 동작, 아니면 아무 변화 없음) ---- */
+const HIC = typeof CanvasRenderingContext2D !== 'undefined' && 'drawElementImage' in CanvasRenderingContext2D.prototype;
+const nextFrame = () => new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
+const cssv = n => { const p = document.createElement('i'); p.style.color = 'var(' + n + ')'; document.body.appendChild(p); const c = getComputedStyle(p).color; p.remove(); return c; };
+const makeCanvas = (child, w, h, dpr) => {
+  const c = document.createElement('canvas'); c.setAttribute('content', 'drawable');
+  c.width = Math.round(w * dpr); c.height = Math.round(h * dpr); c.style.width = w + 'px'; c.style.height = h + 'px';
+  child.setAttribute('drawable', ''); c.appendChild(child); return c;
+};
+/* 1) 머리말을 자수 땀으로 한 칸씩 채우며 나타나게 한다(1초). 끝나면 원래 글자로 되돌려 선택·읽기에 영향이 없다. */
+const stitchIn = async () => {
+  if(!HIC || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const el = $('heroText'); if(!el || sessionStorage.getItem('stitched') === document.title + (window.EDITION && EDITION.date)) return;
+  try {
+    await document.fonts.ready; await nextFrame();
+    const parent = el.parentNode, w = el.offsetWidth, h = el.offsetHeight, dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const holder = document.createElement('div'); holder.style.cssText = 'width:' + w + 'px;height:' + h + 'px';
+    parent.insertBefore(holder, el);
+    const cv = makeCanvas(el, w, h, dpr); holder.appendChild(cv);
+    await nextFrame();
+    const ctx = cv.getContext('2d');
+    ctx.drawElementImage(el, 0, 0);
+    const src = document.createElement('canvas'); src.width = cv.width; src.height = cv.height; src.getContext('2d').drawImage(cv, 0, 0);
+    const cell = 8, cols = Math.ceil(w / cell), rows = Math.ceil(h / cell), T0 = performance.now(), DUR = 1000, POP = 260;
+    const rnd = (i, j) => { const x = Math.sin(i * 12.9898 + j * 78.233) * 43758.5453; return x - Math.floor(x); };
+    const thread = [cssv('--red'), cssv('--blue'), cssv('--green')];
+    const done = () => { holder.remove(); parent.insertBefore(el, parent.firstChild); el.removeAttribute('drawable'); sessionStorage.setItem('stitched', document.title + (window.EDITION && EDITION.date)); };
+    const frame = now => {
+      const t = now - T0; ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, cv.width, cv.height);
+      for(let j = 0; j < rows; j++) for(let i = 0; i < cols; i++){
+        const start = (i / cols) * (DUR - POP) * 0.8 + rnd(i, j) * (DUR - POP) * 0.2, k = (t - start) / POP;
+        if(k <= 0) continue;
+        const x = i * cell * dpr, y = j * cell * dpr, S = cell * dpr;
+        if(k >= 1){ ctx.drawImage(src, x, y, S, S, x, y, S, S); }
+        else { ctx.save(); ctx.strokeStyle = thread[(i + j) % 3]; ctx.lineWidth = 1.4 * dpr; ctx.lineCap = 'square'; ctx.globalAlpha = 1 - k;
+          const m = S / 2, r = S * 0.28; ctx.beginPath(); ctx.moveTo(x + m - r, y + m - r); ctx.lineTo(x + m + r, y + m + r); ctx.moveTo(x + m + r, y + m - r); ctx.lineTo(x + m - r, y + m + r); ctx.stroke(); ctx.restore();
+          ctx.globalAlpha = k; ctx.drawImage(src, x, y, S, S, x, y, S, S); ctx.globalAlpha = 1; }
+      }
+      if(t < DUR + 80) requestAnimationFrame(frame); else done();
+    };
+    requestAnimationFrame(frame);
+  } catch(err){ const h = $('heroText'); if(h && !h.isConnected) location.reload(); }
+};
+/* 2) 표현 카드를 그림 파일로 저장(메신저에 공유하기 좋게). 사이트와 같은 글꼴·색으로 그려진다. */
+const saveCardImage = async (idx, btn) => {
+  const x = ((window.EDITION || {}).phrases || {}).items[idx]; if(!x) return;
+  const old = btn.textContent; btn.textContent = '만드는 중'; btn.disabled = true;
+  try {
+    await document.fonts.ready;
+    const box = document.createElement('div'); box.className = 'share';
+    const life = x.kind === '생활';
+    box.innerHTML = '<div class="st stitch"></div><div class="in">' + (x.kind ? '<div class="k' + (life ? ' life' : '') + '">' + esc(x.kind) + ' · ' + esc(x.when) + '</div>' : '') + '<div class="e" lang="es">' + esc(x.es) + '</div><p class="n" lang="en">' + esc(x.en) + '</p><p class="o">' + esc(x.ko) + '</p>' + (x.tip ? '<p class="t">' + esc(x.tip) + '</p>' : '') + '<div class="f"><b>아순시온의 아침</b><span>' + esc(EDITION.date) + '</span></div></div>';
+    const wrap = document.createElement('div'); wrap.style.cssText = 'position:fixed;left:0;top:0;width:640px;opacity:0;pointer-events:none;z-index:-1'; document.body.appendChild(wrap);
+    const cv0 = document.createElement('canvas'); wrap.appendChild(cv0); // 높이를 재기 위한 임시
+    wrap.removeChild(cv0); wrap.appendChild(box); const h = box.offsetHeight; wrap.removeChild(box);
+    const dpr = 2, cv = makeCanvas(box, 640, h, dpr); wrap.appendChild(cv); await nextFrame();
+    const ctx = cv.getContext('2d'); ctx.drawElementImage(box, 0, 0);
+    const blob = await new Promise(r => cv.toBlob(r, 'image/png')); wrap.remove();
+    const name = 'manana-' + EDITION.date + '-' + (idx + 1) + '.png', file = new File([blob], name, { type: 'image/png' });
+    if(navigator.canShare && navigator.canShare({ files: [file] })){ try { await navigator.share({ files: [file] }); } catch(e){} }
+    else { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); }
+  } catch(err){ btn.textContent = '이 브라우저에서는 저장할 수 없어요'; setTimeout(() => { btn.textContent = old; btn.disabled = false; }, 2500); return; }
+  btn.textContent = old; btn.disabled = false;
+};
 const roN = new ResizeObserver(drawNandu); roN.observe($('nandu'));
 
 /* header */
@@ -362,6 +442,10 @@ const streak = () => {
   $('streak').textContent = '테스트 ' + done.length + '일째';
 };
 streak(); build(false);
+if(HIC){
+  document.querySelectorAll('#cards .card').forEach((card, i) => { const row = card.querySelector('.row'); if(!row) return; const b = document.createElement('button'); b.type = 'button'; b.className = 'save'; b.textContent = '그림으로 저장'; b.addEventListener('click', () => saveCardImage(i, b)); row.appendChild(b); });
+  stitchIn();
+}
 }
 </script>
 </body>
