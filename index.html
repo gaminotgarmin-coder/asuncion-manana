@@ -315,12 +315,45 @@ const stitchIn = async () => {
     requestAnimationFrame(frame);
   } catch(err){ const h = $('heroText'); if(h && !h.isConnected) location.reload(); }
 };
+
+/* HTML-in-Canvas가 없는 브라우저용: 같은 모양을 캔버스에 직접 그린다 */
+const drawCardPlain = (x, dpr) => {
+  const W = 640, pad = 40, inner = W - pad * 2, ink = cssv('--ink'), mute = cssv('--mute'), paper = cssv('--paper'), line = cssv('--line');
+  const kc = x.kind === '생활' ? cssv('--green') : cssv('--blue');
+  const c = document.createElement('canvas'), g = c.getContext('2d');
+  const wrap = (text, font, maxW) => { g.font = font; const out = []; let cur = ''; for(const w of String(text).split(/(\s+)/)){ const t = cur + w; if(g.measureText(t).width > maxW && cur.trim()){ out.push(cur.trim()); cur = w.trimStart(); } else cur = t; if(g.measureText(cur).width > maxW){ let b = ''; for(const ch of cur){ if(g.measureText(b + ch).width > maxW){ out.push(b); b = ch; } else b += ch; } cur = b; } } if(cur.trim()) out.push(cur.trim()); return out; };
+  const SANS = '"IBM Plex Sans KR","Noto Sans KR",system-ui,sans-serif', SERIF = 'Literata,Georgia,"Noto Serif KR",serif';
+  const blocks = [
+    [x.kind ? x.kind + ' · ' + x.when : '', '600 14px ' + SANS, kc, 22, 8],
+    [x.es, '600 34px ' + SERIF, ink, 48, 12],
+    [x.en, '400 19px ' + SANS, ink, 32, 4],
+    [x.ko, '400 19px ' + SANS, mute, 32, 16],
+    [x.tip, '400 15px ' + SANS, mute, 26, 22]
+  ];
+  let h = 12 + 34; const lines = blocks.map(b => b[0] ? wrap(b[0], b[1], b[4] === 22 ? inner - 14 : inner) : []);
+  blocks.forEach((b, i) => { h += lines[i].length * b[3] + (lines[i].length ? b[4] : 0); });
+  h += 14 + 40;
+  c.width = W * dpr; c.height = h * dpr; g.scale(dpr, dpr); g.fillStyle = paper; g.fillRect(0, 0, W, h);
+  const cols = [cssv('--red'), cssv('--red'), cssv('--blue'), cssv('--green'), cssv('--green'), cssv('--blue')];
+  for(let X = 0, i = 0; X < W; X += 8, i++){ g.strokeStyle = cols[i % 6]; g.lineWidth = 1.6; const m = X + 4; g.beginPath(); g.moveTo(m - 3, 3); g.lineTo(m + 3, 9); g.moveTo(m + 3, 3); g.lineTo(m - 3, 9); g.stroke(); }
+  let y = 12 + 34; g.textBaseline = 'alphabetic';
+  blocks.forEach((b, i) => { g.font = b[1]; g.fillStyle = b[2]; const ind = b[4] === 22 ? 14 : 0;
+    lines[i].forEach((ln, j) => { g.fillText(ln, pad + ind, y + (j + 1) * b[3] - b[3] * 0.28); });
+    if(b[4] === 22 && lines[i].length){ g.fillStyle = line; g.fillRect(pad, y + 4, 2, lines[i].length * b[3] - 6); }
+    y += lines[i].length * b[3] + (lines[i].length ? b[4] : 0); });
+  g.fillStyle = line; g.fillRect(pad, y + 4, inner, 1);
+  g.font = '700 14px ' + SANS; g.fillStyle = ink; g.fillText('아순시온의 아침', pad, y + 34);
+  g.font = '400 14px ' + SANS; g.fillStyle = mute; g.textAlign = 'right'; g.fillText(EDITION.date, W - pad, y + 34); g.textAlign = 'left';
+  return c;
+};
 /* 2) 표현 카드를 그림 파일로 저장(메신저에 공유하기 좋게). 사이트와 같은 글꼴·색으로 그려진다. */
 const saveCardImage = async (idx, btn) => {
   const x = ((window.EDITION || {}).phrases || {}).items[idx]; if(!x) return;
   const old = btn.textContent; btn.textContent = '만드는 중'; btn.disabled = true;
   try {
     await document.fonts.ready;
+    let blob;
+    if(!HIC){ blob = await new Promise(r => drawCardPlain(x, 2).toBlob(r, 'image/png')); } else {
     const box = document.createElement('div'); box.className = 'share';
     const life = x.kind === '생활';
     box.innerHTML = '<div class="st stitch"></div><div class="in">' + (x.kind ? '<div class="k' + (life ? ' life' : '') + '">' + esc(x.kind) + ' · ' + esc(x.when) + '</div>' : '') + '<div class="e" lang="es">' + esc(x.es) + '</div><p class="n" lang="en">' + esc(x.en) + '</p><p class="o">' + esc(x.ko) + '</p>' + (x.tip ? '<p class="t">' + esc(x.tip) + '</p>' : '') + '<div class="f"><b>아순시온의 아침</b><span>' + esc(EDITION.date) + '</span></div></div>';
@@ -329,7 +362,7 @@ const saveCardImage = async (idx, btn) => {
     wrap.removeChild(cv0); wrap.appendChild(box); const h = box.offsetHeight; wrap.removeChild(box);
     const dpr = 2, cv = makeCanvas(box, 640, h, dpr); wrap.appendChild(cv); await nextFrame();
     const ctx = cv.getContext('2d'); ctx.drawElementImage(box, 0, 0);
-    const blob = await new Promise(r => cv.toBlob(r, 'image/png')); wrap.remove();
+    blob = await new Promise(r => cv.toBlob(r, 'image/png')); wrap.remove(); }
     const name = 'manana-' + EDITION.date + '-' + (idx + 1) + '.png', file = new File([blob], name, { type: 'image/png' });
     if(navigator.canShare && navigator.canShare({ files: [file] })){ try { await navigator.share({ files: [file] }); } catch(e){} }
     else { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); }
@@ -442,10 +475,10 @@ const streak = () => {
   $('streak').textContent = '테스트 ' + done.length + '일째';
 };
 streak(); build(false);
-if(HIC){
+{
   document.querySelectorAll('#cards .card').forEach((card, i) => { const row = card.querySelector('.row'); if(!row) return; const b = document.createElement('button'); b.type = 'button'; b.className = 'save'; b.textContent = '그림으로 저장'; b.addEventListener('click', () => saveCardImage(i, b)); row.appendChild(b); });
-  stitchIn();
 }
+stitchIn();
 }
 </script>
 </body>
