@@ -6,95 +6,94 @@
 <title>아순시온의 아침 · 모아 보기</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..700&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500..700;1,7..72,500..700&display=swap" rel="stylesheet">
 <style>
-/* 수심 시리즈: index.html 과 같은 색과 서체 */
 
+/* 레이아웃: 왼쪽에 항목 이름, 오른쪽에 내용. 카드 대신 가는 선으로 나눈 목록. 포인트는 파라과이 자수(ao po'í)의 십자 땀 띠 */
 :root{color-scheme:light dark;
---bg:light-dark(#f7f1e3,#0d1b1c);
---bg2:light-dark(#e6f0ec,#12282a);
---card:light-dark(#fffdf7,#17302f);
---ink:light-dark(#1b2a2b,#eee7d6);
---mute:light-dark(#566567,#a9b9b4);
---line:light-dark(#d9d2bf,#2b4745);
---sea:#0c3a3c;--sea2:#082a2c;--lagoon:#1b8a8f;
---teal:light-dark(#0f6b6e,#5fd0cf);
---coral:light-dark(#c9543a,#ff9078);
---gold:#e9b44c;
---cream:#f3ead8;
---ok:light-dark(#1f7a3a,#8ad37f);--bad:light-dark(#b3261e,#ff8a80)}
+--paper:light-dark(#f8f7f2,#14181a);
+--panel:light-dark(#ffffff,#1b2124);
+--ink:light-dark(#1d2327,#ece8dc);
+--mute:light-dark(#5d676b,#a2adb0);
+--line:light-dark(#dcdbd2,#2d363a);
+--red:light-dark(#b8352a,#f08373);
+--blue:light-dark(#274c8f,#8fb0ec);
+--green:light-dark(#2a6b4e,#7fcaa2);
+--wash:light-dark(#efeee6,#1a2023)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:56px;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.8 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.85 "IBM Plex Sans KR","Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all;-webkit-font-smoothing:antialiased}
 a{color:inherit}
-.band{padding-block:clamp(44px,6vw,84px);padding-left:max(5vw,18px);padding-right:max(5vw,18px)}
-.wrap{max-width:1080px;margin:0 auto}
-.flag{height:5px;background:linear-gradient(90deg,#d52b1e 0 33.3%,#f7f3ea 33.3% 66.6%,#0038a8 66.6%)}
+.stitch{height:12px;background:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='48' height='12' viewBox='0 0 48 12'><path d='M2.8 2.8L9.2 9.2M9.2 2.8L2.8 9.2' stroke='%23c23b2e' stroke-width='1.7' stroke-linecap='square' fill='none'/><path d='M10.8 2.8L17.2 9.2M17.2 2.8L10.8 9.2' stroke='%23c23b2e' stroke-width='1.7' stroke-linecap='square' fill='none'/><path d='M18.8 2.8L25.2 9.2M25.2 2.8L18.8 9.2' stroke='%232a4f93' stroke-width='1.7' stroke-linecap='square' fill='none'/><path d='M26.8 2.8L33.2 9.2M33.2 2.8L26.8 9.2' stroke='%232a6b4e' stroke-width='1.7' stroke-linecap='square' fill='none'/><path d='M34.8 2.8L41.2 9.2M41.2 2.8L34.8 9.2' stroke='%232a6b4e' stroke-width='1.7' stroke-linecap='square' fill='none'/><path d='M42.8 2.8L49.2 9.2M49.2 2.8L42.8 9.2' stroke='%232a4f93' stroke-width='1.7' stroke-linecap='square' fill='none'/></svg>") repeat-x 0 0/48px 12px}
+.band{padding-inline:max(5vw,18px)}
+.wrap{max-width:1040px;margin:0 auto}
 
-.hero{background:var(--sea) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='120'%3E%3Cpath d=%22M0%2C12.0 L20%2C17.4 L40%2C19.8 L60%2C18.7 L80%2C16.4 L100%2C15.5 L120%2C16.1 L140%2C16.1 L160%2C13.1 L180%2C7.9 L200%2C3.3 L220%2C2.4 L240%2C5.3 L260%2C9.4 L280%2C11.8 L300%2C12.0 L320%2C12.2 L340%2C14.6 L360%2C18.7 L380%2C21.6 L400%2C20.7 L420%2C16.1 L440%2C10.9 L460%2C7.9 L480%2C7.9 L500%2C8.5 L520%2C7.6 L540%2C5.3 L560%2C4.2 L580%2C6.6 L600%2C12.0%22 fill=%22none%22 stroke=%22%23f3ead8%22 stroke-opacity=%22.09%22 stroke-width=%221.2%22/%3E%3Cpath d=%22M0%2C44.0 L20%2C45.4 L40%2C43.0 L60%2C39.3 L80%2C37.1 L100%2C36.9 L120%2C36.6 L140%2C34.2 L160%2C29.9 L180%2C26.5 L200%2C26.8 L220%2C31.0 L240%2C36.1 L260%2C39.1 L280%2C39.4 L300%2C39.0 L320%2C40.1 L340%2C42.8 L360%2C44.4 L380%2C42.4 L400%2C37.2 L420%2C31.6 L440%2C28.9 L460%2C29.6 L480%2C31.5 L500%2C32.2 L520%2C31.2 L540%2C31.0 L560%2C33.8 L580%2C39.1 L600%2C44.0%22 fill=%22none%22 stroke=%22%23f3ead8%22 stroke-opacity=%22.09%22 stroke-width=%221.2%22/%3E%3Cpath d=%22M0%2C69.5 L20%2C65.9 L40%2C60.9 L60%2C57.9 L80%2C57.4 L100%2C57.7 L120%2C56.3 L140%2C53.3 L160%2C51.2 L180%2C52.7 L200%2C57.7 L220%2C63.3 L240%2C66.3 L260%2C66.0 L280%2C64.4 L300%2C64.1 L320%2C65.3 L340%2C65.8 L360%2C63.3 L380%2C58.0 L400%2C52.8 L420%2C50.8 L440%2C52.7 L460%2C56.1 L480%2C58.1 L500%2C58.3 L520%2C58.4 L540%2C60.9 L560%2C65.5 L580%2C69.3 L600%2C69.5%22 fill=%22none%22 stroke=%22%23f3ead8%22 stroke-opacity=%22.09%22 stroke-width=%221.2%22/%3E%3Cpath d=%22M0%2C87.4 L20%2C81.8 L40%2C78.5 L60%2C78.5 L80%2C79.8 L100%2C79.8 L120%2C78.3 L140%2C77.4 L160%2C79.6 L180%2C84.9 L200%2C90.3 L220%2C92.8 L240%2C91.4 L260%2C88.3 L280%2C86.5 L300%2C86.6 L320%2C86.5 L340%2C84.1 L360%2C79.3 L380%2C75.0 L400%2C74.2 L420%2C77.4 L440%2C82.1 L460%2C85.2 L480%2C85.7 L500%2C85.6 L520%2C87.2 L540%2C90.5 L560%2C93.1 L580%2C92.1 L600%2C87.4%22 fill=%22none%22 stroke=%22%23f3ead8%22 stroke-opacity=%22.09%22 stroke-width=%221.2%22/%3E%3Cpath d=%22M0%2C102.6 L20%2C99.8 L40%2C100.7 L60%2C103.3 L80%2C104.9 L100%2C104.7 L120%2C104.5 L140%2C106.9 L160%2C111.8 L180%2C116.5 L200%2C117.8 L220%2C115.1 L240%2C110.7 L260%2C107.8 L280%2C107.2 L300%2C107.2 L320%2C105.5 L340%2C101.8 L360%2C98.8 L380%2C99.2 L400%2C103.5 L420%2C109.1 L440%2C112.6 L460%2C112.9 L480%2C111.9 L500%2C112.2 L520%2C114.0 L540%2C115.3 L560%2C113.4 L580%2C108.3 L600%2C102.6%22 fill=%22none%22 stroke=%22%23f3ead8%22 stroke-opacity=%22.09%22 stroke-width=%221.2%22/%3E%3C/svg%3E") repeat;color:var(--cream);padding-top:30px;padding-bottom:44px}
-.hero a.back{color:#d6e2dd;text-decoration:none;font-size:15px;border-bottom:1px solid rgba(243,234,216,.4)}
-h1{font-weight:800;font-size:clamp(38px,7vw,68px);line-height:1.1;letter-spacing:-.04em;margin:18px 0 10px}
-h1 span{color:var(--gold)}
-.stats{display:flex;flex-wrap:wrap;gap:8px 18px;margin:12px 0 0;font-size:15px;color:#d6e2dd}
-.stat+.stat::before{content:"";display:inline-block;width:1px;height:12px;background:currentColor;opacity:.5;margin-right:18px}
-nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;gap:4px;overflow-x:auto}
-nav button{flex:none;font:inherit;font-weight:500;background:none;border:0;border-bottom:2px solid transparent;border-radius:0;color:var(--mute);padding:0 14px;min-height:50px;cursor:pointer}
-nav button:hover{color:var(--ink);background:none}
-nav button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--coral)}
-main{padding-top:34px;padding-bottom:80px}
-.tools{margin-bottom:18px}
-input[type=search]{font:inherit;width:100%;min-height:52px;padding:0 18px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
-.chip{font:inherit;font-size:14.5px;font-weight:500;min-height:40px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
-.chip[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:light-dark(#fff,#0d1b1c)}
-.chip small{opacity:.75;margin-left:6px}
-.issue{display:grid;grid-template-columns:10em minmax(0,1fr);gap:22px;padding:22px 26px;margin-bottom:16px;background:var(--card);border:1px solid var(--line);border-radius:12px}
-.issue .d{font-weight:800;font-size:20px;letter-spacing:-.02em}
+
+header.top{padding-top:30px;padding-bottom:30px}
+a.back{font-size:15px;color:var(--mute);text-decoration:none;border-bottom:1px solid var(--line)}
+h1{margin:16px 0 8px;font-weight:700;font-size:clamp(32px,5.5vw,50px);line-height:1.2;letter-spacing:-.035em}
+h1 span{color:var(--red)}
+.stats{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:15px;color:var(--mute)}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(8px);border-block:1px solid var(--line)}
+nav .wrap{display:flex;gap:22px;overflow-x:auto}
+nav button{flex:none;font:inherit;font-size:15px;font-weight:500;background:none;border:0;border-bottom:2px solid transparent;border-radius:0;color:var(--mute);padding:13px 0;min-height:0;cursor:pointer}
+nav button:hover{background:none;color:var(--ink)}
+nav button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--red)}
+main{padding-block:32px 80px}
+.tools{margin-bottom:16px}
+input[type=search]{font:inherit;width:100%;min-height:50px;padding:0 16px;border:1px solid var(--ink);border-radius:6px;background:var(--panel);color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.chip{font:inherit;font-size:14.5px;font-weight:500;min-height:38px;padding:0 13px;border-radius:6px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.chip small{opacity:.7;margin-left:6px}
+.issue{display:grid;grid-template-columns:9em minmax(0,1fr);gap:24px;padding:24px 0;border-bottom:1px solid var(--line)}
+.issue:first-child{border-top:2px solid var(--ink)}
+.issue .d{font-weight:700;font-size:19px;letter-spacing:-.02em}
 .issue .n{font-size:14px;color:var(--mute)}
-.issue h3{font-weight:800;font-size:22px;line-height:1.4;letter-spacing:-.025em;margin:0 0 6px}
+.issue h3{font-weight:700;font-size:21px;line-height:1.42;letter-spacing:-.025em;margin:0 0 6px}
 .issue h3 a{text-decoration:none}.issue h3 a:hover{text-decoration:underline;text-underline-offset:4px}
 .issue ul{margin:8px 0 0;padding-left:1.1em;font-size:15.5px;color:var(--mute)}
 .meta{font-size:13.5px;color:var(--mute)}
-.tag{display:inline-block;font-size:12.5px;font-weight:700;color:var(--teal);margin-right:10px}
-.tag::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--teal);margin-right:7px;vertical-align:1px}
-.tag.life,.tag.kind-life{color:var(--coral)}.tag.life::before,.tag.kind-life::before{background:var(--coral)}
-.item{padding:20px 24px;margin-bottom:14px;background:var(--card);border:1px solid var(--line);border-radius:12px}
-.item h4{font-weight:700;margin:6px 0 8px;font-size:18.5px;line-height:1.45;letter-spacing:-.02em}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--blue);margin-right:10px}
+.tag.life,.tag.kind-life{color:var(--green)}
+.item{padding:20px 0;border-bottom:1px solid var(--line)}
+.item h4{font-weight:600;margin:6px 0 8px;font-size:18.5px;line-height:1.5;letter-spacing:-.02em}
 .item p{margin:0 0 8px;font-size:16px}
-.item details summary{cursor:pointer;font-weight:500;font-size:15px;color:var(--teal)}
-.theme{font-weight:800;margin:38px 0 14px;font-size:24px;letter-spacing:-.03em}
-.ph{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin-bottom:14px}
-.ph .es{font-family:"Fraunces","Noto Sans KR",serif;font-weight:600;font-size:21px;line-height:1.4;margin:6px 0 4px}
+.item details summary{cursor:pointer;font-weight:500;font-size:15px;color:var(--blue)}
+.theme{font-weight:700;margin:34px 0 10px;font-size:22px;letter-spacing:-.03em}
+.lede{color:var(--mute);margin:0 0 16px}
+.ph{padding:20px 0;border-bottom:1px solid var(--line)}
+.ph .es{font-family:"Literata",Georgia,"Noto Serif KR",serif;font-weight:600;font-size:21px;line-height:1.45;margin:6px 0 4px}
 .ph p{margin:0 0 3px;font-size:15.5px}
-.ph .row{margin-top:10px}
-.ph details summary{cursor:pointer;font-size:14.5px;font-weight:500;color:var(--teal);margin-top:6px}
-button{font:inherit;font-size:14.5px;font-weight:500;min-height:40px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
-button:hover{border-color:var(--teal)}
-button:focus-visible,.chip:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-.gu{display:inline-block;margin:0 10px 12px 0;padding:8px 14px;background:var(--sea);color:var(--cream);border-radius:8px}
-.gu b{color:var(--gold);font-family:"Fraunces",serif;font-style:italic;font-weight:500;font-size:20px;margin-right:6px}
+.ph .row{display:flex;gap:8px;margin-top:10px}
+.ph details summary{cursor:pointer;font-size:14.5px;font-weight:500;color:var(--blue);margin-top:6px}
+button{font:inherit;font-size:14.5px;font-weight:500;min-height:38px;padding:0 14px;border-radius:6px;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+button:hover{background:var(--ink);color:var(--paper)}
+button:focus-visible,.chip:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.gu{display:inline-block;margin:0 10px 10px 0;padding:6px 12px;border:1px solid var(--line);border-radius:6px}
+.gu b{color:var(--red);font-family:"Literata",Georgia,serif;font-style:italic;font-size:19px;margin-right:6px}
 .empty{color:var(--mute);padding:20px 0}
+footer{padding-block:30px 40px;color:var(--mute);font-size:14px}
 @media(max-width:620px){body{font-size:16.5px}.issue{grid-template-columns:minmax(0,1fr);gap:4px}}
 </style>
 </head>
 <body>
-<div class="flag" aria-hidden="true"></div>
-<header class="hero pad"><div class="wrap">
+<div class="stitch" aria-hidden="true"></div>
+<header class="top band"><div class="wrap">
   <a class="back" href="index.html">← 오늘 호로 돌아가기</a>
   <h1>지난 호 <span>모아 보기</span></h1>
   <div class="stats" id="stats"></div>
 </div></header>
-<nav class="pad" aria-label="보기 방식"><div class="wrap" role="tablist">
+<nav class="band" aria-label="보기 방식"><div class="wrap" role="tablist">
   <button role="tab" data-v="issues" aria-selected="true">날짜별</button>
   <button role="tab" data-v="month" aria-selected="false">이달의 주요 소식</button>
   <button role="tab" data-v="cats" aria-selected="false">분야별 기사</button>
   <button role="tab" data-v="phrases" aria-selected="false">표현 DB</button>
   <button role="tab" data-v="context" aria-selected="false">배경 지식</button>
 </div></nav>
-<main class="pad"><div class="wrap">
+<main class="band"><div class="wrap">
   <div class="tools"><input type="search" id="q" placeholder="검색 (예: 우에노, 보건, reprogramar)" aria-label="검색"></div>
   <div class="chips" id="chips" hidden></div>
   <div id="out"></div>
