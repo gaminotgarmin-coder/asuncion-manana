@@ -42,13 +42,16 @@ h1 small{display:block;font-size:.34em;font-weight:500;letter-spacing:0;color:va
 @keyframes spin{from{transform:rotate(-30deg);opacity:0}to{transform:none;opacity:1}}
 @media(prefers-reduced-motion:reduce){#wheel{animation:none}html{scroll-behavior:auto}}
 nav.links{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(8px);border-block:1px solid var(--line)}
-nav.links .wrap{display:flex;gap:22px;overflow-x:auto;align-items:center}
+nav.links .wrap{display:flex;gap:22px;overflow-x:auto;align-items:center;scrollbar-width:none}
+nav.links{padding-inline:max(5vw,18px)}
 nav.links a{flex:none;text-decoration:none;padding:13px 0;font-size:15px;font-weight:500;color:var(--mute);border-bottom:2px solid transparent}
 nav.links a:hover,nav.links a:focus-visible{color:var(--ink);border-bottom-color:var(--red);outline:none}
 nav.links .streak{margin-left:auto;font-size:14px;color:var(--green);white-space:nowrap}
 section.band{padding-block:clamp(40px,5vw,72px);border-bottom:1px solid var(--line)}
 section.band>.wrap{display:grid;grid-template-columns:150px minmax(0,1fr);gap:0 40px}
 .depth{grid-column:1;grid-row:1/span 6;font-size:14px;font-weight:600;color:var(--mute);letter-spacing:.04em;padding-top:14px;position:sticky;top:64px;align-self:start}
+.depth b{display:block;font-size:22px;font-weight:700;color:var(--ink);letter-spacing:-.02em;line-height:1.3}
+.depth span{display:block;margin-top:2px;font-weight:400;line-height:1.55}
 .depth::before{content:"";display:block;width:34px;height:8px;margin-bottom:12px;background:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='48' height='12' viewBox='0 0 48 12'><path d='M2.8 2.8L9.2 9.2M9.2 2.8L2.8 9.2' stroke='%23c23b2e' stroke-width='1.7' stroke-linecap='square' fill='none'/><path d='M10.8 2.8L17.2 9.2M17.2 2.8L10.8 9.2' stroke='%23c23b2e' stroke-width='1.7' stroke-linecap='square' fill='none'/><path d='M18.8 2.8L25.2 9.2M25.2 2.8L18.8 9.2' stroke='%232a4f93' stroke-width='1.7' stroke-linecap='square' fill='none'/><path d='M26.8 2.8L33.2 9.2M33.2 2.8L26.8 9.2' stroke='%232a6b4e' stroke-width='1.7' stroke-linecap='square' fill='none'/><path d='M34.8 2.8L41.2 9.2M41.2 2.8L34.8 9.2' stroke='%232a6b4e' stroke-width='1.7' stroke-linecap='square' fill='none'/><path d='M42.8 2.8L49.2 9.2M49.2 2.8L42.8 9.2' stroke='%232a4f93' stroke-width='1.7' stroke-linecap='square' fill='none'/></svg>") repeat-x 0 50%/48px 12px}
 section.band>.wrap>:not(.depth){grid-column:2}
 h2{font-weight:700;font-size:clamp(26px,3.6vw,36px);line-height:1.3;letter-spacing:-.03em;margin:0 0 8px;text-wrap:balance}
@@ -72,6 +75,7 @@ h2 i{display:none}
 .briefs h4,.briefs p,.briefs .src{grid-column:2}
 .briefs h4{grid-row:1/span 2;margin:0 0 6px;font-weight:600;font-size:19px;line-height:1.5;letter-spacing:-.02em}
 .briefs h4~p{grid-row:3}
+.briefs h4,.briefs p{max-width:38em}
 .briefs p{margin:0 0 6px;font-size:16px;color:color-mix(in srgb,var(--ink) 86%,transparent)}
 .briefs li>*:nth-child(n+3){}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;margin-top:48px}
@@ -87,6 +91,7 @@ h2 i{display:none}
 .card .es{font-family:"Literata",Georgia,"Noto Serif KR",serif;font-weight:600;font-size:clamp(21px,2.6vw,26px);line-height:1.4;margin:0 0 8px;letter-spacing:-.01em;grid-row:1/span 2}
 .card .en{margin:0 0 2px;font-size:16px;color:var(--ink)}
 .card .ko{margin:0 0 10px;font-size:16px;color:var(--mute)}
+.card .en,.card .ko,.card .tip{max-width:36em}
 .card .tip{font-size:14.5px;margin:0 0 12px;padding-left:12px;border-left:2px solid var(--line);color:var(--mute)}
 .row{display:flex;gap:8px;flex-wrap:wrap}
 button{font:inherit;font-size:14.5px;font-weight:500;min-height:40px;padding:0 15px;border-radius:6px;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;transition:background .15s,color .15s}
@@ -130,7 +135,9 @@ section.band>.wrap>:not(.depth){grid-column:1}
 @media(max-width:620px){
 body{font-size:16.5px}
 header.top .wrap{grid-template-columns:minmax(0,1fr)}
-.medal{width:96px;height:96px;order:-1}
+.medal{position:absolute;right:max(5vw,18px);top:44px;width:72px;height:72px}
+header.top{position:relative}
+header.top h1{margin-top:28px}
 .briefs li,.card{grid-template-columns:minmax(0,1fr)}
 .briefs li>*,.card>*,.card>:not(.tag):not(.when),.briefs h4,.briefs p,.briefs .src{grid-column:1!important;grid-row:auto!important}
 .briefs li>.tag,.briefs li>.when,.card>.tag,.card>.when{display:inline-block;margin-right:10px}
@@ -164,7 +171,7 @@ header.top .wrap{grid-template-columns:minmax(0,1fr)}
 <main>
 <section class="band" id="news">
   <div class="wrap">
-    <div class="depth">소식</div><h2>오늘의 소식</h2>
+    <div class="depth" id="dp1">소식</div><h2>오늘의 소식</h2>
     <p class="lede">기사 요약은 원문을 읽고 새로 쓴 것입니다. 날짜는 기사 기준이에요.</p>
     <article class="lead" id="lead"></article>
     <ul class="briefs" id="briefs"></ul>
@@ -177,7 +184,7 @@ header.top .wrap{grid-template-columns:minmax(0,1fr)}
 
 <section class="band phr" id="phrases">
   <div class="wrap">
-    <div class="depth">표현</div><h2 id="theme">오늘의 표현</h2>
+    <div class="depth" id="dp2">표현</div><h2 id="theme">오늘의 표현</h2>
     <p class="lede" id="pintro"></p>
     <div class="cards" id="cards"></div>
     <div class="gua" id="gua"></div>
@@ -191,7 +198,7 @@ header.top .wrap{grid-template-columns:minmax(0,1fr)}
 
 <section class="band" id="quiz">
   <div class="wrap">
-    <div class="depth">테스트</div><h2>셀프 테스트</h2>
+    <div class="depth" id="dp4">테스트</div><h2>셀프 테스트</h2>
     <p class="lede">오늘 표현과 지난 표현에서 10문제. 틀린 문장은 이 기기에 기억해 두었다가 다음에 다시 나옵니다.</p>
     <div class="qbox" id="qbox" aria-live="polite"></div>
   </div>
@@ -241,6 +248,14 @@ const drawNandu = () => {
   for(let k = 0; k < 48; k++){ const a = k / 48 * Math.PI * 2, r1 = R*.95, r2 = R*1.04; g += '<path d="M' + (Math.cos(a)*r1) + ' ' + (Math.sin(a)*r1) + ' Q' + (Math.cos(a + .0654)*r2) + ' ' + (Math.sin(a + .0654)*r2) + ' ' + (Math.cos(a + .1309)*r1) + ' ' + (Math.sin(a + .1309)*r1) + '" fill="none" stroke="' + INK + '" stroke-opacity=".7"/>'; }
   s.innerHTML = '<g transform="translate(' + cx + ' ' + cy + ')"><g id="wheel">' + g + '</g></g>';
 };
+
+{ const set = (id, big, small) => { const e = $(id); if(e) e.innerHTML = '<b>' + big + '</b><span>' + small + '</span>'; };
+  const nb = (E.briefs || []).length + (E.lead ? 1 : 0);
+  const items = (E.phrases && E.phrases.items) || [];
+  const w = items.filter(x => x.kind === '업무').length, l = items.filter(x => x.kind === '생활').length;
+  set('dp1', nb + '건', '기사 기준 날짜');
+  set('dp2', items.length + '문장', (w || l) ? '업무 ' + w + ' · 생활 ' + l : '듣기·따라 말하기');
+  set('dp4', '10문제', '틀린 문장은 다시 나옵니다'); }
 const roN = new ResizeObserver(drawNandu); roN.observe($('nandu'));
 
 /* header */
