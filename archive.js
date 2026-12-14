@@ -11,6 +11,136 @@ window.ARCHIVE = {
  ],
  "issues": [
   {
+   "issue": 14,
+   "date": "2026-12-15",
+   "note": "오늘은 하원이 가결한 우에노 은행 정리법, 이타이푸 요금을 둘러싼 브라질의 새 제안, 7m를 앞둔 파라과이강과 정전 현황을 담았습니다. 한국 쪽은 이 세션에서 연합뉴스와 코리아헤럴드만 열렸고, 파라과이·코이카 관련 새 기사는 찾지 못했습니다. 표현 주제는 현지 직원 관리와 피드백, 그리고 병원·약국입니다.",
+   "news": [
+    {
+     "kind": "lead",
+     "tag": "금융·입법",
+     "cat": "경제·금융",
+     "date": "2026-12-14",
+     "title": "하원, 우에노 은행 특별 정리법 가결…정리인 면책 조항은 삭제",
+     "summary": "하원은 14일 임시회기에서 우에노 은행 정리를 위한 정부 법안을 상원이 10일에 고친 대로 통과시켰습니다. 상원이 원안의 14조를 통째로 삭제해, 정리인은 업무 중 행위에 책임을 지고 경제학자나 변호사로서 금융 경험을 갖춰야 합니다. 이 법은 파산 전에 180일간(180일 연장 가능) 특별 단계를 두어, 그동안 남은 자산을 압류나 소송에 묶이지 않고 팔 수 있게 합니다. 이제 행정부가 공포하고 시행 규정을 만들어야 합니다.",
+     "url": "https://www.ultimahora.com/caso-ueno-diputados-sancionan-la-ley-especial-de-liquidacion",
+     "src": "Última Hora"
+    },
+    {
+     "kind": "brief",
+     "tag": "에너지·외교",
+     "cat": "경제·금융",
+     "date": "2026-12-14",
+     "title": "이타이푸 요금, 브라질 '27.7% 인하' 제안…전 ANDE 간부 \"계약 물량도 90% 늘리라는 것\"",
+     "summary": "브라질 정부는 2027년 이타이푸 요금을 27.7% 낮춘 kW당 월 12.76달러로 잠정 적용하자고 제안했습니다. 전 ANDE 기술이사 파비안 카세레스는 요금은 약 66% 내려가지만 브라질이 ANDE의 계약 물량을 2,567MW에서 5,453MW로 90% 넘게 늘리려 해 실제 비용은 물량에 달렸다고 설명했습니다. 2025년에 약 1억 6,500만 달러였던 에너지 양도 이익이 거의 사라질 수 있다고도 했고, 그 80%는 법에 따라 학교 급식 기금(Hambre Cero)에 가던 돈입니다. 16일 수요일 양측 고위급이 이 제안과 부속서 C 재협상을 논의합니다.",
+     "url": "https://www.lanacion.com.py/politica/2026/12/14/propuesta-brasilena-para-itaipu-podria-costarle-usd-165-millones-a-paraguay-advierte-caceres/",
+     "src": "La Nación"
+    },
+    {
+     "kind": "brief",
+     "tag": "세금",
+     "cat": "경제·금융",
+     "date": "2026-12-14",
+     "title": "국세청, 12월 세금 신고·납부 기한을 21~29일로 공식 연기",
+     "summary": "국세청(DNIT)은 일반 결의 63/2026으로 12월 세금 신고서 제출과 납부 기한을 사업자등록번호(RUC) 끝자리에 따라 5개 날짜로 나눠 21일부터 29일까지 옮겼습니다. 폭풍 이후 인터넷이 끊겨 신고가 어렵다는 회계사협회의 요청에 따른 것입니다. 산안토니오, 비야엘리사, 엔벰비 등 중부 도시에서는 아직 인터넷이 불안정하다고 합니다.",
+     "url": "https://www.abc.com.py/economia/2026/12/14/temporal-dnit-oficializa-nuevos-vencimientos-para-el-pago-de-impuestos-hasta-el-29-de-diciembre/",
+     "src": "ABC Color"
+    },
+    {
+     "kind": "brief",
+     "tag": "파라과이강",
+     "cat": "생활·일정",
+     "date": "2026-12-14",
+     "title": "파라과이강 6.82m, 7m 눈앞…하루 새 19cm 상승",
+     "summary": "기상수문국에 따르면 14일 아순시온의 파라과이강 수위는 6.82m로, 일요일보다 19cm 올랐습니다. 지금까지 5,725가구, 약 2만 8,600명이 대피해 시내 대피소 90곳에 머물고 있습니다. 대피소 위치와 수용 인원은 시청의 긴급 포털에서 볼 수 있습니다. 기상 예보상 상황이 더 이어질 수 있다는 경고도 나왔습니다.",
+     "url": "https://www.hoy.com.py/nacionales/2026/12/14/alerta-en-asuncion-el-rio-paraguay-ya-esta-a-centimetros-de-los-7-metros",
+     "src": "Diario HOY"
+    },
+    {
+     "kind": "brief",
+     "tag": "전기",
+     "cat": "생활·일정",
+     "date": "2026-12-14",
+     "title": "ANDE, 아직 6만 가구 정전…일부는 토요일까지 못 켠다. 복구는 무료, 돈 요구하면 신고",
+     "summary": "ANDE 사장은 14일 정전 6만 가구 가운데 8천~1만 가구가 적어도 토요일까지 전기를 못 쓸 것이라고 인정했습니다. 항의와 도로 차단이 늘고 있습니다. 전기공사업체 단체(Cecoel)는 어떤 작업반도 전기를 복구해 주는 대가로 돈을 받을 수 없다고 경고했고, ANDE는 돈을 요구받았다는 신고를 조사하고 있습니다. 돈을 요구받으면 내지 말고 신고하세요.",
+     "url": "https://www.ultimahora.com/crece-el-descontento-de-usuarios-de-la-ande-con-60-000-clientes-que-siguen-sin-luz",
+     "src": "Última Hora / ABC Color"
+    },
+    {
+     "kind": "brief",
+     "tag": "도로",
+     "cat": "인프라·디지털",
+     "date": "2026-12-14",
+     "title": "공공사업부, 산페드로 교량 폐쇄로 북부행 우회로 안내",
+     "summary": "공공사업통신부(MOPC)는 비로 아로요 음보이와 헤후이강 교량이 폐쇄된 산페드로도에 우회로를 열었습니다. D032 도로에서는 리베라시온에서 산타니로 가 PY22를 타고 헤네랄 아키노, 우구아 레이를 거쳐 초레로 가야 합니다. 북쪽으로 갈 때는 PY03을 타다 산타니에서 PY22로 갈아탑니다. 이 방면으로 현장 이동이 있다면 일정에 시간을 더 잡아야 합니다.",
+     "url": "https://www.hoy.com.py/nacionales/2026/12/14/como-llegar-al-norte-del-pais-habilitan-desvios-por-danos-en-puentes-de-san-pedro",
+     "src": "Diario HOY"
+    }
+   ],
+   "context": [
+    {
+     "title": "우에노 은행 정리, 지금까지의 경과",
+     "text": "중앙은행(BCP)은 약 한 달 전 정리 절차를 시작했고, 당시 은행의 자기자본비율은 5.56%로 법정 최소 12%의 절반에도 못 미쳤습니다. 2026년 9월 기준 예금은 약 28억 3,600만 달러였습니다. 앞서 법 7745/26이 예금보호기금(FGD)이 예금자 1인당 최저임금 40배까지 먼저 지급하도록 했습니다.",
+     "url": "https://www.ultimahora.com/caso-ueno-diputados-sancionan-la-ley-especial-de-liquidacion",
+     "src": "Última Hora"
+    },
+    {
+     "title": "이타이푸 요금 협상의 숫자",
+     "text": "기사에 나온 숫자를 정리하면, 브라질의 잠정 요금 제안은 kW당 월 12.76달러(27.7% 인하)이고 ANDE의 2026년 평균 계약 물량은 2,567MW입니다. 브라질은 이를 5,453MW로 올려야 한다고 봅니다. 이번 주 16일 협상에서 부속서 C 재협상도 함께 다룹니다.",
+     "url": "https://www.lanacion.com.py/politica/2026/12/14/propuesta-brasilena-para-itaipu-podria-costarle-usd-165-millones-a-paraguay-advierte-caceres/",
+     "src": "La Nación"
+    }
+   ],
+   "theme": "현지 직원 관리와 피드백 / 병원·약국",
+   "phrases": [
+    {
+     "es": "Quiero agradecerte el esfuerzo que pusiste en este informe.",
+     "en": "I really appreciate the effort you put into this report.",
+     "ko": "이 보고서에 쏟아 준 노력에 감사해요.",
+     "when": "현지 직원에게 일을 마친 뒤 감사를 전할 때",
+     "kind": "업무"
+    },
+    {
+     "es": "¿Podemos revisar juntos qué salió mal con la entrega?",
+     "en": "Can we go over together what went wrong with the delivery?",
+     "ko": "납품에서 무엇이 잘못됐는지 같이 살펴볼까요?",
+     "when": "실수를 지적하기보다 함께 원인을 찾자고 할 때",
+     "kind": "업무"
+    },
+    {
+     "es": "La próxima vez, avísame con más tiempo, por favor.",
+     "en": "Next time, please give me a heads-up earlier.",
+     "ko": "다음부터는 좀 더 일찍 알려 주세요.",
+     "when": "일정 공유가 늦었을 때 부드럽게 부탁할 때",
+     "kind": "업무"
+    },
+    {
+     "es": "Me duele la garganta y tengo un poco de fiebre.",
+     "en": "I have a sore throat and a slight fever.",
+     "ko": "목이 아프고 열이 조금 있어요.",
+     "when": "병원이나 약국에서 증상을 말할 때",
+     "kind": "생활"
+    },
+    {
+     "es": "¿Tiene algo sin receta para el dolor de cabeza?",
+     "en": "Do you have something over the counter for a headache?",
+     "ko": "처방전 없이 살 수 있는 두통약 있나요?",
+     "when": "약국에서 일반 의약품을 찾을 때",
+     "kind": "생활"
+    },
+    {
+     "es": "¿Cuántas veces al día tengo que tomarlo?",
+     "en": "How many times a day should I take it?",
+     "ko": "하루에 몇 번 먹어야 하나요?",
+     "when": "약사나 의사에게 복용법을 물을 때",
+     "kind": "생활"
+    }
+   ],
+   "guarani": {
+    "word": "Heta aguyje",
+    "meaning": "정말 고맙습니다 (Muchas gracias)"
+   }
+  },
+  {
    "issue": 13,
    "date": "2026-12-14",
    "note": "오늘은 월요일 하원 임시회기에서 다룰 재난·재정 법안, 이타이푸 전기요금 협상 일정, 아순시온의 대피 현황과 새로 열린 긴급 정보 지도를 담았습니다. 한국 쪽 사이트는 이 세션에서 연합뉴스와 코리아헤럴드만 열려, 파라과이·코이카 관련 새 기사는 찾지 못했습니다. 표현 주제는 조달과 계약, 그리고 택시·버스 이용입니다.",
@@ -1189,6 +1319,66 @@ window.ARCHIVE = {
  ],
  "db": [
   {
+   "es": "Quiero agradecerte el esfuerzo que pusiste en este informe.",
+   "en": "I really appreciate the effort you put into this report.",
+   "ko": "이 보고서에 쏟아 준 노력에 감사해요.",
+   "when": "현지 직원에게 일을 마친 뒤 감사를 전할 때",
+   "tip": "동료나 아랫사람에게는 tú(agradecerte, pusiste)를 쓰고, 어른이나 공식 자리에서는 usted(agradecerle, puso)로 바꿉니다.",
+   "kind": "업무",
+   "d": "2026-12-15",
+   "theme": "현지 직원 관리와 피드백 / 병원·약국"
+  },
+  {
+   "es": "¿Podemos revisar juntos qué salió mal con la entrega?",
+   "en": "Can we go over together what went wrong with the delivery?",
+   "ko": "납품에서 무엇이 잘못됐는지 같이 살펴볼까요?",
+   "when": "실수를 지적하기보다 함께 원인을 찾자고 할 때",
+   "tip": "¿Podemos...?(우리 ~할까요?)는 지적이 아니라 제안으로 들려서 피드백 첫마디로 좋습니다. juntos가 '같이'라는 느낌을 줍니다.",
+   "kind": "업무",
+   "d": "2026-12-15",
+   "theme": "현지 직원 관리와 피드백 / 병원·약국"
+  },
+  {
+   "es": "La próxima vez, avísame con más tiempo, por favor.",
+   "en": "Next time, please give me a heads-up earlier.",
+   "ko": "다음부터는 좀 더 일찍 알려 주세요.",
+   "when": "일정 공유가 늦었을 때 부드럽게 부탁할 때",
+   "tip": "avisar = 미리 알려 주다. 영어 heads-up과 비슷합니다. 명령형 뒤에 me를 붙여 avísame 한 단어로 씁니다.",
+   "kind": "업무",
+   "d": "2026-12-15",
+   "theme": "현지 직원 관리와 피드백 / 병원·약국"
+  },
+  {
+   "es": "Me duele la garganta y tengo un poco de fiebre.",
+   "en": "I have a sore throat and a slight fever.",
+   "ko": "목이 아프고 열이 조금 있어요.",
+   "when": "병원이나 약국에서 증상을 말할 때",
+   "tip": "아픈 곳이 하나면 me duele, 여럿이면 me duelen(me duelen los oídos)입니다. fiebre는 tener 동사와 함께 씁니다.",
+   "kind": "생활",
+   "d": "2026-12-15",
+   "theme": "현지 직원 관리와 피드백 / 병원·약국"
+  },
+  {
+   "es": "¿Tiene algo sin receta para el dolor de cabeza?",
+   "en": "Do you have something over the counter for a headache?",
+   "ko": "처방전 없이 살 수 있는 두통약 있나요?",
+   "when": "약국에서 일반 의약품을 찾을 때",
+   "tip": "sin receta = 처방전 없이. 영어의 over the counter와 같은 뜻이라 약국에서 가장 먼저 꺼낼 말입니다.",
+   "kind": "생활",
+   "d": "2026-12-15",
+   "theme": "현지 직원 관리와 피드백 / 병원·약국"
+  },
+  {
+   "es": "¿Cuántas veces al día tengo que tomarlo?",
+   "en": "How many times a day should I take it?",
+   "ko": "하루에 몇 번 먹어야 하나요?",
+   "when": "약사나 의사에게 복용법을 물을 때",
+   "tip": "tengo que + 동사원형은 '~해야 한다'입니다. 약 이름이나 약 봉지를 보여 주며 물으면 더 정확하게 알려 줍니다.",
+   "kind": "생활",
+   "d": "2026-12-15",
+   "theme": "현지 직원 관리와 피드백 / 병원·약국"
+  },
+  {
    "es": "¿Podría enviarnos la cotización por escrito?",
    "en": "Could you send us the quote in writing?",
    "ko": "견적서를 서면으로 보내 주시겠어요?",
@@ -2030,6 +2220,12 @@ window.ARCHIVE = {
   }
  ],
  "gua": [
+  {
+   "word": "Heta aguyje",
+   "say": "에타 아구이제",
+   "meaning": "정말 고맙습니다 (Muchas gracias)",
+   "d": "2026-12-15"
+  },
   {
    "word": "Iporã",
    "say": "이포라",
