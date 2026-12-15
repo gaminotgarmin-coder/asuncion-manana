@@ -11,6 +11,136 @@ window.ARCHIVE = {
  ],
  "issues": [
   {
+   "issue": 15,
+   "date": "2026-12-16",
+   "note": "오늘은 대만·미국·이스라엘의 재난 지원, 우에노 사태 후속, 고장 난 기상 레이더 소식과 함께 8일째 이어지는 정전, 2027년 공휴일 달력을 담았습니다. 한국 쪽은 연합뉴스·코리아헤럴드만 열렸고 파라과이·코이카 관련 새 기사는 찾지 못했습니다. 표현 주제는 봉사단원 안전·생활 지원, 그리고 날씨와 더위입니다.",
+   "news": [
+    {
+     "kind": "lead",
+     "tag": "국제 지원",
+     "cat": "공여기관",
+     "date": "2026-12-15",
+     "title": "대만·미국·이스라엘, 파라과이 재난 지원 잇따라…대만 20만 달러와 위생 모듈",
+     "summary": "대만 정부는 폭풍과 범람 피해 복구를 돕는 20만 달러를 외교부에서 서명해 전달했습니다. 위생 모듈(샤워·화장실) 10개와 위생 키트 1,500개 등 약 12억 6천만 과라니 상당입니다. 미국 대사관은 위생 키트, 통신 장비, 기술 지원을 조율하고 있다고 밝혔고, 이스라엘은 대사가 전기톱 21대를 전달했습니다. 한국 쪽 지원 소식은 이 기사들에서는 확인되지 않았습니다.",
+     "url": "https://www.hoy.com.py/nacionales/2026/12/15/taiwan-estados-unidos-e-israel-envian-ayuda-humanitaria-a-paraguay",
+     "src": "Diario HOY"
+    },
+    {
+     "kind": "brief",
+     "tag": "금융",
+     "cat": "경제·금융",
+     "date": "2026-12-15",
+     "title": "우에노 후속: 증권감독청, 카디엠에 '환급 일정' 요구하기로…현금 지급일은 여전히 불투명",
+     "summary": "전날 중앙은행 앞에서 시위를 한 카디엠 상호기금 투자자들이 증권감독청(SIV)과 면담했습니다. SIV는 카디엠 아프피사에 펀드 정상화 계획과 환급 일정표를 요구하겠다고 약속했다고 투자자 대표가 전했습니다. 다만 현금으로 언제 받을 수 있는지는 아직 모릅니다. 이 내용은 투자자 대표의 전언이므로 감독청의 공식 발표를 따로 확인해야 합니다.",
+     "url": "https://www.abc.com.py/economia/2026/12/15/caso-ueno-bcp-se-compromete-a-exigir-a-cadiem-un-cronograma-de-pagos-segun-afectados/",
+     "src": "ABC Color"
+    },
+    {
+     "kind": "brief",
+     "tag": "기상 인프라",
+     "cat": "인프라·디지털",
+     "date": "2026-12-15",
+     "title": "유일한 기상 레이더, 5월부터 고장…수리에 약 두 달, 새 장비는 내년",
+     "summary": "민간항공청(DINAC) 청장은 산로렌소 국립대 캠퍼스에 있는 파라과이 유일의 기상 레이더가 5월 고장 이후 아직 수리 중이라고 밝혔습니다. 부품은 미국에 있고 약 2개월 뒤에야 재가동될 전망입니다. 그동안은 강한 폭풍을 미리 경고하기 어렵고, 두 번째 장비 구입도 추진 중입니다. 기상 관측과 조기경보는 앞으로 공여기관 협력 분야가 될 수 있습니다(추측).",
+     "url": "https://www.hoy.com.py/nacionales/2026/12/15/unico-radar-meteorologico-volvera-a-funcionar-en-2-meses-el-nuevo-llegara-el-proximo-ano",
+     "src": "Diario HOY"
+    },
+    {
+     "kind": "brief",
+     "tag": "전기",
+     "cat": "생활·일정",
+     "date": "2026-12-15",
+     "title": "폭풍 8일째, ANDE 5만 가구 정전…4만~4만 2천 가구는 오늘·내일 복구 약속",
+     "summary": "ANDE에 따르면 8일 폭풍으로 55만 고객이 피해를 입었고 15일 오전 6시까지 약 50만이 복구됐습니다. 남은 약 5만 가구 가운데 4만~4만 2천 가구는 화요일과 수요일 사이에 복구하겠다고 했고, 복잡한 경우는 19일 토요일까지 걸릴 수 있습니다. 시민들의 항의는 계속되고 있습니다.",
+     "url": "https://www.abc.com.py/economia/2026/12/15/ocho-dias-sin-energia-50000-usuarios-de-la-ande-siguen-sin-electricidad/",
+     "src": "ABC Color"
+    },
+    {
+     "kind": "brief",
+     "tag": "민생",
+     "cat": "생활·일정",
+     "date": "2026-12-15",
+     "title": "공동 식당(ollas populares) 수요 두 배 이상…\"비상사태청 자재 부족\"",
+     "summary": "공동 식당 연합 조정관 시라 노바라는 하루 120명 분이던 급식이 범람 이후 약 300명 분으로 늘었다고 말했습니다. 연합 소속 21곳 중 15곳이 침수 때문에 이전했고 6곳만 높은 지대에서 그대로 운영됩니다. 그는 SEN이 지붕판이나 기둥 같은 자재를 충분히 주지 않는다고 비판했습니다. 한 단체의 주장이라 SEN의 입장은 별도로 확인해야 합니다.",
+     "url": "https://www.hoy.com.py/nacionales/2026/12/15/ollas-populares-duplicaron-demanda-por-inundaciones-y-cuestionan-falta-de-prevision",
+     "src": "Diario HOY"
+    },
+    {
+     "kind": "brief",
+     "tag": "2027 달력",
+     "cat": "생활·일정",
+     "date": "2026-12-15",
+     "title": "2027년 공휴일 13일 중 6일이 주말…긴 연휴는 일단 4번, 최대 7번",
+     "summary": "법 7544/2025에 따라 2027년에는 공휴일이 13일이고, 평일 7일, 주말 6일입니다. 주말에 쉬는 사람 기준으로 긴 연휴는 처음에 4번이고 연초와 3월(2번), 성주간이 있습니다. 행정부가 공휴일 4일을 월요일로 옮기면 최대 7번까지 늘 수 있지만 15일 현재 관련 법령은 없습니다. 행정부는 관광 진흥을 위해 추가 공휴일을 연 3일까지 정할 수 있습니다.",
+     "url": "https://www.lanacion.com.py/pais/2026/12/15/feriados-2027-en-paraguay-cuantos-fines-de-semana-largos-tendra-el-ano/",
+     "src": "La Nación"
+    }
+   ],
+   "context": [
+    {
+     "title": "기상 레이더가 없으면 생기는 일",
+     "text": "기상 레이더는 구름과 비의 움직임을 실시간으로 보여 주어 폭풍 도착 몇 시간 전에 지역별 경보를 낼 수 있게 합니다. 기사에 따르면 파라과이의 유일한 레이더가 5월부터 멈춰 있어 시민들이 비공식 계정의 경보에 의존해 왔습니다. 12월 12일 호에는 기상수문청장이 레이더 8대가 필요하다고 말한 내용이 있습니다.",
+     "url": "https://www.hoy.com.py/nacionales/2026/12/15/unico-radar-meteorologico-volvera-a-funcionar-en-2-meses-el-nuevo-llegara-el-proximo-ano",
+     "src": "Diario HOY"
+    },
+    {
+     "title": "공휴일을 정하는 방식",
+     "text": "법 7544/2025는 공휴일을 13일로 정하고, 그중 4일은 행정부가 령으로 앞뒤 월요일로 옮길 수 있게 합니다. 또 관광이나 경제 활성화를 위해 연 3일까지 추가 공휴일을 선포할 수 있습니다. 일정을 잡을 때는 연말마다 나오는 행정부 령을 확인하세요.",
+     "url": "https://www.lanacion.com.py/pais/2026/12/15/feriados-2027-en-paraguay-cuantos-fines-de-semana-largos-tendra-el-ano/",
+     "src": "La Nación"
+    }
+   ],
+   "theme": "봉사단원 안전·생활 지원 / 날씨와 더위",
+   "phrases": [
+    {
+     "es": "Queremos saber si los voluntarios están a salvo.",
+     "en": "We want to make sure the volunteers are safe.",
+     "ko": "봉사단원들이 안전한지 확인하고 싶습니다.",
+     "when": "재난 때 지역 기관에 단원들의 상황을 물을 때",
+     "kind": "업무"
+    },
+    {
+     "es": "¿Hay un albergue seguro cerca de la comunidad?",
+     "en": "Is there a safe shelter near the community?",
+     "ko": "마을 가까이에 안전한 대피소가 있나요?",
+     "when": "침수 위험 지역의 단원 이동을 상의할 때",
+     "kind": "업무"
+    },
+    {
+     "es": "Por favor, avísenos si cambia la situación en la zona.",
+     "en": "Please let us know if the situation in the area changes.",
+     "ko": "그 지역 상황이 바뀌면 알려 주세요.",
+     "when": "현지 담당자에게 지속적인 연락을 부탁할 때",
+     "kind": "업무"
+    },
+    {
+     "es": "Hoy hace un calor terrible, ¿verdad?",
+     "en": "It's brutally hot today, isn't it?",
+     "ko": "오늘 정말 덥지 않나요?",
+     "when": "엘리베이터나 가게에서 날씨로 말을 걸 때",
+     "kind": "생활"
+    },
+    {
+     "es": "Dicen que mañana va a llover fuerte.",
+     "en": "They say it's going to pour tomorrow.",
+     "ko": "내일은 비가 많이 온대요.",
+     "when": "일기예보를 전해 들은 대로 말할 때",
+     "kind": "생활"
+    },
+    {
+     "es": "Llévate un paraguas, que se viene la tormenta.",
+     "en": "Take an umbrella, there's a storm coming.",
+     "ko": "우산 챙겨요, 폭풍이 오고 있어요.",
+     "when": "비 소식이 있을 때 가까운 사람에게 말할 때",
+     "kind": "생활"
+    }
+   ],
+   "guarani": {
+    "word": "Pytyvõ",
+    "meaning": "도움, 도와주세요"
+   }
+  },
+  {
    "issue": 14,
    "date": "2026-12-15",
    "note": "오늘은 하원이 가결한 우에노 은행 정리법, 이타이푸 요금을 둘러싼 브라질의 새 제안, 7m를 앞둔 파라과이강과 정전 현황을 담았습니다. 한국 쪽은 이 세션에서 연합뉴스와 코리아헤럴드만 열렸고, 파라과이·코이카 관련 새 기사는 찾지 못했습니다. 표현 주제는 현지 직원 관리와 피드백, 그리고 병원·약국입니다.",
@@ -1319,6 +1449,66 @@ window.ARCHIVE = {
  ],
  "db": [
   {
+   "es": "Queremos saber si los voluntarios están a salvo.",
+   "en": "We want to make sure the volunteers are safe.",
+   "ko": "봉사단원들이 안전한지 확인하고 싶습니다.",
+   "when": "재난 때 지역 기관에 단원들의 상황을 물을 때",
+   "tip": "estar a salvo = 무사하다, 안전하다. 영어는 know보다 make sure가 훨씬 자연스럽습니다.",
+   "kind": "업무",
+   "d": "2026-12-16",
+   "theme": "봉사단원 안전·생활 지원 / 날씨와 더위"
+  },
+  {
+   "es": "¿Hay un albergue seguro cerca de la comunidad?",
+   "en": "Is there a safe shelter near the community?",
+   "ko": "마을 가까이에 안전한 대피소가 있나요?",
+   "when": "침수 위험 지역의 단원 이동을 상의할 때",
+   "tip": "albergue는 대피소·숙소입니다. 요즘 뉴스에 가장 자주 나오는 refugio와 거의 같은 뜻으로 쓰입니다.",
+   "kind": "업무",
+   "d": "2026-12-16",
+   "theme": "봉사단원 안전·생활 지원 / 날씨와 더위"
+  },
+  {
+   "es": "Por favor, avísenos si cambia la situación en la zona.",
+   "en": "Please let us know if the situation in the area changes.",
+   "ko": "그 지역 상황이 바뀌면 알려 주세요.",
+   "when": "현지 담당자에게 지속적인 연락을 부탁할 때",
+   "tip": "avísenos는 usted에게 하는 명령형(avisar + nos)으로 공식 자리에 어울립니다. 편한 사이에는 avísanos.",
+   "kind": "업무",
+   "d": "2026-12-16",
+   "theme": "봉사단원 안전·생활 지원 / 날씨와 더위"
+  },
+  {
+   "es": "Hoy hace un calor terrible, ¿verdad?",
+   "en": "It's brutally hot today, isn't it?",
+   "ko": "오늘 정말 덥지 않나요?",
+   "when": "엘리베이터나 가게에서 날씨로 말을 걸 때",
+   "tip": "hace + 명사로 날씨를 말합니다(hace calor, hace frío). ¿verdad?는 문장 끝에 붙여 '그렇죠?'라고 동의를 구하는 말입니다.",
+   "kind": "생활",
+   "d": "2026-12-16",
+   "theme": "봉사단원 안전·생활 지원 / 날씨와 더위"
+  },
+  {
+   "es": "Dicen que mañana va a llover fuerte.",
+   "en": "They say it's going to pour tomorrow.",
+   "ko": "내일은 비가 많이 온대요.",
+   "when": "일기예보를 전해 들은 대로 말할 때",
+   "tip": "Dicen que ~는 '~라고들 해요'입니다. 영어의 They say와 같고, ir a + 동사원형으로 가까운 미래를 나타냅니다.",
+   "kind": "생활",
+   "d": "2026-12-16",
+   "theme": "봉사단원 안전·생활 지원 / 날씨와 더위"
+  },
+  {
+   "es": "Llévate un paraguas, que se viene la tormenta.",
+   "en": "Take an umbrella, there's a storm coming.",
+   "ko": "우산 챙겨요, 폭풍이 오고 있어요.",
+   "when": "비 소식이 있을 때 가까운 사람에게 말할 때",
+   "tip": "se viene는 '다가온다'는 구어체로 se viene la lluvia, se viene el fin de semana처럼 두루 씁니다. paraguas는 단수·복수 모양이 같습니다.",
+   "kind": "생활",
+   "d": "2026-12-16",
+   "theme": "봉사단원 안전·생활 지원 / 날씨와 더위"
+  },
+  {
    "es": "Quiero agradecerte el esfuerzo que pusiste en este informe.",
    "en": "I really appreciate the effort you put into this report.",
    "ko": "이 보고서에 쏟아 준 노력에 감사해요.",
@@ -2220,6 +2410,12 @@ window.ARCHIVE = {
   }
  ],
  "gua": [
+  {
+   "word": "Pytyvõ",
+   "say": "피티보",
+   "meaning": "도움, 도와주세요",
+   "d": "2026-12-16"
+  },
   {
    "word": "Heta aguyje",
    "say": "에타 아구이제",

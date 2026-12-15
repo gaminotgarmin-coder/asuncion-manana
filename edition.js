@@ -1,217 +1,281 @@
 window.EDITION = {
-  "issue": 14,
-  "date": "2026-12-15",
-  "updated": "2026-12-15 06:40 (서울)",
-  "note": "오늘은 하원이 가결한 우에노 은행 정리법, 이타이푸 요금을 둘러싼 브라질의 새 제안, 7m를 앞둔 파라과이강과 정전 현황을 담았습니다. 한국 쪽은 이 세션에서 연합뉴스와 코리아헤럴드만 열렸고, 파라과이·코이카 관련 새 기사는 찾지 못했습니다. 표현 주제는 현지 직원 관리와 피드백, 그리고 병원·약국입니다.",
+  "issue": 15,
+  "date": "2026-12-16",
+  "updated": "2026-12-16 06:40 (서울)",
+  "note": "오늘은 대만·미국·이스라엘의 재난 지원, 우에노 사태 후속, 고장 난 기상 레이더 소식과 함께 8일째 이어지는 정전, 2027년 공휴일 달력을 담았습니다. 한국 쪽은 연합뉴스·코리아헤럴드만 열렸고 파라과이·코이카 관련 새 기사는 찾지 못했습니다. 표현 주제는 봉사단원 안전·생활 지원, 그리고 날씨와 더위입니다.",
   "lead": {
-    "tag": "금융·입법",
-    "cat": "경제·금융",
-    "date": "2026-12-14",
-    "title": "하원, 우에노 은행 특별 정리법 가결…정리인 면책 조항은 삭제",
-    "summary": "하원은 14일 임시회기에서 우에노 은행 정리를 위한 정부 법안을 상원이 10일에 고친 대로 통과시켰습니다. 상원이 원안의 14조를 통째로 삭제해, 정리인은 업무 중 행위에 책임을 지고 경제학자나 변호사로서 금융 경험을 갖춰야 합니다. 이 법은 파산 전에 180일간(180일 연장 가능) 특별 단계를 두어, 그동안 남은 자산을 압류나 소송에 묶이지 않고 팔 수 있게 합니다. 이제 행정부가 공포하고 시행 규정을 만들어야 합니다.",
-    "memo": "우에노 예금자 지급이 법 시행 전까지 더 늦어질 수 있어 주변 현지 직원이나 거래처 가운데 예금이 묶인 사람이 있을 가능성이 있습니다(추측). 급여·대금 지급 시기를 상의할 때 은행 사정을 배려하면 좋겠습니다.",
+    "tag": "국제 지원",
+    "cat": "공여기관",
+    "date": "2026-12-15",
+    "title": "대만·미국·이스라엘, 파라과이 재난 지원 잇따라…대만 20만 달러와 위생 모듈",
+    "summary": "대만 정부는 폭풍과 범람 피해 복구를 돕는 20만 달러를 외교부에서 서명해 전달했습니다. 위생 모듈(샤워·화장실) 10개와 위생 키트 1,500개 등 약 12억 6천만 과라니 상당입니다. 미국 대사관은 위생 키트, 통신 장비, 기술 지원을 조율하고 있다고 밝혔고, 이스라엘은 대사가 전기톱 21대를 전달했습니다. 한국 쪽 지원 소식은 이 기사들에서는 확인되지 않았습니다.",
+    "memo": "다른 나라들이 눈에 띄는 현물 지원을 빠르게 내놓고 있어 파라과이 정부가 공여국별 지원을 어떻게 조정하는지가 관건입니다(추측). 한국 쪽 대응 계획이나 KOICA 사업 조정 여부는 협력사무소 내부 확인이 필요합니다. 상대 기관을 만날 때는 지금 가장 필요한 품목을 먼저 물어보면 좋겠습니다.",
     "sources": [
       {
-        "name": "Última Hora",
-        "url": "https://www.ultimahora.com/caso-ueno-diputados-sancionan-la-ley-especial-de-liquidacion"
+        "name": "Diario HOY",
+        "url": "https://www.hoy.com.py/nacionales/2026/12/15/taiwan-estados-unidos-e-israel-envian-ayuda-humanitaria-a-paraguay"
+      },
+      {
+        "name": "La Nación",
+        "url": "https://www.lanacion.com.py/politica/2026/12/15/para-asistir-a-familias-afectadas-embajada-de-taiwan-dona-usd-200000-en-insumos/"
       }
     ]
   },
   "briefs": [
     {
-      "tag": "에너지·외교",
+      "tag": "금융",
       "cat": "경제·금융",
-      "date": "2026-12-14",
-      "title": "이타이푸 요금, 브라질 '27.7% 인하' 제안…전 ANDE 간부 \"계약 물량도 90% 늘리라는 것\"",
-      "summary": "브라질 정부는 2027년 이타이푸 요금을 27.7% 낮춘 kW당 월 12.76달러로 잠정 적용하자고 제안했습니다. 전 ANDE 기술이사 파비안 카세레스는 요금은 약 66% 내려가지만 브라질이 ANDE의 계약 물량을 2,567MW에서 5,453MW로 90% 넘게 늘리려 해 실제 비용은 물량에 달렸다고 설명했습니다. 2025년에 약 1억 6,500만 달러였던 에너지 양도 이익이 거의 사라질 수 있다고도 했고, 그 80%는 법에 따라 학교 급식 기금(Hambre Cero)에 가던 돈입니다. 16일 수요일 양측 고위급이 이 제안과 부속서 C 재협상을 논의합니다.",
-      "source": {
-        "name": "La Nación",
-        "url": "https://www.lanacion.com.py/politica/2026/12/14/propuesta-brasilena-para-itaipu-podria-costarle-usd-165-millones-a-paraguay-advierte-caceres/"
-      }
-    },
-    {
-      "tag": "세금",
-      "cat": "경제·금융",
-      "date": "2026-12-14",
-      "title": "국세청, 12월 세금 신고·납부 기한을 21~29일로 공식 연기",
-      "summary": "국세청(DNIT)은 일반 결의 63/2026으로 12월 세금 신고서 제출과 납부 기한을 사업자등록번호(RUC) 끝자리에 따라 5개 날짜로 나눠 21일부터 29일까지 옮겼습니다. 폭풍 이후 인터넷이 끊겨 신고가 어렵다는 회계사협회의 요청에 따른 것입니다. 산안토니오, 비야엘리사, 엔벰비 등 중부 도시에서는 아직 인터넷이 불안정하다고 합니다.",
+      "date": "2026-12-15",
+      "title": "우에노 후속: 증권감독청, 카디엠에 '환급 일정' 요구하기로…현금 지급일은 여전히 불투명",
+      "summary": "전날 중앙은행 앞에서 시위를 한 카디엠 상호기금 투자자들이 증권감독청(SIV)과 면담했습니다. SIV는 카디엠 아프피사에 펀드 정상화 계획과 환급 일정표를 요구하겠다고 약속했다고 투자자 대표가 전했습니다. 다만 현금으로 언제 받을 수 있는지는 아직 모릅니다. 이 내용은 투자자 대표의 전언이므로 감독청의 공식 발표를 따로 확인해야 합니다.",
       "source": {
         "name": "ABC Color",
-        "url": "https://www.abc.com.py/economia/2026/12/14/temporal-dnit-oficializa-nuevos-vencimientos-para-el-pago-de-impuestos-hasta-el-29-de-diciembre/"
+        "url": "https://www.abc.com.py/economia/2026/12/15/caso-ueno-bcp-se-compromete-a-exigir-a-cadiem-un-cronograma-de-pagos-segun-afectados/"
       }
     },
     {
-      "tag": "파라과이강",
-      "cat": "생활·일정",
-      "date": "2026-12-14",
-      "title": "파라과이강 6.82m, 7m 눈앞…하루 새 19cm 상승",
-      "summary": "기상수문국에 따르면 14일 아순시온의 파라과이강 수위는 6.82m로, 일요일보다 19cm 올랐습니다. 지금까지 5,725가구, 약 2만 8,600명이 대피해 시내 대피소 90곳에 머물고 있습니다. 대피소 위치와 수용 인원은 시청의 긴급 포털에서 볼 수 있습니다. 기상 예보상 상황이 더 이어질 수 있다는 경고도 나왔습니다.",
+      "tag": "기상 인프라",
+      "cat": "인프라·디지털",
+      "date": "2026-12-15",
+      "title": "유일한 기상 레이더, 5월부터 고장…수리에 약 두 달, 새 장비는 내년",
+      "summary": "민간항공청(DINAC) 청장은 산로렌소 국립대 캠퍼스에 있는 파라과이 유일의 기상 레이더가 5월 고장 이후 아직 수리 중이라고 밝혔습니다. 부품은 미국에 있고 약 2개월 뒤에야 재가동될 전망입니다. 그동안은 강한 폭풍을 미리 경고하기 어렵고, 두 번째 장비 구입도 추진 중입니다. 기상 관측과 조기경보는 앞으로 공여기관 협력 분야가 될 수 있습니다(추측).",
       "source": {
         "name": "Diario HOY",
-        "url": "https://www.hoy.com.py/nacionales/2026/12/14/alerta-en-asuncion-el-rio-paraguay-ya-esta-a-centimetros-de-los-7-metros"
+        "url": "https://www.hoy.com.py/nacionales/2026/12/15/unico-radar-meteorologico-volvera-a-funcionar-en-2-meses-el-nuevo-llegara-el-proximo-ano"
       }
     },
     {
       "tag": "전기",
       "cat": "생활·일정",
-      "date": "2026-12-14",
-      "title": "ANDE, 아직 6만 가구 정전…일부는 토요일까지 못 켠다. 복구는 무료, 돈 요구하면 신고",
-      "summary": "ANDE 사장은 14일 정전 6만 가구 가운데 8천~1만 가구가 적어도 토요일까지 전기를 못 쓸 것이라고 인정했습니다. 항의와 도로 차단이 늘고 있습니다. 전기공사업체 단체(Cecoel)는 어떤 작업반도 전기를 복구해 주는 대가로 돈을 받을 수 없다고 경고했고, ANDE는 돈을 요구받았다는 신고를 조사하고 있습니다. 돈을 요구받으면 내지 말고 신고하세요.",
+      "date": "2026-12-15",
+      "title": "폭풍 8일째, ANDE 5만 가구 정전…4만~4만 2천 가구는 오늘·내일 복구 약속",
+      "summary": "ANDE에 따르면 8일 폭풍으로 55만 고객이 피해를 입었고 15일 오전 6시까지 약 50만이 복구됐습니다. 남은 약 5만 가구 가운데 4만~4만 2천 가구는 화요일과 수요일 사이에 복구하겠다고 했고, 복잡한 경우는 19일 토요일까지 걸릴 수 있습니다. 시민들의 항의는 계속되고 있습니다.",
       "source": {
-        "name": "Última Hora / ABC Color",
-        "url": "https://www.ultimahora.com/crece-el-descontento-de-usuarios-de-la-ande-con-60-000-clientes-que-siguen-sin-luz"
+        "name": "ABC Color",
+        "url": "https://www.abc.com.py/economia/2026/12/15/ocho-dias-sin-energia-50000-usuarios-de-la-ande-siguen-sin-electricidad/"
       }
     },
     {
-      "tag": "도로",
-      "cat": "인프라·디지털",
-      "date": "2026-12-14",
-      "title": "공공사업부, 산페드로 교량 폐쇄로 북부행 우회로 안내",
-      "summary": "공공사업통신부(MOPC)는 비로 아로요 음보이와 헤후이강 교량이 폐쇄된 산페드로도에 우회로를 열었습니다. D032 도로에서는 리베라시온에서 산타니로 가 PY22를 타고 헤네랄 아키노, 우구아 레이를 거쳐 초레로 가야 합니다. 북쪽으로 갈 때는 PY03을 타다 산타니에서 PY22로 갈아탑니다. 이 방면으로 현장 이동이 있다면 일정에 시간을 더 잡아야 합니다.",
+      "tag": "민생",
+      "cat": "생활·일정",
+      "date": "2026-12-15",
+      "title": "공동 식당(ollas populares) 수요 두 배 이상…\"비상사태청 자재 부족\"",
+      "summary": "공동 식당 연합 조정관 시라 노바라는 하루 120명 분이던 급식이 범람 이후 약 300명 분으로 늘었다고 말했습니다. 연합 소속 21곳 중 15곳이 침수 때문에 이전했고 6곳만 높은 지대에서 그대로 운영됩니다. 그는 SEN이 지붕판이나 기둥 같은 자재를 충분히 주지 않는다고 비판했습니다. 한 단체의 주장이라 SEN의 입장은 별도로 확인해야 합니다.",
       "source": {
         "name": "Diario HOY",
-        "url": "https://www.hoy.com.py/nacionales/2026/12/14/como-llegar-al-norte-del-pais-habilitan-desvios-por-danos-en-puentes-de-san-pedro"
+        "url": "https://www.hoy.com.py/nacionales/2026/12/15/ollas-populares-duplicaron-demanda-por-inundaciones-y-cuestionan-falta-de-prevision"
+      }
+    },
+    {
+      "tag": "2027 달력",
+      "cat": "생활·일정",
+      "date": "2026-12-15",
+      "title": "2027년 공휴일 13일 중 6일이 주말…긴 연휴는 일단 4번, 최대 7번",
+      "summary": "법 7544/2025에 따라 2027년에는 공휴일이 13일이고, 평일 7일, 주말 6일입니다. 주말에 쉬는 사람 기준으로 긴 연휴는 처음에 4번이고 연초와 3월(2번), 성주간이 있습니다. 행정부가 공휴일 4일을 월요일로 옮기면 최대 7번까지 늘 수 있지만 15일 현재 관련 법령은 없습니다. 행정부는 관광 진흥을 위해 추가 공휴일을 연 3일까지 정할 수 있습니다.",
+      "source": {
+        "name": "La Nación",
+        "url": "https://www.lanacion.com.py/pais/2026/12/15/feriados-2027-en-paraguay-cuantos-fines-de-semana-largos-tendra-el-ano/"
       }
     }
   ],
   "context": [
     {
-      "title": "우에노 은행 정리, 지금까지의 경과",
-      "text": "중앙은행(BCP)은 약 한 달 전 정리 절차를 시작했고, 당시 은행의 자기자본비율은 5.56%로 법정 최소 12%의 절반에도 못 미쳤습니다. 2026년 9월 기준 예금은 약 28억 3,600만 달러였습니다. 앞서 법 7745/26이 예금보호기금(FGD)이 예금자 1인당 최저임금 40배까지 먼저 지급하도록 했습니다.",
+      "title": "기상 레이더가 없으면 생기는 일",
+      "text": "기상 레이더는 구름과 비의 움직임을 실시간으로 보여 주어 폭풍 도착 몇 시간 전에 지역별 경보를 낼 수 있게 합니다. 기사에 따르면 파라과이의 유일한 레이더가 5월부터 멈춰 있어 시민들이 비공식 계정의 경보에 의존해 왔습니다. 12월 12일 호에는 기상수문청장이 레이더 8대가 필요하다고 말한 내용이 있습니다.",
       "source": {
-        "name": "Última Hora",
-        "url": "https://www.ultimahora.com/caso-ueno-diputados-sancionan-la-ley-especial-de-liquidacion"
+        "name": "Diario HOY",
+        "url": "https://www.hoy.com.py/nacionales/2026/12/15/unico-radar-meteorologico-volvera-a-funcionar-en-2-meses-el-nuevo-llegara-el-proximo-ano"
       }
     },
     {
-      "title": "이타이푸 요금 협상의 숫자",
-      "text": "기사에 나온 숫자를 정리하면, 브라질의 잠정 요금 제안은 kW당 월 12.76달러(27.7% 인하)이고 ANDE의 2026년 평균 계약 물량은 2,567MW입니다. 브라질은 이를 5,453MW로 올려야 한다고 봅니다. 이번 주 16일 협상에서 부속서 C 재협상도 함께 다룹니다.",
+      "title": "공휴일을 정하는 방식",
+      "text": "법 7544/2025는 공휴일을 13일로 정하고, 그중 4일은 행정부가 령으로 앞뒤 월요일로 옮길 수 있게 합니다. 또 관광이나 경제 활성화를 위해 연 3일까지 추가 공휴일을 선포할 수 있습니다. 일정을 잡을 때는 연말마다 나오는 행정부 령을 확인하세요.",
       "source": {
         "name": "La Nación",
-        "url": "https://www.lanacion.com.py/politica/2026/12/14/propuesta-brasilena-para-itaipu-podria-costarle-usd-165-millones-a-paraguay-advierte-caceres/"
+        "url": "https://www.lanacion.com.py/pais/2026/12/15/feriados-2027-en-paraguay-cuantos-fines-de-semana-largos-tendra-el-ano/"
       }
     }
   ],
   "watch": [
     {
       "title": "이타이푸 16일 고위급 회의",
-      "text": "브라질의 12.76달러 제안과 파라과이의 '시간 더, 19.28달러 유지' 요구가 어떻게 조율되는지 봅니다.",
+      "text": "브라질의 요금 인하안과 파라과이의 연장 요청이 어떻게 정리되는지 봅니다.",
       "source": {
         "name": "La Nación",
         "url": "https://www.lanacion.com.py/politica/2026/12/14/propuesta-brasilena-para-itaipu-podria-costarle-usd-165-millones-a-paraguay-advierte-caceres/"
       }
     },
     {
-      "title": "우에노 정리법 공포와 시행",
-      "text": "행정부가 언제 공포하고 시행 규정을 내는지, 예금자 지급이 언제 시작되는지 확인합니다.",
+      "title": "ANDE 정전 복구 (19일 목표)",
+      "text": "오늘·내일 4만 가구 복구 약속과 토요일까지 남는 복잡한 사례를 지켜봅니다.",
       "source": {
-        "name": "Última Hora",
-        "url": "https://www.ultimahora.com/caso-ueno-diputados-sancionan-la-ley-especial-de-liquidacion"
+        "name": "ABC Color",
+        "url": "https://www.abc.com.py/economia/2026/12/15/ocho-dias-sin-energia-50000-usuarios-de-la-ande-siguen-sin-electricidad/"
       }
     },
     {
-      "title": "파라과이강 7m와 대피 인원",
-      "text": "수위가 7m를 넘는지, 이재민이 3만 명을 넘는지 지켜봅니다.",
+      "title": "카디엠 환급 일정",
+      "text": "감독청이 약속한 정상화 계획과 일정표가 실제로 나오는지 확인합니다.",
       "source": {
-        "name": "Diario HOY",
-        "url": "https://www.hoy.com.py/nacionales/2026/12/14/alerta-en-asuncion-el-rio-paraguay-ya-esta-a-centimetros-de-los-7-metros"
+        "name": "ABC Color",
+        "url": "https://www.abc.com.py/economia/2026/12/15/caso-ueno-bcp-se-compromete-a-exigir-a-cadiem-un-cronograma-de-pagos-segun-afectados/"
       }
     },
     {
-      "title": "ANDE 정전 복구",
-      "text": "토요일까지 남는 8천~1만 가구가 줄어드는지, 돈 요구 신고 조사 결과가 나오는지 봅니다.",
+      "title": "UNA ICT 혁신센터 개소식",
+      "text": "비상사태로 늦춰질 수 있습니다(추측). 날짜가 나오면 알려 드립니다.",
       "source": {
-        "name": "Última Hora",
-        "url": "https://www.ultimahora.com/crece-el-descontento-de-usuarios-de-la-ande-con-60-000-clientes-que-siguen-sin-luz"
+        "name": "UNA",
+        "url": "https://www.una.py/la-una-y-la-koica-afianzan-el-centro-de-innovacion-tic-paraguay-corea-de-cara-a-su-inauguracion"
       }
     }
   ],
   "phrases": {
-    "theme": "현지 직원 관리와 피드백 / 병원·약국",
-    "intro": "현지 직원에게 감사하고, 문제를 함께 짚고, 부탁하는 세 문장과, 병원·약국에서 증상과 복용법을 말하는 세 문장입니다. 비 오는 날 감기에 걸리기 쉬워서 약국 표현을 넣었습니다.",
+    "theme": "봉사단원 안전·생활 지원 / 날씨와 더위",
+    "intro": "재난 때 봉사단원 안전을 물을 때 쓰는 세 문장과, 더위와 비 이야기를 나누는 세 문장입니다. 요즘 폭풍 소식이 많아 날씨 표현을 넣었습니다.",
     "items": [
       {
-        "es": "Quiero agradecerte el esfuerzo que pusiste en este informe.",
-        "en": "I really appreciate the effort you put into this report.",
-        "ko": "이 보고서에 쏟아 준 노력에 감사해요.",
-        "when": "현지 직원에게 일을 마친 뒤 감사를 전할 때",
+        "es": "Queremos saber si los voluntarios están a salvo.",
+        "en": "We want to make sure the volunteers are safe.",
+        "ko": "봉사단원들이 안전한지 확인하고 싶습니다.",
+        "when": "재난 때 지역 기관에 단원들의 상황을 물을 때",
         "kind": "업무",
-        "blank": "esfuerzo",
-        "tip": "동료나 아랫사람에게는 tú(agradecerte, pusiste)를 쓰고, 어른이나 공식 자리에서는 usted(agradecerle, puso)로 바꿉니다."
+        "blank": "salvo",
+        "tip": "estar a salvo = 무사하다, 안전하다. 영어는 know보다 make sure가 훨씬 자연스럽습니다."
       },
       {
-        "es": "¿Podemos revisar juntos qué salió mal con la entrega?",
-        "en": "Can we go over together what went wrong with the delivery?",
-        "ko": "납품에서 무엇이 잘못됐는지 같이 살펴볼까요?",
-        "when": "실수를 지적하기보다 함께 원인을 찾자고 할 때",
+        "es": "¿Hay un albergue seguro cerca de la comunidad?",
+        "en": "Is there a safe shelter near the community?",
+        "ko": "마을 가까이에 안전한 대피소가 있나요?",
+        "when": "침수 위험 지역의 단원 이동을 상의할 때",
         "kind": "업무",
-        "blank": "revisar",
-        "tip": "¿Podemos...?(우리 ~할까요?)는 지적이 아니라 제안으로 들려서 피드백 첫마디로 좋습니다. juntos가 '같이'라는 느낌을 줍니다."
+        "blank": "albergue",
+        "tip": "albergue는 대피소·숙소입니다. 요즘 뉴스에 가장 자주 나오는 refugio와 거의 같은 뜻으로 쓰입니다."
       },
       {
-        "es": "La próxima vez, avísame con más tiempo, por favor.",
-        "en": "Next time, please give me a heads-up earlier.",
-        "ko": "다음부터는 좀 더 일찍 알려 주세요.",
-        "when": "일정 공유가 늦었을 때 부드럽게 부탁할 때",
+        "es": "Por favor, avísenos si cambia la situación en la zona.",
+        "en": "Please let us know if the situation in the area changes.",
+        "ko": "그 지역 상황이 바뀌면 알려 주세요.",
+        "when": "현지 담당자에게 지속적인 연락을 부탁할 때",
         "kind": "업무",
-        "blank": "avísame",
-        "tip": "avisar = 미리 알려 주다. 영어 heads-up과 비슷합니다. 명령형 뒤에 me를 붙여 avísame 한 단어로 씁니다."
+        "blank": "situación",
+        "tip": "avísenos는 usted에게 하는 명령형(avisar + nos)으로 공식 자리에 어울립니다. 편한 사이에는 avísanos."
       },
       {
-        "es": "Me duele la garganta y tengo un poco de fiebre.",
-        "en": "I have a sore throat and a slight fever.",
-        "ko": "목이 아프고 열이 조금 있어요.",
-        "when": "병원이나 약국에서 증상을 말할 때",
+        "es": "Hoy hace un calor terrible, ¿verdad?",
+        "en": "It's brutally hot today, isn't it?",
+        "ko": "오늘 정말 덥지 않나요?",
+        "when": "엘리베이터나 가게에서 날씨로 말을 걸 때",
         "kind": "생활",
-        "blank": "garganta",
-        "tip": "아픈 곳이 하나면 me duele, 여럿이면 me duelen(me duelen los oídos)입니다. fiebre는 tener 동사와 함께 씁니다."
+        "blank": "calor",
+        "tip": "hace + 명사로 날씨를 말합니다(hace calor, hace frío). ¿verdad?는 문장 끝에 붙여 '그렇죠?'라고 동의를 구하는 말입니다."
       },
       {
-        "es": "¿Tiene algo sin receta para el dolor de cabeza?",
-        "en": "Do you have something over the counter for a headache?",
-        "ko": "처방전 없이 살 수 있는 두통약 있나요?",
-        "when": "약국에서 일반 의약품을 찾을 때",
+        "es": "Dicen que mañana va a llover fuerte.",
+        "en": "They say it's going to pour tomorrow.",
+        "ko": "내일은 비가 많이 온대요.",
+        "when": "일기예보를 전해 들은 대로 말할 때",
         "kind": "생활",
-        "blank": "receta",
-        "tip": "sin receta = 처방전 없이. 영어의 over the counter와 같은 뜻이라 약국에서 가장 먼저 꺼낼 말입니다."
+        "blank": "llover",
+        "tip": "Dicen que ~는 '~라고들 해요'입니다. 영어의 They say와 같고, ir a + 동사원형으로 가까운 미래를 나타냅니다."
       },
       {
-        "es": "¿Cuántas veces al día tengo que tomarlo?",
-        "en": "How many times a day should I take it?",
-        "ko": "하루에 몇 번 먹어야 하나요?",
-        "when": "약사나 의사에게 복용법을 물을 때",
+        "es": "Llévate un paraguas, que se viene la tormenta.",
+        "en": "Take an umbrella, there's a storm coming.",
+        "ko": "우산 챙겨요, 폭풍이 오고 있어요.",
+        "when": "비 소식이 있을 때 가까운 사람에게 말할 때",
         "kind": "생활",
-        "blank": "veces",
-        "tip": "tengo que + 동사원형은 '~해야 한다'입니다. 약 이름이나 약 봉지를 보여 주며 물으면 더 정확하게 알려 줍니다."
+        "blank": "paraguas",
+        "tip": "se viene는 '다가온다'는 구어체로 se viene la lluvia, se viene el fin de semana처럼 두루 씁니다. paraguas는 단수·복수 모양이 같습니다."
       }
     ]
   },
   "guarani": {
-    "word": "Heta aguyje",
-    "say": "에타 아구이제",
-    "meaning": "정말 고맙습니다 (Muchas gracias)",
-    "reply": "Ndaipóri problema",
-    "reply_ko": "문제없어요, 괜찮아요",
-    "use": "Aguyje에 heta(많이)를 붙여 감사를 키운 말입니다. 도움을 많이 받았을 때 스페인어 Muchas gracias 뒤에 한마디 덧붙이면 좋습니다."
+    "word": "Pytyvõ",
+    "say": "피티보",
+    "meaning": "도움, 도와주세요",
+    "reply": "Aguyje",
+    "reply_ko": "고맙습니다",
+    "use": "도움이 필요하거나 도움에 감사할 때 스페인어 ayuda와 섞어 쓰는 말입니다. 구호 소식에서 자주 듣게 되는 단어입니다."
   },
   "speaking": [
     {
-      "ko": "현지 직원에게 보고서에 쏟은 노력에 감사 전하기",
-      "es": "Quiero agradecerte el esfuerzo que pusiste en este informe.",
-      "en": "I really appreciate the effort you put into this report."
+      "ko": "재난 지역의 현지 기관에 봉사단원들이 안전한지 묻기",
+      "es": "Queremos saber si los voluntarios están a salvo.",
+      "en": "We want to make sure the volunteers are safe."
     },
     {
-      "ko": "약국에서 처방전 없이 살 수 있는 두통약이 있는지 묻기",
-      "es": "¿Tiene algo sin receta para el dolor de cabeza?",
-      "en": "Do you have something over the counter for a headache?"
+      "ko": "친구에게 내일 폭우가 온다더라고 알려 주기",
+      "es": "Dicen que mañana va a llover fuerte.",
+      "en": "They say it's going to pour tomorrow."
     },
     {
-      "ko": "약사에게 하루에 몇 번 먹어야 하는지 묻기",
-      "es": "¿Cuántas veces al día tengo que tomarlo?",
-      "en": "How many times a day should I take it?"
+      "ko": "외출하는 동료에게 우산을 챙기라고 말하기",
+      "es": "Llévate un paraguas, que se viene la tormenta.",
+      "en": "Take an umbrella, there's a storm coming."
     }
   ],
   "review": [
+    {
+      "es": "Quiero agradecerte el esfuerzo que pusiste en este informe.",
+      "en": "I really appreciate the effort you put into this report.",
+      "ko": "이 보고서에 쏟아 준 노력에 감사해요.",
+      "when": "현지 직원에게 일을 마친 뒤 감사를 전할 때",
+      "kind": "업무",
+      "blank": "esfuerzo",
+      "tip": "동료나 아랫사람에게는 tú(agradecerte, pusiste)를 쓰고, 어른이나 공식 자리에서는 usted(agradecerle, puso)로 바꿉니다.",
+      "d": "2026-12-15"
+    },
+    {
+      "es": "¿Podemos revisar juntos qué salió mal con la entrega?",
+      "en": "Can we go over together what went wrong with the delivery?",
+      "ko": "납품에서 무엇이 잘못됐는지 같이 살펴볼까요?",
+      "when": "실수를 지적하기보다 함께 원인을 찾자고 할 때",
+      "kind": "업무",
+      "blank": "revisar",
+      "tip": "¿Podemos...?(우리 ~할까요?)는 지적이 아니라 제안으로 들려서 피드백 첫마디로 좋습니다. juntos가 '같이'라는 느낌을 줍니다.",
+      "d": "2026-12-15"
+    },
+    {
+      "es": "La próxima vez, avísame con más tiempo, por favor.",
+      "en": "Next time, please give me a heads-up earlier.",
+      "ko": "다음부터는 좀 더 일찍 알려 주세요.",
+      "when": "일정 공유가 늦었을 때 부드럽게 부탁할 때",
+      "kind": "업무",
+      "blank": "avísame",
+      "tip": "avisar = 미리 알려 주다. 영어 heads-up과 비슷합니다. 명령형 뒤에 me를 붙여 avísame 한 단어로 씁니다.",
+      "d": "2026-12-15"
+    },
+    {
+      "es": "Me duele la garganta y tengo un poco de fiebre.",
+      "en": "I have a sore throat and a slight fever.",
+      "ko": "목이 아프고 열이 조금 있어요.",
+      "when": "병원이나 약국에서 증상을 말할 때",
+      "kind": "생활",
+      "blank": "garganta",
+      "tip": "아픈 곳이 하나면 me duele, 여럿이면 me duelen(me duelen los oídos)입니다. fiebre는 tener 동사와 함께 씁니다.",
+      "d": "2026-12-15"
+    },
+    {
+      "es": "¿Tiene algo sin receta para el dolor de cabeza?",
+      "en": "Do you have something over the counter for a headache?",
+      "ko": "처방전 없이 살 수 있는 두통약 있나요?",
+      "when": "약국에서 일반 의약품을 찾을 때",
+      "kind": "생활",
+      "blank": "receta",
+      "tip": "sin receta = 처방전 없이. 영어의 over the counter와 같은 뜻이라 약국에서 가장 먼저 꺼낼 말입니다.",
+      "d": "2026-12-15"
+    },
+    {
+      "es": "¿Cuántas veces al día tengo que tomarlo?",
+      "en": "How many times a day should I take it?",
+      "ko": "하루에 몇 번 먹어야 하나요?",
+      "when": "약사나 의사에게 복용법을 물을 때",
+      "kind": "생활",
+      "blank": "veces",
+      "tip": "tengo que + 동사원형은 '~해야 한다'입니다. 약 이름이나 약 봉지를 보여 주며 물으면 더 정확하게 알려 줍니다.",
+      "d": "2026-12-15"
+    },
     {
       "es": "¿Podría enviarnos la cotización por escrito?",
       "en": "Could you send us the quote in writing?",
@@ -709,60 +773,6 @@ window.EDITION = {
       "blank": "queda",
       "tip": "quedarle bien/mejor a alguien = (시간·장소가) 누구에게 편하다. 영어 What time works best for you?와 거의 그대로 대응합니다.",
       "d": "2026-12-06"
-    },
-    {
-      "es": "Tengo el agrado de dirigirme a usted con el fin de solicitar una reunión.",
-      "en": "I am writing to request a meeting with you.",
-      "ko": "회의를 요청드리고자 이렇게 공문을 드립니다.",
-      "when": "공문(nota) 첫 문장",
-      "blank": "agrado",
-      "tip": "파라과이 공문은 거의 다 이 틀로 시작합니다. 영어로 I have the pleasure of addressing you라고 직역하면 아주 고풍스럽게 들리니, 영어 서신에서는 I am writing to...로 바로 용건을 씁니다.",
-      "d": "2026-12-05"
-    },
-    {
-      "es": "Le hacemos llegar nuestras felicitaciones por su designación como ministro.",
-      "en": "Please accept our warmest congratulations on your appointment as Minister.",
-      "ko": "장관 취임을 진심으로 축하드립니다.",
-      "when": "새 장관 앞 축하 공문, 예방 요청 첫머리",
-      "blank": "felicitaciones",
-      "tip": "hacer llegar = (정중하게) 전하다. 여성 장관이면 como ministra라고 씁니다. 공문에서는 nombramiento보다 designación이 자주 보입니다.",
-      "d": "2026-12-05"
-    },
-    {
-      "es": "Adjunto encontrará el borrador del acta para su revisión.",
-      "en": "Please find the draft minutes attached for your review.",
-      "ko": "검토하실 수 있도록 회의록 초안을 첨부해 드립니다.",
-      "when": "첨부 파일을 보낼 때",
-      "blank": "Adjunto",
-      "tip": "Adjunto는 여기서 '첨부하여'라는 부사처럼 쓰였습니다. Le adjunto el borrador(초안을 첨부합니다)처럼 동사 adjuntar로도 씁니다.",
-      "d": "2026-12-05"
-    },
-    {
-      "es": "Le agradeceríamos que nos confirmara su asistencia antes del jueves.",
-      "en": "Please let us know by Thursday whether you'll be able to attend.",
-      "ko": "목요일까지 참석 여부를 알려 주시면 감사하겠습니다.",
-      "when": "회신·참석 확인을 부탁할 때",
-      "blank": "confirmara",
-      "tip": "agradeceríamos(조건법) 뒤에는 접속법 과거 confirmara가 짝입니다. 영어로 We would be grateful if you confirmed...도 되지만, 실무 메일에서는 Please let us know by...가 훨씬 흔합니다.",
-      "d": "2026-12-05"
-    },
-    {
-      "es": "Quedo atento a sus comentarios.",
-      "en": "I look forward to hearing your thoughts.",
-      "ko": "의견 주시면 감사하겠습니다.",
-      "when": "이메일 맺음 직전",
-      "blank": "atento",
-      "tip": "쓰는 사람이 여성이면 Quedo atenta입니다. 직역하면 '주의 깊게 기다리겠다'지만 실제로는 영어 I look forward to hearing from you와 같은 맺음 인사입니다.",
-      "d": "2026-12-05"
-    },
-    {
-      "es": "Sin otro particular, lo saludo con mi más alta consideración.",
-      "en": "Yours sincerely,",
-      "ko": "이만 줄입니다. 감사합니다.",
-      "when": "공문 마지막 줄, 서명 바로 위",
-      "blank": "consideración",
-      "tip": "받는 분이 여성이면 la saludo입니다. 스페인어는 '최고의 경의로 인사드린다'까지 길게 쓰지만, 영어 공식 서신은 Yours sincerely 한 줄이면 충분합니다.",
-      "d": "2026-12-05"
     }
   ]
 };
