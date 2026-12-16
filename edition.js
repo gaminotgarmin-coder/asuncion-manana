@@ -1,221 +1,280 @@
 window.EDITION = {
-  "issue": 15,
-  "date": "2026-12-16",
-  "updated": "2026-12-16 06:40 (서울)",
-  "note": "오늘은 대만·미국·이스라엘의 재난 지원, 우에노 사태 후속, 고장 난 기상 레이더 소식과 함께 8일째 이어지는 정전, 2027년 공휴일 달력을 담았습니다. 한국 쪽은 연합뉴스·코리아헤럴드만 열렸고 파라과이·코이카 관련 새 기사는 찾지 못했습니다. 표현 주제는 봉사단원 안전·생활 지원, 그리고 날씨와 더위입니다.",
+  "issue": 16,
+  "date": "2026-12-17",
+  "updated": "2026-12-17 06:40 (서울)",
+  "note": "오늘은 이타이푸 요금 협상을 위한 외교장관의 브라질 방문, 11월까지의 재정적자, 재난 대응 조정 회의, 강 수위 전망과 금요일 폭풍 경보를 담았습니다. 한국 쪽은 연합뉴스·코리아헤럴드만 열렸고 파라과이·코이카 관련 새 기사는 찾지 못했습니다. 표현 주제는 타 공여기관과의 조율, 그리고 축구와 취미입니다.",
   "lead": {
-    "tag": "국제 지원",
-    "cat": "공여기관",
-    "date": "2026-12-15",
-    "title": "대만·미국·이스라엘, 파라과이 재난 지원 잇따라…대만 20만 달러와 위생 모듈",
-    "summary": "대만 정부는 폭풍과 범람 피해 복구를 돕는 20만 달러를 외교부에서 서명해 전달했습니다. 위생 모듈(샤워·화장실) 10개와 위생 키트 1,500개 등 약 12억 6천만 과라니 상당입니다. 미국 대사관은 위생 키트, 통신 장비, 기술 지원을 조율하고 있다고 밝혔고, 이스라엘은 대사가 전기톱 21대를 전달했습니다. 한국 쪽 지원 소식은 이 기사들에서는 확인되지 않았습니다.",
-    "memo": "다른 나라들이 눈에 띄는 현물 지원을 빠르게 내놓고 있어 파라과이 정부가 공여국별 지원을 어떻게 조정하는지가 관건입니다(추측). 한국 쪽 대응 계획이나 KOICA 사업 조정 여부는 협력사무소 내부 확인이 필요합니다. 상대 기관을 만날 때는 지금 가장 필요한 품목을 먼저 물어보면 좋겠습니다.",
+    "tag": "이타이푸",
+    "cat": "정치·외교",
+    "date": "2026-12-16",
+    "title": "루벤 라미레스 외교장관, 이타이푸 요금·부속서 C 협상 위해 브라질리아行",
+    "summary": "루벤 라미레스 외교장관이 16일 아침 브라질로 출발했습니다. 브라질이 사 가는 이타이푸 잉여 전력의 요금과 조약 부속서 C 개정을 놓고 고위급 회의에 참석하기 위해서입니다. 산업통상부 장관, 이타이푸 파라과이 측 임시 이사, ANDE 대표가 협상단에 포함됐습니다. 외교부는 이번 회의가 양국 대통령이 정상회의 계기에 나눈 합의를 이어 가는 자리라고 설명했습니다.",
+    "memo": "이타이푸 요금은 파라과이 재정과 전력 정책 전반에 영향을 주기 때문에 결과에 따라 정부 예산 여력과 인프라 사업 우선순위가 달라질 수 있습니다(추측). 공여기관 협의에서도 재정 상황이 자주 언급될 수 있으니 회의 결과가 나오는 대로 확인해 두면 좋겠습니다.",
     "sources": [
       {
-        "name": "Diario HOY",
-        "url": "https://www.hoy.com.py/nacionales/2026/12/15/taiwan-estados-unidos-e-israel-envian-ayuda-humanitaria-a-paraguay"
-      },
-      {
-        "name": "La Nación",
-        "url": "https://www.lanacion.com.py/politica/2026/12/15/para-asistir-a-familias-afectadas-embajada-de-taiwan-dona-usd-200000-en-insumos/"
+        "name": "Última Hora",
+        "url": "https://www.ultimahora.com/ruben-ramirez-viaja-a-brasil-para-avanzar-en-negociaciones-sobre-la-tarifa-de-itaipu"
       }
     ]
   },
   "briefs": [
     {
-      "tag": "금융",
+      "tag": "재정",
       "cat": "경제·금융",
-      "date": "2026-12-15",
-      "title": "우에노 후속: 증권감독청, 카디엠에 '환급 일정' 요구하기로…현금 지급일은 여전히 불투명",
-      "summary": "전날 중앙은행 앞에서 시위를 한 카디엠 상호기금 투자자들이 증권감독청(SIV)과 면담했습니다. SIV는 카디엠 아프피사에 펀드 정상화 계획과 환급 일정표를 요구하겠다고 약속했다고 투자자 대표가 전했습니다. 다만 현금으로 언제 받을 수 있는지는 아직 모릅니다. 이 내용은 투자자 대표의 전언이므로 감독청의 공식 발표를 따로 확인해야 합니다.",
+      "date": "2026-12-16",
+      "title": "재정적자 11월까지 15억 6천만 달러, GDP의 2.4%…작년 같은 기간은 1.3%",
+      "summary": "경제재정부 재정 현황 보고서에 따르면 1~11월 재정적자는 9.6조 과라니(약 15억 6천만 달러)로 GDP의 2.4%입니다. 작년 같은 기간 1.3%보다 크게 늘었습니다. 총수입은 49.8조 과라니로 1.4% 늘어 세수 증가세가 둔해졌고, 보건·사회 급부·공공사업 지출이 늘었습니다.",
       "source": {
         "name": "ABC Color",
-        "url": "https://www.abc.com.py/economia/2026/12/15/caso-ueno-bcp-se-compromete-a-exigir-a-cadiem-un-cronograma-de-pagos-segun-afectados/"
+        "url": "https://www.abc.com.py/economia/2026/12/16/deficit-fiscal-llego-a-us-1560-millones-a-noviembre-y-el-gasto-crece-por-encima-de-los-ingresos/"
       }
     },
     {
-      "tag": "기상 인프라",
-      "cat": "인프라·디지털",
-      "date": "2026-12-15",
-      "title": "유일한 기상 레이더, 5월부터 고장…수리에 약 두 달, 새 장비는 내년",
-      "summary": "민간항공청(DINAC) 청장은 산로렌소 국립대 캠퍼스에 있는 파라과이 유일의 기상 레이더가 5월 고장 이후 아직 수리 중이라고 밝혔습니다. 부품은 미국에 있고 약 2개월 뒤에야 재가동될 전망입니다. 그동안은 강한 폭풍을 미리 경고하기 어렵고, 두 번째 장비 구입도 추진 중입니다. 기상 관측과 조기경보는 앞으로 공여기관 협력 분야가 될 수 있습니다(추측).",
+      "tag": "재난 대응",
+      "cat": "정치·외교",
+      "date": "2026-12-16",
+      "title": "부통령 주재 부처 합동회의…대피소 지원 일원화, 피해 통계 통합",
+      "summary": "안토니오 바리오스 부통령이 장관들과 아순시온시, 지방자치단체 협력기구 대표를 모아 회의를 열었습니다. 비상사태청(SEN)과 아순시온시의 피해 통계를 하나로 합치고, 대피소 보강과 대피·보건·식량·치안 지원을 조율하기로 했습니다. 같은 조치를 다른 피해 지역에도 확대할 계획입니다.",
       "source": {
-        "name": "Diario HOY",
-        "url": "https://www.hoy.com.py/nacionales/2026/12/15/unico-radar-meteorologico-volvera-a-funcionar-en-2-meses-el-nuevo-llegara-el-proximo-ano"
+        "name": "La Nación",
+        "url": "https://www.lanacion.com.py/politica/2026/12/16/gobierno-busca-centralizar-la-asistencia-y-garantizar-servicios-basicos-en-los-albergues/"
+      }
+    },
+    {
+      "tag": "수해",
+      "cat": "생활·일정",
+      "date": "2026-12-16",
+      "title": "파라과이강, 연말 전 아순시온 8.9m 전망…수문기후 기술회의 출범",
+      "summary": "기상수문청장이 대통령 지시로 '수문기후 기술회의'가 만들어졌다고 밝히고 엘니뇨 진행 상황을 발표했습니다. 감시·예측·조기경보를 하나로 모으는 것이 목적입니다. 이 자리에서 파라과이강이 연말 전에 아순시온 항에서 8.9m에 이를 것이라는 전망이 나왔습니다.",
+      "source": {
+        "name": "ABC Color",
+        "url": "https://www.abc.com.py/nacionales/2026/12/16/preven-que-rio-paraguay-alcance-89-metros-en-asuncion-antes-de-fin-de-ano/"
       }
     },
     {
       "tag": "전기",
       "cat": "생활·일정",
-      "date": "2026-12-15",
-      "title": "폭풍 8일째, ANDE 5만 가구 정전…4만~4만 2천 가구는 오늘·내일 복구 약속",
-      "summary": "ANDE에 따르면 8일 폭풍으로 55만 고객이 피해를 입었고 15일 오전 6시까지 약 50만이 복구됐습니다. 남은 약 5만 가구 가운데 4만~4만 2천 가구는 화요일과 수요일 사이에 복구하겠다고 했고, 복잡한 경우는 19일 토요일까지 걸릴 수 있습니다. 시민들의 항의는 계속되고 있습니다.",
+      "date": "2026-12-16",
+      "title": "ANDE, 목요일 정전 지역 100% 복구 목표…1만 가구 남아",
+      "summary": "ANDE 총재는 12월 8일 사이클론으로 정전된 지역의 서비스를 목요일까지 모두 정상화하겠다고 말했습니다. 날씨가 좋아져 작업이 빨라졌다는 설명입니다. 현재 170개 조, 기술자 650명이 투입돼 있고 약 1만 가구가 아직 전기를 쓰지 못합니다.",
+      "source": {
+        "name": "Última Hora",
+        "url": "https://www.ultimahora.com/ande-busca-devolver-la-luz-este-jueves-a-10-000-clientes-afectados-por-el-ciclon-del-8-de-diciembre"
+      }
+    },
+    {
+      "tag": "보건",
+      "cat": "보건·교육·사회",
+      "date": "2026-12-16",
+      "title": "침수와 과밀 대피소…곰팡이·옴 등 피부질환 주의",
+      "summary": "강 수위가 7m를 넘고 아순시온 항 기준 7.3m까지 올라 수많은 가족이 임시 대피소에 머뭅니다. 피부과 전문의들은 더위, 높은 습도, 과밀이 겹쳐 피부 감염이 늘 수 있다고 경고했습니다. 보건부는 이미 대피소에서 수천 건의 진료를 집계했다고 합니다.",
       "source": {
         "name": "ABC Color",
-        "url": "https://www.abc.com.py/economia/2026/12/15/ocho-dias-sin-energia-50000-usuarios-de-la-ande-siguen-sin-electricidad/"
+        "url": "https://www.abc.com.py/nacionales/2026/12/16/inundaciones-y-hacinamiento-guia-para-evitar-afecciones-de-la-piel-como-hongos-y-sarna/"
       }
     },
     {
-      "tag": "민생",
+      "tag": "날씨",
       "cat": "생활·일정",
-      "date": "2026-12-15",
-      "title": "공동 식당(ollas populares) 수요 두 배 이상…\"비상사태청 자재 부족\"",
-      "summary": "공동 식당 연합 조정관 시라 노바라는 하루 120명 분이던 급식이 범람 이후 약 300명 분으로 늘었다고 말했습니다. 연합 소속 21곳 중 15곳이 침수 때문에 이전했고 6곳만 높은 지대에서 그대로 운영됩니다. 그는 SEN이 지붕판이나 기둥 같은 자재를 충분히 주지 않는다고 비판했습니다. 한 단체의 주장이라 SEN의 입장은 별도로 확인해야 합니다.",
-      "source": {
-        "name": "Diario HOY",
-        "url": "https://www.hoy.com.py/nacionales/2026/12/15/ollas-populares-duplicaron-demanda-por-inundaciones-y-cuestionan-falta-de-prevision"
-      }
-    },
-    {
-      "tag": "2027 달력",
-      "cat": "생활·일정",
-      "date": "2026-12-15",
-      "title": "2027년 공휴일 13일 중 6일이 주말…긴 연휴는 일단 4번, 최대 7번",
-      "summary": "법 7544/2025에 따라 2027년에는 공휴일이 13일이고, 평일 7일, 주말 6일입니다. 주말에 쉬는 사람 기준으로 긴 연휴는 처음에 4번이고 연초와 3월(2번), 성주간이 있습니다. 행정부가 공휴일 4일을 월요일로 옮기면 최대 7번까지 늘 수 있지만 15일 현재 관련 법령은 없습니다. 행정부는 관광 진흥을 위해 추가 공휴일을 연 3일까지 정할 수 있습니다.",
+      "date": "2026-12-16",
+      "title": "금요일부터 폭풍 경보…50~100mm 비, 순간풍속 90km/h",
+      "summary": "기상수문청은 18일(금) 오후부터 밤 사이 동부 지역 남서쪽으로 폭풍 계가 들어와 주말 내내 이어질 것이라고 알렸습니다. 누적 강수량은 50~100mm, 일부 지역은 그 이상이며 돌풍은 90km/h에 이를 수 있습니다. 공식 예보와 경보를 계속 확인하라고 권고했습니다.",
       "source": {
         "name": "La Nación",
-        "url": "https://www.lanacion.com.py/pais/2026/12/15/feriados-2027-en-paraguay-cuantos-fines-de-semana-largos-tendra-el-ano/"
+        "url": "https://www.lanacion.com.py/pais/2026/12/16/preven-ingreso-de-tormentas-con-lluvias-de-hasta-100-mm-y-rafagas-de-90-kmh-desde-este-viernes/"
       }
     }
   ],
   "context": [
     {
-      "title": "기상 레이더가 없으면 생기는 일",
-      "text": "기상 레이더는 구름과 비의 움직임을 실시간으로 보여 주어 폭풍 도착 몇 시간 전에 지역별 경보를 낼 수 있게 합니다. 기사에 따르면 파라과이의 유일한 레이더가 5월부터 멈춰 있어 시민들이 비공식 계정의 경보에 의존해 왔습니다. 12월 12일 호에는 기상수문청장이 레이더 8대가 필요하다고 말한 내용이 있습니다.",
+      "title": "이타이푸 부속서 C란",
+      "text": "이타이푸 조약의 부속서 C는 발전소의 재정과 전력 공급 조건을 정한 문서입니다. 이번 기사에서는 브라질이 사 가는 파라과이 몫 잉여 전력의 요금과 함께 이 부속서의 개정이 협상 주제로 올랐다고 합니다. 세부 쟁점은 협상 결과가 나오는 대로 따로 확인하는 것이 좋습니다.",
       "source": {
-        "name": "Diario HOY",
-        "url": "https://www.hoy.com.py/nacionales/2026/12/15/unico-radar-meteorologico-volvera-a-funcionar-en-2-meses-el-nuevo-llegara-el-proximo-ano"
+        "name": "Última Hora",
+        "url": "https://www.ultimahora.com/ruben-ramirez-viaja-a-brasil-para-avanzar-en-negociaciones-sobre-la-tarifa-de-itaipu"
       }
     },
     {
-      "title": "공휴일을 정하는 방식",
-      "text": "법 7544/2025는 공휴일을 13일로 정하고, 그중 4일은 행정부가 령으로 앞뒤 월요일로 옮길 수 있게 합니다. 또 관광이나 경제 활성화를 위해 연 3일까지 추가 공휴일을 선포할 수 있습니다. 일정을 잡을 때는 연말마다 나오는 행정부 령을 확인하세요.",
+      "title": "재정적자 숫자 읽는 법",
+      "text": "기사는 1~11월 누적 적자가 GDP의 2.4%라고 밝혔고 작년 같은 기간은 1.3%였습니다. 공여기관 회의에서 정부 재정 여력이 언급될 때 이 비율이 기준이 될 수 있습니다. 단 연간 목표나 재원 계획은 기사에 나오지 않아 따로 확인이 필요합니다.",
       "source": {
-        "name": "La Nación",
-        "url": "https://www.lanacion.com.py/pais/2026/12/15/feriados-2027-en-paraguay-cuantos-fines-de-semana-largos-tendra-el-ano/"
+        "name": "ABC Color",
+        "url": "https://www.abc.com.py/economia/2026/12/16/deficit-fiscal-llego-a-us-1560-millones-a-noviembre-y-el-gasto-crece-por-encima-de-los-ingresos/"
       }
     }
   ],
   "watch": [
     {
-      "title": "이타이푸 16일 고위급 회의",
-      "text": "브라질의 요금 인하안과 파라과이의 연장 요청이 어떻게 정리되는지 봅니다.",
+      "title": "이타이푸 브라질 회의 결과",
+      "text": "요금과 부속서 C 협상에서 어떤 합의가 나오는지 봅니다.",
+      "source": {
+        "name": "Última Hora",
+        "url": "https://www.ultimahora.com/ruben-ramirez-viaja-a-brasil-para-avanzar-en-negociaciones-sobre-la-tarifa-de-itaipu"
+      }
+    },
+    {
+      "title": "ANDE 목요일 복구 약속",
+      "text": "남은 1만 가구가 약속대로 복구되는지 지켜봅니다.",
+      "source": {
+        "name": "Última Hora",
+        "url": "https://www.ultimahora.com/ande-busca-devolver-la-luz-este-jueves-a-10-000-clientes-afectados-por-el-ciclon-del-8-de-diciembre"
+      }
+    },
+    {
+      "title": "금요일 폭풍과 강 수위",
+      "text": "폭풍 이후 강 수위 전망 8.9m가 어떻게 바뀌는지 봅니다.",
       "source": {
         "name": "La Nación",
-        "url": "https://www.lanacion.com.py/politica/2026/12/14/propuesta-brasilena-para-itaipu-podria-costarle-usd-165-millones-a-paraguay-advierte-caceres/"
-      }
-    },
-    {
-      "title": "ANDE 정전 복구 (19일 목표)",
-      "text": "오늘·내일 4만 가구 복구 약속과 토요일까지 남는 복잡한 사례를 지켜봅니다.",
-      "source": {
-        "name": "ABC Color",
-        "url": "https://www.abc.com.py/economia/2026/12/15/ocho-dias-sin-energia-50000-usuarios-de-la-ande-siguen-sin-electricidad/"
-      }
-    },
-    {
-      "title": "카디엠 환급 일정",
-      "text": "감독청이 약속한 정상화 계획과 일정표가 실제로 나오는지 확인합니다.",
-      "source": {
-        "name": "ABC Color",
-        "url": "https://www.abc.com.py/economia/2026/12/15/caso-ueno-bcp-se-compromete-a-exigir-a-cadiem-un-cronograma-de-pagos-segun-afectados/"
-      }
-    },
-    {
-      "title": "UNA ICT 혁신센터 개소식",
-      "text": "비상사태로 늦춰질 수 있습니다(추측). 날짜가 나오면 알려 드립니다.",
-      "source": {
-        "name": "UNA",
-        "url": "https://www.una.py/la-una-y-la-koica-afianzan-el-centro-de-innovacion-tic-paraguay-corea-de-cara-a-su-inauguracion"
+        "url": "https://www.lanacion.com.py/pais/2026/12/16/preven-ingreso-de-tormentas-con-lluvias-de-hasta-100-mm-y-rafagas-de-90-kmh-desde-este-viernes/"
       }
     }
   ],
   "phrases": {
-    "theme": "봉사단원 안전·생활 지원 / 날씨와 더위",
-    "intro": "재난 때 봉사단원 안전을 물을 때 쓰는 세 문장과, 더위와 비 이야기를 나누는 세 문장입니다. 요즘 폭풍 소식이 많아 날씨 표현을 넣었습니다.",
+    "theme": "타 공여기관과의 조율 / 축구와 취미",
+    "intro": "다른 공여기관과 일정과 지원이 겹치지 않게 조율할 때 쓰는 세 문장과, 축구와 주말 취미 이야기를 나누는 세 문장입니다.",
     "items": [
       {
-        "es": "Queremos saber si los voluntarios están a salvo.",
-        "en": "We want to make sure the volunteers are safe.",
-        "ko": "봉사단원들이 안전한지 확인하고 싶습니다.",
-        "when": "재난 때 지역 기관에 단원들의 상황을 물을 때",
+        "es": "¿Qué otros donantes ya están trabajando en esta zona?",
+        "en": "Which other donors are already working in this area?",
+        "ko": "이 지역에서 이미 활동 중인 다른 공여기관이 어디인가요?",
+        "when": "지원 중복을 피하려고 현지 기관에 물을 때",
         "kind": "업무",
-        "blank": "salvo",
-        "tip": "estar a salvo = 무사하다, 안전하다. 영어는 know보다 make sure가 훨씬 자연스럽습니다."
+        "blank": "donantes",
+        "tip": "donante는 공여자·공여기관입니다. ya는 '이미'라는 뜻으로 현재진행형과 함께 자주 씁니다."
       },
       {
-        "es": "¿Hay un albergue seguro cerca de la comunidad?",
-        "en": "Is there a safe shelter near the community?",
-        "ko": "마을 가까이에 안전한 대피소가 있나요?",
-        "when": "침수 위험 지역의 단원 이동을 상의할 때",
+        "es": "Propongo coordinar las entregas para no duplicar esfuerzos.",
+        "en": "I suggest coordinating the deliveries so we don't duplicate efforts.",
+        "ko": "노력이 중복되지 않게 전달 일정을 조율하자고 제안합니다.",
+        "when": "회의에서 다른 기관과 일정 조율을 제안할 때",
         "kind": "업무",
-        "blank": "albergue",
-        "tip": "albergue는 대피소·숙소입니다. 요즘 뉴스에 가장 자주 나오는 refugio와 거의 같은 뜻으로 쓰입니다."
+        "blank": "duplicar",
+        "tip": "para no + 동사원형은 '~하지 않도록'입니다. Propongo는 '제안합니다'로 정중하면서 분명한 표현입니다."
       },
       {
-        "es": "Por favor, avísenos si cambia la situación en la zona.",
-        "en": "Please let us know if the situation in the area changes.",
-        "ko": "그 지역 상황이 바뀌면 알려 주세요.",
-        "when": "현지 담당자에게 지속적인 연락을 부탁할 때",
+        "es": "¿Podemos compartir la lista de necesidades por escrito?",
+        "en": "Can we share the list of needs in writing?",
+        "ko": "필요 목록을 문서로 공유할 수 있을까요?",
+        "when": "회의 뒤 정보 공유를 요청할 때",
         "kind": "업무",
-        "blank": "situación",
-        "tip": "avísenos는 usted에게 하는 명령형(avisar + nos)으로 공식 자리에 어울립니다. 편한 사이에는 avísanos."
+        "blank": "lista",
+        "tip": "por escrito는 '서면으로'입니다. 구두로 오간 내용을 기록으로 남기고 싶을 때 유용합니다."
       },
       {
-        "es": "Hoy hace un calor terrible, ¿verdad?",
-        "en": "It's brutally hot today, isn't it?",
-        "ko": "오늘 정말 덥지 않나요?",
-        "when": "엘리베이터나 가게에서 날씨로 말을 걸 때",
+        "es": "¿Viste el partido de anoche? Estuvo increíble.",
+        "en": "Did you watch last night's game? It was incredible.",
+        "ko": "어젯밤 경기 봤어요? 정말 대단했어요.",
+        "when": "동료나 이웃과 가볍게 말을 걸 때",
         "kind": "생활",
-        "blank": "calor",
-        "tip": "hace + 명사로 날씨를 말합니다(hace calor, hace frío). ¿verdad?는 문장 끝에 붙여 '그렇죠?'라고 동의를 구하는 말입니다."
+        "blank": "partido",
+        "tip": "partido는 경기입니다. 스페인어는 '봤어?'를 ¿Viste? 하고 단순과거로 묻는 것이 자연스럽습니다."
       },
       {
-        "es": "Dicen que mañana va a llover fuerte.",
-        "en": "They say it's going to pour tomorrow.",
-        "ko": "내일은 비가 많이 온대요.",
-        "when": "일기예보를 전해 들은 대로 말할 때",
+        "es": "¿Con qué equipo vas? Yo voy con el que gane.",
+        "en": "Which team do you support? I'll go with whoever wins.",
+        "ko": "어느 팀 응원해요? 저는 이기는 팀이요.",
+        "when": "축구 이야기를 하며 농담을 건넬 때",
         "kind": "생활",
-        "blank": "llover",
-        "tip": "Dicen que ~는 '~라고들 해요'입니다. 영어의 They say와 같고, ir a + 동사원형으로 가까운 미래를 나타냅니다."
+        "blank": "equipo",
+        "tip": "ir con un equipo는 '그 팀을 응원하다'입니다. el que gane처럼 접속법이 '이기는 쪽 아무나'라는 뜻을 만듭니다."
       },
       {
-        "es": "Llévate un paraguas, que se viene la tormenta.",
-        "en": "Take an umbrella, there's a storm coming.",
-        "ko": "우산 챙겨요, 폭풍이 오고 있어요.",
-        "when": "비 소식이 있을 때 가까운 사람에게 말할 때",
+        "es": "Los sábados juego fútbol con unos vecinos.",
+        "en": "On Saturdays I play soccer with some neighbors.",
+        "ko": "토요일마다 이웃 몇 명과 축구를 합니다.",
+        "when": "취미를 소개할 때",
         "kind": "생활",
-        "blank": "paraguas",
-        "tip": "se viene는 '다가온다'는 구어체로 se viene la lluvia, se viene el fin de semana처럼 두루 씁니다. paraguas는 단수·복수 모양이 같습니다."
+        "blank": "sábados",
+        "tip": "los sábados는 '토요일마다'입니다. 요일 앞에 정관사 복수를 붙이면 반복을 나타냅니다."
       }
     ]
   },
   "guarani": {
-    "word": "Pytyvõ",
-    "say": "피티보",
-    "meaning": "도움, 도와주세요",
-    "reply": "Aguyje",
-    "reply_ko": "고맙습니다",
-    "use": "도움이 필요하거나 도움에 감사할 때 스페인어 ayuda와 섞어 쓰는 말입니다. 구호 소식에서 자주 듣게 되는 단어입니다."
+    "word": "Jahecha peve",
+    "say": "자헤차 페베",
+    "meaning": "또 봬요(다시 볼 때까지)",
+    "reply": "Jahechapáta",
+    "reply_ko": "또 봐요",
+    "use": "헤어질 때 쓰는 작별 인사로, 스페인어 hasta luego와 비슷하게 가볍게 쓸 수 있습니다."
   },
   "speaking": [
     {
-      "ko": "재난 지역의 현지 기관에 봉사단원들이 안전한지 묻기",
-      "es": "Queremos saber si los voluntarios están a salvo.",
-      "en": "We want to make sure the volunteers are safe."
+      "ko": "다른 공여기관이 이미 활동 중인지 묻기",
+      "es": "¿Qué otros donantes ya están trabajando en esta zona?",
+      "en": "Which other donors are already working in this area?"
     },
     {
-      "ko": "친구에게 내일 폭우가 온다더라고 알려 주기",
-      "es": "Dicen que mañana va a llover fuerte.",
-      "en": "They say it's going to pour tomorrow."
+      "ko": "전달 일정을 조율해 중복을 피하자고 제안하기",
+      "es": "Propongo coordinar las entregas para no duplicar esfuerzos.",
+      "en": "I suggest coordinating the deliveries so we don't duplicate efforts."
     },
     {
-      "ko": "외출하는 동료에게 우산을 챙기라고 말하기",
-      "es": "Llévate un paraguas, que se viene la tormenta.",
-      "en": "Take an umbrella, there's a storm coming."
+      "ko": "이웃에게 토요일마다 축구를 한다고 말하기",
+      "es": "Los sábados juego fútbol con unos vecinos.",
+      "en": "On Saturdays I play soccer with some neighbors."
     }
   ],
   "review": [
+    {
+      "es": "Queremos saber si los voluntarios están a salvo.",
+      "en": "We want to make sure the volunteers are safe.",
+      "ko": "봉사단원들이 안전한지 확인하고 싶습니다.",
+      "when": "재난 때 지역 기관에 단원들의 상황을 물을 때",
+      "kind": "업무",
+      "blank": "salvo",
+      "tip": "estar a salvo = 무사하다, 안전하다. 영어는 know보다 make sure가 훨씬 자연스럽습니다.",
+      "d": "2026-12-16"
+    },
+    {
+      "es": "¿Hay un albergue seguro cerca de la comunidad?",
+      "en": "Is there a safe shelter near the community?",
+      "ko": "마을 가까이에 안전한 대피소가 있나요?",
+      "when": "침수 위험 지역의 단원 이동을 상의할 때",
+      "kind": "업무",
+      "blank": "albergue",
+      "tip": "albergue는 대피소·숙소입니다. 요즘 뉴스에 가장 자주 나오는 refugio와 거의 같은 뜻으로 쓰입니다.",
+      "d": "2026-12-16"
+    },
+    {
+      "es": "Por favor, avísenos si cambia la situación en la zona.",
+      "en": "Please let us know if the situation in the area changes.",
+      "ko": "그 지역 상황이 바뀌면 알려 주세요.",
+      "when": "현지 담당자에게 지속적인 연락을 부탁할 때",
+      "kind": "업무",
+      "blank": "situación",
+      "tip": "avísenos는 usted에게 하는 명령형(avisar + nos)으로 공식 자리에 어울립니다. 편한 사이에는 avísanos.",
+      "d": "2026-12-16"
+    },
+    {
+      "es": "Hoy hace un calor terrible, ¿verdad?",
+      "en": "It's brutally hot today, isn't it?",
+      "ko": "오늘 정말 덥지 않나요?",
+      "when": "엘리베이터나 가게에서 날씨로 말을 걸 때",
+      "kind": "생활",
+      "blank": "calor",
+      "tip": "hace + 명사로 날씨를 말합니다(hace calor, hace frío). ¿verdad?는 문장 끝에 붙여 '그렇죠?'라고 동의를 구하는 말입니다.",
+      "d": "2026-12-16"
+    },
+    {
+      "es": "Dicen que mañana va a llover fuerte.",
+      "en": "They say it's going to pour tomorrow.",
+      "ko": "내일은 비가 많이 온대요.",
+      "when": "일기예보를 전해 들은 대로 말할 때",
+      "kind": "생활",
+      "blank": "llover",
+      "tip": "Dicen que ~는 '~라고들 해요'입니다. 영어의 They say와 같고, ir a + 동사원형으로 가까운 미래를 나타냅니다.",
+      "d": "2026-12-16"
+    },
+    {
+      "es": "Llévate un paraguas, que se viene la tormenta.",
+      "en": "Take an umbrella, there's a storm coming.",
+      "ko": "우산 챙겨요, 폭풍이 오고 있어요.",
+      "when": "비 소식이 있을 때 가까운 사람에게 말할 때",
+      "kind": "생활",
+      "blank": "paraguas",
+      "tip": "se viene는 '다가온다'는 구어체로 se viene la lluvia, se viene el fin de semana처럼 두루 씁니다. paraguas는 단수·복수 모양이 같습니다.",
+      "d": "2026-12-16"
+    },
     {
       "es": "Quiero agradecerte el esfuerzo que pusiste en este informe.",
       "en": "I really appreciate the effort you put into this report.",
@@ -719,60 +778,6 @@ window.EDITION = {
       "blank": "confirmado",
       "tip": "queda confirmado = 확정된 것으로 하다. 영어로 It is confirmed도 맞지만, 말로는 we're all set for...가 더 자연스럽습니다.",
       "d": "2026-12-07"
-    },
-    {
-      "es": "Buenos días, le llamo de la oficina de cooperación. ¿Podría comunicarme con el director?",
-      "en": "Good morning, I'm calling from the cooperation office. Could you put me through to the Director?",
-      "ko": "안녕하세요, 협력사무소에서 전화드립니다. 국장님 좀 연결해 주시겠어요?",
-      "when": "기관 대표번호로 전화해 담당자를 찾을 때",
-      "blank": "comunicarme",
-      "tip": "le llamo de + 기관은 전화를 건 쪽이 쓰는 정중한 틀입니다. 영어로는 I'm calling from...이 자연스럽고, '연결해 주세요'는 put me through to입니다.",
-      "d": "2026-12-06"
-    },
-    {
-      "es": "Disculpe, se cortó la llamada. ¿Me escucha bien ahora?",
-      "en": "Sorry, we got cut off. Can you hear me okay now?",
-      "ko": "죄송합니다, 전화가 끊겼네요. 지금은 잘 들리세요?",
-      "when": "통화가 끊겨 다시 걸었을 때",
-      "blank": "cortó",
-      "tip": "cortarse = (통화가) 끊기다. se cortó는 '저절로 끊겼다'는 느낌이라 누구 탓도 하지 않습니다. 영어는 The call was cut보다 we got cut off가 실제로 쓰는 말입니다.",
-      "d": "2026-12-06"
-    },
-    {
-      "es": "¿Podría decirle que me devuelva la llamada, por favor?",
-      "en": "Could you ask him to give me a call back, please?",
-      "ko": "저한테 전화 좀 달라고 전해 주시겠어요?",
-      "when": "담당자가 자리에 없을 때 비서에게",
-      "blank": "devuelva",
-      "tip": "decirle que + 접속법(devuelva)은 남에게 부탁을 전할 때 씁니다. devolver la llamada를 영어로 return the call이라고 직역해도 되지만, 말로는 call me back이 훨씬 흔합니다.",
-      "d": "2026-12-06"
-    },
-    {
-      "es": "Le mando los detalles por WhatsApp, ¿le parece?",
-      "en": "I'll send you the details on WhatsApp, if that works for you.",
-      "ko": "자세한 건 왓츠앱으로 보내 드릴게요. 괜찮으시죠?",
-      "when": "통화를 마무리하며 메신저로 넘길 때",
-      "blank": "detalles",
-      "tip": "파라과이에서는 공무원과도 WhatsApp으로 실무 연락을 많이 합니다. mandar는 enviar보다 가벼운 '보내다'입니다. 끝의 ¿le parece?는 영어 if that works for you에 해당합니다.",
-      "d": "2026-12-06"
-    },
-    {
-      "es": "Disculpe que le escriba en pleno feriado; no es urgente.",
-      "en": "Sorry to message you over the holiday. It's not urgent.",
-      "ko": "연휴 중에 연락드려 죄송합니다. 급한 건 아닙니다.",
-      "when": "연휴·주말에 메시지를 보낼 때 첫 줄",
-      "blank": "feriado",
-      "tip": "Disculpe que 뒤에는 접속법(escriba)이 옵니다. en pleno feriado = 연휴 한가운데. 이번 7~8일 카아쿠페 연휴에 바로 쓸 수 있습니다.",
-      "d": "2026-12-06"
-    },
-    {
-      "es": "Le llamo el miércoles para confirmar. ¿A qué hora le queda mejor?",
-      "en": "I'll give you a call on Wednesday to confirm. What time works best for you?",
-      "ko": "수요일에 확인차 전화드릴게요. 몇 시가 편하세요?",
-      "when": "다음 통화 시간을 정할 때",
-      "blank": "queda",
-      "tip": "quedarle bien/mejor a alguien = (시간·장소가) 누구에게 편하다. 영어 What time works best for you?와 거의 그대로 대응합니다.",
-      "d": "2026-12-06"
     }
   ]
 };

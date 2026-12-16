@@ -11,6 +11,146 @@ window.ARCHIVE = {
  ],
  "issues": [
   {
+   "issue": 16,
+   "date": "2026-12-17",
+   "note": "오늘은 이타이푸 요금 협상을 위한 외교장관의 브라질 방문, 11월까지의 재정적자, 재난 대응 조정 회의, 강 수위 전망과 금요일 폭풍 경보를 담았습니다. 한국 쪽은 연합뉴스·코리아헤럴드만 열렸고 파라과이·코이카 관련 새 기사는 찾지 못했습니다. 표현 주제는 타 공여기관과의 조율, 그리고 축구와 취미입니다.",
+   "news": [
+    {
+     "kind": "lead",
+     "tag": "이타이푸",
+     "cat": "정치·외교",
+     "date": "2026-12-16",
+     "title": "루벤 라미레스 외교장관, 이타이푸 요금·부속서 C 협상 위해 브라질리아行",
+     "summary": "루벤 라미레스 외교장관이 16일 아침 브라질로 출발했습니다. 브라질이 사 가는 이타이푸 잉여 전력의 요금과 조약 부속서 C 개정을 놓고 고위급 회의에 참석하기 위해서입니다. 산업통상부 장관, 이타이푸 파라과이 측 임시 이사, ANDE 대표가 협상단에 포함됐습니다. 외교부는 이번 회의가 양국 대통령이 정상회의 계기에 나눈 합의를 이어 가는 자리라고 설명했습니다.",
+     "url": "https://www.ultimahora.com/ruben-ramirez-viaja-a-brasil-para-avanzar-en-negociaciones-sobre-la-tarifa-de-itaipu",
+     "src": "Última Hora"
+    },
+    {
+     "kind": "brief",
+     "tag": "재정",
+     "cat": "경제·금융",
+     "date": "2026-12-16",
+     "title": "재정적자 11월까지 15억 6천만 달러, GDP의 2.4%…작년 같은 기간은 1.3%",
+     "summary": "경제재정부 재정 현황 보고서에 따르면 1~11월 재정적자는 9.6조 과라니(약 15억 6천만 달러)로 GDP의 2.4%입니다. 작년 같은 기간 1.3%보다 크게 늘었습니다. 총수입은 49.8조 과라니로 1.4% 늘어 세수 증가세가 둔해졌고, 보건·사회 급부·공공사업 지출이 늘었습니다.",
+     "url": "https://www.abc.com.py/economia/2026/12/16/deficit-fiscal-llego-a-us-1560-millones-a-noviembre-y-el-gasto-crece-por-encima-de-los-ingresos/",
+     "src": "ABC Color"
+    },
+    {
+     "kind": "brief",
+     "tag": "재난 대응",
+     "cat": "정치·외교",
+     "date": "2026-12-16",
+     "title": "부통령 주재 부처 합동회의…대피소 지원 일원화, 피해 통계 통합",
+     "summary": "안토니오 바리오스 부통령이 장관들과 아순시온시, 지방자치단체 협력기구 대표를 모아 회의를 열었습니다. 비상사태청(SEN)과 아순시온시의 피해 통계를 하나로 합치고, 대피소 보강과 대피·보건·식량·치안 지원을 조율하기로 했습니다. 같은 조치를 다른 피해 지역에도 확대할 계획입니다.",
+     "url": "https://www.lanacion.com.py/politica/2026/12/16/gobierno-busca-centralizar-la-asistencia-y-garantizar-servicios-basicos-en-los-albergues/",
+     "src": "La Nación"
+    },
+    {
+     "kind": "brief",
+     "tag": "수해",
+     "cat": "생활·일정",
+     "date": "2026-12-16",
+     "title": "파라과이강, 연말 전 아순시온 8.9m 전망…수문기후 기술회의 출범",
+     "summary": "기상수문청장이 대통령 지시로 '수문기후 기술회의'가 만들어졌다고 밝히고 엘니뇨 진행 상황을 발표했습니다. 감시·예측·조기경보를 하나로 모으는 것이 목적입니다. 이 자리에서 파라과이강이 연말 전에 아순시온 항에서 8.9m에 이를 것이라는 전망이 나왔습니다.",
+     "url": "https://www.abc.com.py/nacionales/2026/12/16/preven-que-rio-paraguay-alcance-89-metros-en-asuncion-antes-de-fin-de-ano/",
+     "src": "ABC Color"
+    },
+    {
+     "kind": "brief",
+     "tag": "전기",
+     "cat": "생활·일정",
+     "date": "2026-12-16",
+     "title": "ANDE, 목요일 정전 지역 100% 복구 목표…1만 가구 남아",
+     "summary": "ANDE 총재는 12월 8일 사이클론으로 정전된 지역의 서비스를 목요일까지 모두 정상화하겠다고 말했습니다. 날씨가 좋아져 작업이 빨라졌다는 설명입니다. 현재 170개 조, 기술자 650명이 투입돼 있고 약 1만 가구가 아직 전기를 쓰지 못합니다.",
+     "url": "https://www.ultimahora.com/ande-busca-devolver-la-luz-este-jueves-a-10-000-clientes-afectados-por-el-ciclon-del-8-de-diciembre",
+     "src": "Última Hora"
+    },
+    {
+     "kind": "brief",
+     "tag": "보건",
+     "cat": "보건·교육·사회",
+     "date": "2026-12-16",
+     "title": "침수와 과밀 대피소…곰팡이·옴 등 피부질환 주의",
+     "summary": "강 수위가 7m를 넘고 아순시온 항 기준 7.3m까지 올라 수많은 가족이 임시 대피소에 머뭅니다. 피부과 전문의들은 더위, 높은 습도, 과밀이 겹쳐 피부 감염이 늘 수 있다고 경고했습니다. 보건부는 이미 대피소에서 수천 건의 진료를 집계했다고 합니다.",
+     "url": "https://www.abc.com.py/nacionales/2026/12/16/inundaciones-y-hacinamiento-guia-para-evitar-afecciones-de-la-piel-como-hongos-y-sarna/",
+     "src": "ABC Color"
+    },
+    {
+     "kind": "brief",
+     "tag": "날씨",
+     "cat": "생활·일정",
+     "date": "2026-12-16",
+     "title": "금요일부터 폭풍 경보…50~100mm 비, 순간풍속 90km/h",
+     "summary": "기상수문청은 18일(금) 오후부터 밤 사이 동부 지역 남서쪽으로 폭풍 계가 들어와 주말 내내 이어질 것이라고 알렸습니다. 누적 강수량은 50~100mm, 일부 지역은 그 이상이며 돌풍은 90km/h에 이를 수 있습니다. 공식 예보와 경보를 계속 확인하라고 권고했습니다.",
+     "url": "https://www.lanacion.com.py/pais/2026/12/16/preven-ingreso-de-tormentas-con-lluvias-de-hasta-100-mm-y-rafagas-de-90-kmh-desde-este-viernes/",
+     "src": "La Nación"
+    }
+   ],
+   "context": [
+    {
+     "title": "이타이푸 부속서 C란",
+     "text": "이타이푸 조약의 부속서 C는 발전소의 재정과 전력 공급 조건을 정한 문서입니다. 이번 기사에서는 브라질이 사 가는 파라과이 몫 잉여 전력의 요금과 함께 이 부속서의 개정이 협상 주제로 올랐다고 합니다. 세부 쟁점은 협상 결과가 나오는 대로 따로 확인하는 것이 좋습니다.",
+     "url": "https://www.ultimahora.com/ruben-ramirez-viaja-a-brasil-para-avanzar-en-negociaciones-sobre-la-tarifa-de-itaipu",
+     "src": "Última Hora"
+    },
+    {
+     "title": "재정적자 숫자 읽는 법",
+     "text": "기사는 1~11월 누적 적자가 GDP의 2.4%라고 밝혔고 작년 같은 기간은 1.3%였습니다. 공여기관 회의에서 정부 재정 여력이 언급될 때 이 비율이 기준이 될 수 있습니다. 단 연간 목표나 재원 계획은 기사에 나오지 않아 따로 확인이 필요합니다.",
+     "url": "https://www.abc.com.py/economia/2026/12/16/deficit-fiscal-llego-a-us-1560-millones-a-noviembre-y-el-gasto-crece-por-encima-de-los-ingresos/",
+     "src": "ABC Color"
+    }
+   ],
+   "theme": "타 공여기관과의 조율 / 축구와 취미",
+   "phrases": [
+    {
+     "es": "¿Qué otros donantes ya están trabajando en esta zona?",
+     "en": "Which other donors are already working in this area?",
+     "ko": "이 지역에서 이미 활동 중인 다른 공여기관이 어디인가요?",
+     "when": "지원 중복을 피하려고 현지 기관에 물을 때",
+     "kind": "업무"
+    },
+    {
+     "es": "Propongo coordinar las entregas para no duplicar esfuerzos.",
+     "en": "I suggest coordinating the deliveries so we don't duplicate efforts.",
+     "ko": "노력이 중복되지 않게 전달 일정을 조율하자고 제안합니다.",
+     "when": "회의에서 다른 기관과 일정 조율을 제안할 때",
+     "kind": "업무"
+    },
+    {
+     "es": "¿Podemos compartir la lista de necesidades por escrito?",
+     "en": "Can we share the list of needs in writing?",
+     "ko": "필요 목록을 문서로 공유할 수 있을까요?",
+     "when": "회의 뒤 정보 공유를 요청할 때",
+     "kind": "업무"
+    },
+    {
+     "es": "¿Viste el partido de anoche? Estuvo increíble.",
+     "en": "Did you watch last night's game? It was incredible.",
+     "ko": "어젯밤 경기 봤어요? 정말 대단했어요.",
+     "when": "동료나 이웃과 가볍게 말을 걸 때",
+     "kind": "생활"
+    },
+    {
+     "es": "¿Con qué equipo vas? Yo voy con el que gane.",
+     "en": "Which team do you support? I'll go with whoever wins.",
+     "ko": "어느 팀 응원해요? 저는 이기는 팀이요.",
+     "when": "축구 이야기를 하며 농담을 건넬 때",
+     "kind": "생활"
+    },
+    {
+     "es": "Los sábados juego fútbol con unos vecinos.",
+     "en": "On Saturdays I play soccer with some neighbors.",
+     "ko": "토요일마다 이웃 몇 명과 축구를 합니다.",
+     "when": "취미를 소개할 때",
+     "kind": "생활"
+    }
+   ],
+   "guarani": {
+    "word": "Jahecha peve",
+    "meaning": "또 봬요(다시 볼 때까지)"
+   }
+  },
+  {
    "issue": 15,
    "date": "2026-12-16",
    "note": "오늘은 대만·미국·이스라엘의 재난 지원, 우에노 사태 후속, 고장 난 기상 레이더 소식과 함께 8일째 이어지는 정전, 2027년 공휴일 달력을 담았습니다. 한국 쪽은 연합뉴스·코리아헤럴드만 열렸고 파라과이·코이카 관련 새 기사는 찾지 못했습니다. 표현 주제는 봉사단원 안전·생활 지원, 그리고 날씨와 더위입니다.",
@@ -1449,6 +1589,66 @@ window.ARCHIVE = {
  ],
  "db": [
   {
+   "es": "¿Qué otros donantes ya están trabajando en esta zona?",
+   "en": "Which other donors are already working in this area?",
+   "ko": "이 지역에서 이미 활동 중인 다른 공여기관이 어디인가요?",
+   "when": "지원 중복을 피하려고 현지 기관에 물을 때",
+   "tip": "donante는 공여자·공여기관입니다. ya는 '이미'라는 뜻으로 현재진행형과 함께 자주 씁니다.",
+   "kind": "업무",
+   "d": "2026-12-17",
+   "theme": "타 공여기관과의 조율 / 축구와 취미"
+  },
+  {
+   "es": "Propongo coordinar las entregas para no duplicar esfuerzos.",
+   "en": "I suggest coordinating the deliveries so we don't duplicate efforts.",
+   "ko": "노력이 중복되지 않게 전달 일정을 조율하자고 제안합니다.",
+   "when": "회의에서 다른 기관과 일정 조율을 제안할 때",
+   "tip": "para no + 동사원형은 '~하지 않도록'입니다. Propongo는 '제안합니다'로 정중하면서 분명한 표현입니다.",
+   "kind": "업무",
+   "d": "2026-12-17",
+   "theme": "타 공여기관과의 조율 / 축구와 취미"
+  },
+  {
+   "es": "¿Podemos compartir la lista de necesidades por escrito?",
+   "en": "Can we share the list of needs in writing?",
+   "ko": "필요 목록을 문서로 공유할 수 있을까요?",
+   "when": "회의 뒤 정보 공유를 요청할 때",
+   "tip": "por escrito는 '서면으로'입니다. 구두로 오간 내용을 기록으로 남기고 싶을 때 유용합니다.",
+   "kind": "업무",
+   "d": "2026-12-17",
+   "theme": "타 공여기관과의 조율 / 축구와 취미"
+  },
+  {
+   "es": "¿Viste el partido de anoche? Estuvo increíble.",
+   "en": "Did you watch last night's game? It was incredible.",
+   "ko": "어젯밤 경기 봤어요? 정말 대단했어요.",
+   "when": "동료나 이웃과 가볍게 말을 걸 때",
+   "tip": "partido는 경기입니다. 스페인어는 '봤어?'를 ¿Viste? 하고 단순과거로 묻는 것이 자연스럽습니다.",
+   "kind": "생활",
+   "d": "2026-12-17",
+   "theme": "타 공여기관과의 조율 / 축구와 취미"
+  },
+  {
+   "es": "¿Con qué equipo vas? Yo voy con el que gane.",
+   "en": "Which team do you support? I'll go with whoever wins.",
+   "ko": "어느 팀 응원해요? 저는 이기는 팀이요.",
+   "when": "축구 이야기를 하며 농담을 건넬 때",
+   "tip": "ir con un equipo는 '그 팀을 응원하다'입니다. el que gane처럼 접속법이 '이기는 쪽 아무나'라는 뜻을 만듭니다.",
+   "kind": "생활",
+   "d": "2026-12-17",
+   "theme": "타 공여기관과의 조율 / 축구와 취미"
+  },
+  {
+   "es": "Los sábados juego fútbol con unos vecinos.",
+   "en": "On Saturdays I play soccer with some neighbors.",
+   "ko": "토요일마다 이웃 몇 명과 축구를 합니다.",
+   "when": "취미를 소개할 때",
+   "tip": "los sábados는 '토요일마다'입니다. 요일 앞에 정관사 복수를 붙이면 반복을 나타냅니다.",
+   "kind": "생활",
+   "d": "2026-12-17",
+   "theme": "타 공여기관과의 조율 / 축구와 취미"
+  },
+  {
    "es": "Queremos saber si los voluntarios están a salvo.",
    "en": "We want to make sure the volunteers are safe.",
    "ko": "봉사단원들이 안전한지 확인하고 싶습니다.",
@@ -2410,6 +2610,12 @@ window.ARCHIVE = {
   }
  ],
  "gua": [
+  {
+   "word": "Jahecha peve",
+   "say": "자헤차 페베",
+   "meaning": "또 봬요(다시 볼 때까지)",
+   "d": "2026-12-17"
+  },
   {
    "word": "Pytyvõ",
    "say": "피티보",
