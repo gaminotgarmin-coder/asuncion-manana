@@ -1,220 +1,280 @@
 window.EDITION = {
-  "issue": 16,
-  "date": "2026-12-17",
-  "updated": "2026-12-17 06:40 (서울)",
-  "note": "오늘은 이타이푸 요금 협상을 위한 외교장관의 브라질 방문, 11월까지의 재정적자, 재난 대응 조정 회의, 강 수위 전망과 금요일 폭풍 경보를 담았습니다. 한국 쪽은 연합뉴스·코리아헤럴드만 열렸고 파라과이·코이카 관련 새 기사는 찾지 못했습니다. 표현 주제는 타 공여기관과의 조율, 그리고 축구와 취미입니다.",
+  "issue": 17,
+  "date": "2026-12-18",
+  "updated": "2026-12-18 06:40 (서울)",
+  "note": "오늘은 이타이푸 요금 협상에서 파라과이가 내놓은 제안, 우에노은행의 손실 규모, 학교 대피소 현황, 7.5m까지 오른 강 수위를 담았습니다. 한국 쪽은 연합뉴스·코리아헤럴드만 열렸고 파라과이·코이카 관련 새 기사는 찾지 못했습니다. 표현 주제는 언론 인터뷰, 그리고 집·수리·이웃입니다.",
   "lead": {
     "tag": "이타이푸",
     "cat": "정치·외교",
-    "date": "2026-12-16",
-    "title": "루벤 라미레스 외교장관, 이타이푸 요금·부속서 C 협상 위해 브라질리아行",
-    "summary": "루벤 라미레스 외교장관이 16일 아침 브라질로 출발했습니다. 브라질이 사 가는 이타이푸 잉여 전력의 요금과 조약 부속서 C 개정을 놓고 고위급 회의에 참석하기 위해서입니다. 산업통상부 장관, 이타이푸 파라과이 측 임시 이사, ANDE 대표가 협상단에 포함됐습니다. 외교부는 이번 회의가 양국 대통령이 정상회의 계기에 나눈 합의를 이어 가는 자리라고 설명했습니다.",
-    "memo": "이타이푸 요금은 파라과이 재정과 전력 정책 전반에 영향을 주기 때문에 결과에 따라 정부 예산 여력과 인프라 사업 우선순위가 달라질 수 있습니다(추측). 공여기관 협의에서도 재정 상황이 자주 언급될 수 있으니 회의 결과가 나오는 대로 확인해 두면 좋겠습니다.",
+    "date": "2026-12-17",
+    "title": "파라과이, 이타이푸 요금 1년 더 유지 제안…'원가 요금'은 내년 협의",
+    "summary": "외교장관은 전날 브라질 외교장관·광업에너지장관과 회의를 했다고 밝혔습니다. 산업통상장관이자 협상 대표는 2024년 4월 양해 각서 중 올해 말 만료되는 항목들을 그대로 두는 부속 합의서를 제안했다고 설명했습니다. 받아들여지면 올해와 같은 요금이 유지되고, 원가 요금이 무엇인지는 내년 초부터 따로 논의합니다. 이 제안은 서면으로 브라질 협상단에 전달돼 룰라 대통령에게 올라갈 예정입니다.",
+    "memo": "요금이 그대로 유지되면 사회 지출에 쓸 약 5억 달러가 확보된다고 기사는 전합니다. 재정 여력은 공여기관과의 협의 때도 자주 언급되는 주제입니다. 브라질의 답변 시점은 기사에 나오지 않았으므로 결과를 따로 지켜봐야 합니다.",
     "sources": [
       {
-        "name": "Última Hora",
-        "url": "https://www.ultimahora.com/ruben-ramirez-viaja-a-brasil-para-avanzar-en-negociaciones-sobre-la-tarifa-de-itaipu"
+        "name": "Diario HOY",
+        "url": "https://www.hoy.com.py/nacionales/2026/12/17/itaipu-paraguay-propone-mantener-la-tarifa-por-otro-ano"
       }
     ]
   },
   "briefs": [
     {
-      "tag": "재정",
+      "tag": "금융",
       "cat": "경제·금융",
-      "date": "2026-12-16",
-      "title": "재정적자 11월까지 15억 6천만 달러, GDP의 2.4%…작년 같은 기간은 1.3%",
-      "summary": "경제재정부 재정 현황 보고서에 따르면 1~11월 재정적자는 9.6조 과라니(약 15억 6천만 달러)로 GDP의 2.4%입니다. 작년 같은 기간 1.3%보다 크게 늘었습니다. 총수입은 49.8조 과라니로 1.4% 늘어 세수 증가세가 둔해졌고, 보건·사회 급부·공공사업 지출이 늘었습니다.",
+      "date": "2026-12-17",
+      "title": "BCP, 우에노은행 손실 '20억 달러 이상'…자산 9.5조 과라니 대 부채 22.2조",
+      "summary": "중앙은행은 감독청을 통해 대통령, 의회, 감사원에 우에노은행의 정리 절차에 관한 기술 보고서를 보냈다고 밝혔습니다. 절차 시작 시점 자산은 25.1조 과라니였지만 이전 대상으로 인정된 자산은 9.5조 과라니이고 부채는 22.2조 과라니여서 약 12.7조 과라니(20억 달러 이상)가 부족합니다. 주요 원인으로 대출 자산 부실과 투자 조정을 들었습니다.",
       "source": {
-        "name": "ABC Color",
-        "url": "https://www.abc.com.py/economia/2026/12/16/deficit-fiscal-llego-a-us-1560-millones-a-noviembre-y-el-gasto-crece-por-encima-de-los-ingresos/"
+        "name": "La Nación",
+        "url": "https://www.lanacion.com.py/negocios/2026/12/17/bcp-confirma-agujero-de-mas-de-usd-2000-millones-en-ueno-tras-proceso-de-resolucion/"
       }
     },
     {
-      "tag": "재난 대응",
-      "cat": "정치·외교",
-      "date": "2026-12-16",
-      "title": "부통령 주재 부처 합동회의…대피소 지원 일원화, 피해 통계 통합",
-      "summary": "안토니오 바리오스 부통령이 장관들과 아순시온시, 지방자치단체 협력기구 대표를 모아 회의를 열었습니다. 비상사태청(SEN)과 아순시온시의 피해 통계를 하나로 합치고, 대피소 보강과 대피·보건·식량·치안 지원을 조율하기로 했습니다. 같은 조치를 다른 피해 지역에도 확대할 계획입니다.",
+      "tag": "교육·재난",
+      "cat": "보건·교육·사회",
+      "date": "2026-12-17",
+      "title": "교육부: 학교 161곳이 임시 대피소로 운영 중",
+      "summary": "교육부 최신 보고에 따르면 아순시온과 15개 주의 교육 시설 161곳이 임시 대피소로 쓰이고 있습니다. 냐음부쿠와 프레시덴테 아예스가 각각 28곳으로 가장 많고 콘셉시온 27곳, 산페드로 22곳이 뒤를 잇습니다. 시설은 가족들이 지낼 수 있게 정비됐다고 합니다.",
       "source": {
-        "name": "La Nación",
-        "url": "https://www.lanacion.com.py/politica/2026/12/16/gobierno-busca-centralizar-la-asistencia-y-garantizar-servicios-basicos-en-los-albergues/"
+        "name": "Diario HOY",
+        "url": "https://www.hoy.com.py/nacionales/2026/12/17/crisis-por-inundaciones-161-escuelas-y-colegios-funcionan-como-albergues"
       }
     },
     {
       "tag": "수해",
       "cat": "생활·일정",
-      "date": "2026-12-16",
-      "title": "파라과이강, 연말 전 아순시온 8.9m 전망…수문기후 기술회의 출범",
-      "summary": "기상수문청장이 대통령 지시로 '수문기후 기술회의'가 만들어졌다고 밝히고 엘니뇨 진행 상황을 발표했습니다. 감시·예측·조기경보를 하나로 모으는 것이 목적입니다. 이 자리에서 파라과이강이 연말 전에 아순시온 항에서 8.9m에 이를 것이라는 전망이 나왔습니다.",
+      "date": "2026-12-17",
+      "title": "파라과이강 아순시온 7.5m…'재난 수위' 도시 다섯 곳, 크리스마스 이후 8.5~8.9m 전망",
+      "summary": "기상수문청에 따르면 17일 강 수위가 하루 만에 67cm 올라 아순시온에서 7.5m에 이르렀습니다. 12월 3일 4.53m였던 수위가 2주 만에 거의 3m 상승한 셈입니다. 바예미, 콘셉시온, 로사리오, 아순시온, 비예타가 재난 수위로 분류됐고 피해 가족은 3만 2,830가구에 이릅니다. 청장은 연휴 뒤 8.5~8.9m 가능성을 언급했습니다.",
+      "source": {
+        "name": "Diario HOY",
+        "url": "https://www.hoy.com.py/nacionales/2026/12/17/rio-paraguay-alcanza-nivel-de-desastre-en-asuncion-y-otras-cinco-ciudades"
+      }
+    },
+    {
+      "tag": "도로",
+      "cat": "인프라·디지털",
+      "date": "2026-12-17",
+      "title": "공공사업부, 파손된 다리 7곳 복구·우회로…산페드로에 집중",
+      "summary": "공공사업부는 비로 구조 손상이나 절단이 생긴 다리 7곳에서 복구, 우회로 건설, 예방적 통행 차단을 진행하고 있다고 밝혔습니다. 산페드로 주의 헤후이강 구간에서는 제방 복구가 마무리 단계이고 17일부터 주민용 무료 보트가 운영됩니다. 이는 도로 비상위원회 대응 계획의 일부입니다.",
+      "source": {
+        "name": "Diario HOY",
+        "url": "https://www.hoy.com.py/nacionales/2026/12/17/mopc-interviene-siete-puentes-danados-para-evitar-el-aislamiento-de-comunidades"
+      }
+    },
+    {
+      "tag": "장보기",
+      "cat": "생활·일정",
+      "date": "2026-12-17",
+      "title": "'오페르타스 포라' 18일 시작…슈퍼마켓 31곳 최대 45% 할인",
+      "summary": "슈퍼마켓협회가 주관하는 '오페르타스 포라'가 18일부터 31개 매장에서 시작됩니다. 연말 소비가 몰리는 시기에 가계 부담을 줄이고 상거래를 활성화하려는 취지라고 합니다. 산업통상부 차관은 납품업체부터 이어지는 업계 전체의 노력이라고 설명했습니다.",
       "source": {
         "name": "ABC Color",
-        "url": "https://www.abc.com.py/nacionales/2026/12/16/preven-que-rio-paraguay-alcance-89-metros-en-asuncion-antes-de-fin-de-ano/"
+        "url": "https://www.abc.com.py/economia/2026/12/17/compras-de-fin-de-ano-31-supermercados-ofreceran-descuentos-de-hasta-45/"
       }
     },
     {
-      "tag": "전기",
+      "tag": "축구",
       "cat": "생활·일정",
-      "date": "2026-12-16",
-      "title": "ANDE, 목요일 정전 지역 100% 복구 목표…1만 가구 남아",
-      "summary": "ANDE 총재는 12월 8일 사이클론으로 정전된 지역의 서비스를 목요일까지 모두 정상화하겠다고 말했습니다. 날씨가 좋아져 작업이 빨라졌다는 설명입니다. 현재 170개 조, 기술자 650명이 투입돼 있고 약 1만 가구가 아직 전기를 쓰지 못합니다.",
-      "source": {
-        "name": "Última Hora",
-        "url": "https://www.ultimahora.com/ande-busca-devolver-la-luz-este-jueves-a-10-000-clientes-afectados-por-el-ciclon-del-8-de-diciembre"
-      }
-    },
-    {
-      "tag": "보건",
-      "cat": "보건·교육·사회",
-      "date": "2026-12-16",
-      "title": "침수와 과밀 대피소…곰팡이·옴 등 피부질환 주의",
-      "summary": "강 수위가 7m를 넘고 아순시온 항 기준 7.3m까지 올라 수많은 가족이 임시 대피소에 머뭅니다. 피부과 전문의들은 더위, 높은 습도, 과밀이 겹쳐 피부 감염이 늘 수 있다고 경고했습니다. 보건부는 이미 대피소에서 수천 건의 진료를 집계했다고 합니다.",
+      "date": "2026-12-17",
+      "title": "2027 코파 수다메리카나 예선 추첨: 세로 포르테뇨 대 과라니",
+      "summary": "2027 코파 수다메리카나 예선 단계 추첨에서 파라과이 팀 대진이 정해졌습니다. 아르헨티나와 브라질을 뺀 8개국의 팀들이 맞붙고 이번에는 홈 앤드 어웨이 방식입니다. 파라과이 팀끼리 세로 포르테뇨와 과라니가 만나는 경기가 눈에 띕니다.",
       "source": {
         "name": "ABC Color",
-        "url": "https://www.abc.com.py/nacionales/2026/12/16/inundaciones-y-hacinamiento-guia-para-evitar-afecciones-de-la-piel-como-hongos-y-sarna/"
-      }
-    },
-    {
-      "tag": "날씨",
-      "cat": "생활·일정",
-      "date": "2026-12-16",
-      "title": "금요일부터 폭풍 경보…50~100mm 비, 순간풍속 90km/h",
-      "summary": "기상수문청은 18일(금) 오후부터 밤 사이 동부 지역 남서쪽으로 폭풍 계가 들어와 주말 내내 이어질 것이라고 알렸습니다. 누적 강수량은 50~100mm, 일부 지역은 그 이상이며 돌풍은 90km/h에 이를 수 있습니다. 공식 예보와 경보를 계속 확인하라고 권고했습니다.",
-      "source": {
-        "name": "La Nación",
-        "url": "https://www.lanacion.com.py/pais/2026/12/16/preven-ingreso-de-tormentas-con-lluvias-de-hasta-100-mm-y-rafagas-de-90-kmh-desde-este-viernes/"
+        "url": "https://www.abc.com.py/deportes/futbol/sudamericana/2026/12/17/sorteo-copa-sudamericana-2027-cerro-porteno-vs-guarani-en-la-fase-preliminar/"
       }
     }
   ],
   "context": [
     {
-      "title": "이타이푸 부속서 C란",
-      "text": "이타이푸 조약의 부속서 C는 발전소의 재정과 전력 공급 조건을 정한 문서입니다. 이번 기사에서는 브라질이 사 가는 파라과이 몫 잉여 전력의 요금과 함께 이 부속서의 개정이 협상 주제로 올랐다고 합니다. 세부 쟁점은 협상 결과가 나오는 대로 따로 확인하는 것이 좋습니다.",
+      "title": "'원가 요금'이란",
+      "text": "기사에 따르면 파라과이는 올해 말 만료되는 2024년 양해 각서 항목을 연장하고, 내년에 원가 요금(tarifa a costo)이 무엇을 뜻하는지 논의하자고 제안했습니다. 원가 요금은 복잡한 사안이라 시간이 더 걸린다고 협상 대표가 설명했습니다. 구체적 계산 방식은 기사에 나오지 않아 따로 확인이 필요합니다.",
       "source": {
-        "name": "Última Hora",
-        "url": "https://www.ultimahora.com/ruben-ramirez-viaja-a-brasil-para-avanzar-en-negociaciones-sobre-la-tarifa-de-itaipu"
+        "name": "Diario HOY",
+        "url": "https://www.hoy.com.py/nacionales/2026/12/17/itaipu-paraguay-propone-mantener-la-tarifa-por-otro-ano"
       }
     },
     {
-      "title": "재정적자 숫자 읽는 법",
-      "text": "기사는 1~11월 누적 적자가 GDP의 2.4%라고 밝혔고 작년 같은 기간은 1.3%였습니다. 공여기관 회의에서 정부 재정 여력이 언급될 때 이 비율이 기준이 될 수 있습니다. 단 연간 목표나 재원 계획은 기사에 나오지 않아 따로 확인이 필요합니다.",
+      "title": "학교가 대피소가 되면",
+      "text": "기사에 따르면 161개 교육 시설이 대피소로 쓰이고 있습니다. 새 학년 준비 시기와 겹쳐 수업과 시설 복구 일정에 영향이 있을 수 있습니다(추측). 교육 분야 협력을 논의할 때 현재 상황을 먼저 물어보면 좋겠습니다.",
       "source": {
-        "name": "ABC Color",
-        "url": "https://www.abc.com.py/economia/2026/12/16/deficit-fiscal-llego-a-us-1560-millones-a-noviembre-y-el-gasto-crece-por-encima-de-los-ingresos/"
+        "name": "Diario HOY",
+        "url": "https://www.hoy.com.py/nacionales/2026/12/17/crisis-por-inundaciones-161-escuelas-y-colegios-funcionan-como-albergues"
       }
     }
   ],
   "watch": [
     {
-      "title": "이타이푸 브라질 회의 결과",
-      "text": "요금과 부속서 C 협상에서 어떤 합의가 나오는지 봅니다.",
+      "title": "브라질의 이타이푸 제안 답변",
+      "text": "파라과이의 1년 연장 제안에 브라질이 어떻게 답하는지 봅니다.",
       "source": {
-        "name": "Última Hora",
-        "url": "https://www.ultimahora.com/ruben-ramirez-viaja-a-brasil-para-avanzar-en-negociaciones-sobre-la-tarifa-de-itaipu"
+        "name": "Diario HOY",
+        "url": "https://www.hoy.com.py/nacionales/2026/12/17/itaipu-paraguay-propone-mantener-la-tarifa-por-otro-ano"
       }
     },
     {
-      "title": "ANDE 목요일 복구 약속",
-      "text": "남은 1만 가구가 약속대로 복구되는지 지켜봅니다.",
+      "title": "강 수위와 크리스마스 이후 전망",
+      "text": "8.5~8.9m 전망이 실제로 어떻게 바뀌는지 봅니다.",
       "source": {
-        "name": "Última Hora",
-        "url": "https://www.ultimahora.com/ande-busca-devolver-la-luz-este-jueves-a-10-000-clientes-afectados-por-el-ciclon-del-8-de-diciembre"
+        "name": "Diario HOY",
+        "url": "https://www.hoy.com.py/nacionales/2026/12/17/rio-paraguay-alcanza-nivel-de-desastre-en-asuncion-y-otras-cinco-ciudades"
       }
     },
     {
-      "title": "금요일 폭풍과 강 수위",
-      "text": "폭풍 이후 강 수위 전망 8.9m가 어떻게 바뀌는지 봅니다.",
+      "title": "우에노은행 손실 후속",
+      "text": "의회와 감사원이 보고서를 받은 뒤의 움직임을 확인합니다.",
       "source": {
         "name": "La Nación",
-        "url": "https://www.lanacion.com.py/pais/2026/12/16/preven-ingreso-de-tormentas-con-lluvias-de-hasta-100-mm-y-rafagas-de-90-kmh-desde-este-viernes/"
+        "url": "https://www.lanacion.com.py/negocios/2026/12/17/bcp-confirma-agujero-de-mas-de-usd-2000-millones-en-ueno-tras-proceso-de-resolucion/"
       }
     }
   ],
   "phrases": {
-    "theme": "타 공여기관과의 조율 / 축구와 취미",
-    "intro": "다른 공여기관과 일정과 지원이 겹치지 않게 조율할 때 쓰는 세 문장과, 축구와 주말 취미 이야기를 나누는 세 문장입니다.",
+    "theme": "언론 인터뷰 / 집·수리·이웃",
+    "intro": "기자 인터뷰에서 쓰는 세 문장과, 집 수리와 이웃 대화에서 쓰는 세 문장입니다. 정전·침수 소식이 많아 이웃과 나누는 말을 넣었습니다.",
     "items": [
       {
-        "es": "¿Qué otros donantes ya están trabajando en esta zona?",
-        "en": "Which other donors are already working in this area?",
-        "ko": "이 지역에서 이미 활동 중인 다른 공여기관이 어디인가요?",
-        "when": "지원 중복을 피하려고 현지 기관에 물을 때",
+        "es": "Gracias por recibirnos. ¿Podemos hacerle unas preguntas?",
+        "en": "Thank you for having us. May we ask you a few questions?",
+        "ko": "맞아 주셔서 감사합니다. 몇 가지 여쭤봐도 될까요?",
+        "when": "취재 인터뷰를 시작할 때",
         "kind": "업무",
-        "blank": "donantes",
-        "tip": "donante는 공여자·공여기관입니다. ya는 '이미'라는 뜻으로 현재진행형과 함께 자주 씁니다."
+        "blank": "preguntas",
+        "tip": "recibirnos는 recibir + nos(우리를)입니다. 공식 자리라 usted 형태 hacerle(당신에게)를 썼습니다."
       },
       {
-        "es": "Propongo coordinar las entregas para no duplicar esfuerzos.",
-        "en": "I suggest coordinating the deliveries so we don't duplicate efforts.",
-        "ko": "노력이 중복되지 않게 전달 일정을 조율하자고 제안합니다.",
-        "when": "회의에서 다른 기관과 일정 조율을 제안할 때",
+        "es": "Nuestro objetivo es apoyar a las comunidades afectadas.",
+        "en": "Our goal is to support the affected communities.",
+        "ko": "저희 목표는 피해를 입은 지역 사회를 돕는 것입니다.",
+        "when": "언론에 사업 취지를 설명할 때",
         "kind": "업무",
-        "blank": "duplicar",
-        "tip": "para no + 동사원형은 '~하지 않도록'입니다. Propongo는 '제안합니다'로 정중하면서 분명한 표현입니다."
+        "blank": "objetivo",
+        "tip": "afectadas는 comunidades에 맞춰 여성 복수형입니다. 요즘 뉴스에 afectados가 자주 나옵니다."
       },
       {
-        "es": "¿Podemos compartir la lista de necesidades por escrito?",
-        "en": "Can we share the list of needs in writing?",
-        "ko": "필요 목록을 문서로 공유할 수 있을까요?",
-        "when": "회의 뒤 정보 공유를 요청할 때",
+        "es": "Prefiero no adelantar cifras hasta tener datos confirmados.",
+        "en": "I'd rather not give figures until we have confirmed data.",
+        "ko": "확인된 자료가 나올 때까지 수치는 말씀드리지 않겠습니다.",
+        "when": "확정되지 않은 숫자를 묻는 질문에 답할 때",
         "kind": "업무",
-        "blank": "lista",
-        "tip": "por escrito는 '서면으로'입니다. 구두로 오간 내용을 기록으로 남기고 싶을 때 유용합니다."
+        "blank": "cifras",
+        "tip": "adelantar는 '미리 말하다'입니다. Prefiero no + 동사원형은 정중하게 거절하는 표현입니다."
       },
       {
-        "es": "¿Viste el partido de anoche? Estuvo increíble.",
-        "en": "Did you watch last night's game? It was incredible.",
-        "ko": "어젯밤 경기 봤어요? 정말 대단했어요.",
-        "when": "동료나 이웃과 가볍게 말을 걸 때",
+        "es": "Se rompió la llave del baño y gotea toda la noche.",
+        "en": "The bathroom faucet broke and it drips all night.",
+        "ko": "화장실 수도꼭지가 고장 나서 밤새 물이 샙니다.",
+        "when": "집주인이나 관리인에게 수리를 요청할 때",
         "kind": "생활",
-        "blank": "partido",
-        "tip": "partido는 경기입니다. 스페인어는 '봤어?'를 ¿Viste? 하고 단순과거로 묻는 것이 자연스럽습니다."
+        "blank": "gotea",
+        "tip": "se rompió는 '(저절로) 고장 났다'는 뜻으로 책임을 따지지 않는 표현입니다. gotear는 물이 똑똑 떨어지는 것입니다."
       },
       {
-        "es": "¿Con qué equipo vas? Yo voy con el que gane.",
-        "en": "Which team do you support? I'll go with whoever wins.",
-        "ko": "어느 팀 응원해요? 저는 이기는 팀이요.",
-        "when": "축구 이야기를 하며 농담을 건넬 때",
+        "es": "¿Me puede recomendar un plomero de confianza?",
+        "en": "Can you recommend a trustworthy plumber to me?",
+        "ko": "믿을 만한 배관공을 추천해 주실 수 있나요?",
+        "when": "이웃이나 관리인에게 기술자를 물을 때",
         "kind": "생활",
-        "blank": "equipo",
-        "tip": "ir con un equipo는 '그 팀을 응원하다'입니다. el que gane처럼 접속법이 '이기는 쪽 아무나'라는 뜻을 만듭니다."
+        "blank": "plomero",
+        "tip": "de confianza는 '믿을 만한'입니다. 파라과이에서 plomero는 배관공입니다."
       },
       {
-        "es": "Los sábados juego fútbol con unos vecinos.",
-        "en": "On Saturdays I play soccer with some neighbors.",
-        "ko": "토요일마다 이웃 몇 명과 축구를 합니다.",
-        "when": "취미를 소개할 때",
+        "es": "Buen día, vecino. ¿Se le cortó la luz también?",
+        "en": "Good morning, neighbor. Did you lose power too?",
+        "ko": "안녕하세요, 이웃분. 그쪽도 전기가 끊겼나요?",
+        "when": "정전 때 이웃에게 말을 걸 때",
         "kind": "생활",
-        "blank": "sábados",
-        "tip": "los sábados는 '토요일마다'입니다. 요일 앞에 정관사 복수를 붙이면 반복을 나타냅니다."
+        "blank": "vecino",
+        "tip": "¿Se le cortó la luz?는 '(그에게) 전기가 끊겼나요'라는 se 구문입니다. 영어 Did you lose power?와 짝을 이룹니다."
       }
     ]
   },
   "guarani": {
-    "word": "Jahecha peve",
-    "say": "자헤차 페베",
-    "meaning": "또 봬요(다시 볼 때까지)",
-    "reply": "Jahechapáta",
-    "reply_ko": "또 봐요",
-    "use": "헤어질 때 쓰는 작별 인사로, 스페인어 hasta luego와 비슷하게 가볍게 쓸 수 있습니다."
+    "word": "Ko'ẽ porã",
+    "say": "코에 포라",
+    "meaning": "좋은 아침",
+    "reply": "Ko'ẽ porã",
+    "reply_ko": "좋은 아침이에요",
+    "use": "아침 인사로, 스페인어 buen día와 섞어 쓰기도 합니다. 같은 말로 답하면 됩니다."
   },
   "speaking": [
     {
-      "ko": "다른 공여기관이 이미 활동 중인지 묻기",
-      "es": "¿Qué otros donantes ya están trabajando en esta zona?",
-      "en": "Which other donors are already working in this area?"
+      "ko": "기자에게 몇 가지 여쭤봐도 되는지 묻기",
+      "es": "Gracias por recibirnos. ¿Podemos hacerle unas preguntas?",
+      "en": "Thank you for having us. May we ask you a few questions?"
     },
     {
-      "ko": "전달 일정을 조율해 중복을 피하자고 제안하기",
-      "es": "Propongo coordinar las entregas para no duplicar esfuerzos.",
-      "en": "I suggest coordinating the deliveries so we don't duplicate efforts."
+      "ko": "확인되지 않은 수치는 말하지 않겠다고 답하기",
+      "es": "Prefiero no adelantar cifras hasta tener datos confirmados.",
+      "en": "I'd rather not give figures until we have confirmed data."
     },
     {
-      "ko": "이웃에게 토요일마다 축구를 한다고 말하기",
-      "es": "Los sábados juego fútbol con unos vecinos.",
-      "en": "On Saturdays I play soccer with some neighbors."
+      "ko": "이웃에게 전기가 끊겼는지 묻기",
+      "es": "Buen día, vecino. ¿Se le cortó la luz también?",
+      "en": "Good morning, neighbor. Did you lose power too?"
     }
   ],
   "review": [
+    {
+      "es": "¿Qué otros donantes ya están trabajando en esta zona?",
+      "en": "Which other donors are already working in this area?",
+      "ko": "이 지역에서 이미 활동 중인 다른 공여기관이 어디인가요?",
+      "when": "지원 중복을 피하려고 현지 기관에 물을 때",
+      "kind": "업무",
+      "blank": "donantes",
+      "tip": "donante는 공여자·공여기관입니다. ya는 '이미'라는 뜻으로 현재진행형과 함께 자주 씁니다.",
+      "d": "2026-12-17"
+    },
+    {
+      "es": "Propongo coordinar las entregas para no duplicar esfuerzos.",
+      "en": "I suggest coordinating the deliveries so we don't duplicate efforts.",
+      "ko": "노력이 중복되지 않게 전달 일정을 조율하자고 제안합니다.",
+      "when": "회의에서 다른 기관과 일정 조율을 제안할 때",
+      "kind": "업무",
+      "blank": "duplicar",
+      "tip": "para no + 동사원형은 '~하지 않도록'입니다. Propongo는 '제안합니다'로 정중하면서 분명한 표현입니다.",
+      "d": "2026-12-17"
+    },
+    {
+      "es": "¿Podemos compartir la lista de necesidades por escrito?",
+      "en": "Can we share the list of needs in writing?",
+      "ko": "필요 목록을 문서로 공유할 수 있을까요?",
+      "when": "회의 뒤 정보 공유를 요청할 때",
+      "kind": "업무",
+      "blank": "lista",
+      "tip": "por escrito는 '서면으로'입니다. 구두로 오간 내용을 기록으로 남기고 싶을 때 유용합니다.",
+      "d": "2026-12-17"
+    },
+    {
+      "es": "¿Viste el partido de anoche? Estuvo increíble.",
+      "en": "Did you watch last night's game? It was incredible.",
+      "ko": "어젯밤 경기 봤어요? 정말 대단했어요.",
+      "when": "동료나 이웃과 가볍게 말을 걸 때",
+      "kind": "생활",
+      "blank": "partido",
+      "tip": "partido는 경기입니다. 스페인어는 '봤어?'를 ¿Viste? 하고 단순과거로 묻는 것이 자연스럽습니다.",
+      "d": "2026-12-17"
+    },
+    {
+      "es": "¿Con qué equipo vas? Yo voy con el que gane.",
+      "en": "Which team do you support? I'll go with whoever wins.",
+      "ko": "어느 팀 응원해요? 저는 이기는 팀이요.",
+      "when": "축구 이야기를 하며 농담을 건넬 때",
+      "kind": "생활",
+      "blank": "equipo",
+      "tip": "ir con un equipo는 '그 팀을 응원하다'입니다. el que gane처럼 접속법이 '이기는 쪽 아무나'라는 뜻을 만듭니다.",
+      "d": "2026-12-17"
+    },
+    {
+      "es": "Los sábados juego fútbol con unos vecinos.",
+      "en": "On Saturdays I play soccer with some neighbors.",
+      "ko": "토요일마다 이웃 몇 명과 축구를 합니다.",
+      "when": "취미를 소개할 때",
+      "kind": "생활",
+      "blank": "sábados",
+      "tip": "los sábados는 '토요일마다'입니다. 요일 앞에 정관사 복수를 붙이면 반복을 나타냅니다.",
+      "d": "2026-12-17"
+    },
     {
       "es": "Queremos saber si los voluntarios están a salvo.",
       "en": "We want to make sure the volunteers are safe.",
@@ -724,60 +784,6 @@ window.EDITION = {
       "blank": "comprobantes",
       "tip": "pedir que + 접속법(envíe). comprobante는 영수증·증빙 전반을, factura는 세금 영수증을 말합니다. 영어로 We ask you to send...는 지시처럼 들려서 Could you send...?로 부탁합니다.",
       "d": "2026-12-08"
-    },
-    {
-      "es": "¿Podríamos pasar la reunión del jueves al viernes?",
-      "en": "Could we move Thursday's meeting to Friday?",
-      "ko": "목요일 회의를 금요일로 옮길 수 있을까요?",
-      "when": "회의 날짜를 바꾸자고 부탁할 때",
-      "blank": "pasar",
-      "tip": "pasar A a B = A를 B로 옮기다. cambiar la reunión para el viernes도 같은 뜻입니다. 영어는 pass가 아니라 move를 씁니다.",
-      "d": "2026-12-07"
-    },
-    {
-      "es": "Lamentablemente, tenemos que postergar la visita por las tormentas.",
-      "en": "Unfortunately, we'll have to push back the site visit because of the storms.",
-      "ko": "아쉽지만 폭우 때문에 현장 방문을 미뤄야겠습니다.",
-      "when": "날씨 때문에 현장 방문을 연기할 때",
-      "blank": "postergar",
-      "tip": "파라과이와 라플라타 지역에서는 aplazar보다 postergar를 훨씬 많이 씁니다. 영어 회화에서는 postpone보다 push back이 더 자주 들립니다.",
-      "d": "2026-12-07"
-    },
-    {
-      "es": "¿Qué día le vendría mejor la semana que viene?",
-      "en": "What day would work best for you next week?",
-      "ko": "다음 주에는 언제가 편하세요?",
-      "when": "상대에게 편한 날짜를 물을 때",
-      "blank": "vendría",
-      "tip": "venirle bien a alguien = 누구에게 편하다. 조건법 vendría를 쓰면 더 공손해집니다. 어제 배운 ¿A qué hora le queda mejor?와 짝으로 외우세요.",
-      "d": "2026-12-07"
-    },
-    {
-      "es": "Le propongo dos opciones: martes a las diez o miércoles a las tres.",
-      "en": "I could do Tuesday at ten or Wednesday at three, whichever suits you.",
-      "ko": "화요일 10시나 수요일 3시 중에 편하신 때로 하시면 어떨까요?",
-      "when": "새 일정 후보를 제시할 때",
-      "blank": "opciones",
-      "tip": "영어로 I propose two options라고 직역하면 딱딱하게 들립니다. 실무에서는 I could do A or B, whichever suits you처럼 말합니다.",
-      "d": "2026-12-07"
-    },
-    {
-      "es": "Disculpe el cambio de último momento.",
-      "en": "Sorry for the last-minute change.",
-      "ko": "갑자기 일정을 바꿔서 죄송합니다.",
-      "when": "직전에 일정을 바꿨을 때",
-      "blank": "momento",
-      "tip": "중남미에서는 de último momento, 스페인에서는 de última hora를 더 많이 씁니다. 파라과이에서는 둘 다 통합니다.",
-      "d": "2026-12-07"
-    },
-    {
-      "es": "Entonces queda confirmado para el miércoles 9 a las diez.",
-      "en": "Great, so we're all set for Wednesday the 9th at ten.",
-      "ko": "그럼 9일 수요일 10시로 확정하겠습니다.",
-      "when": "바뀐 일정을 최종 확인할 때",
-      "blank": "confirmado",
-      "tip": "queda confirmado = 확정된 것으로 하다. 영어로 It is confirmed도 맞지만, 말로는 we're all set for...가 더 자연스럽습니다.",
-      "d": "2026-12-07"
     }
   ]
 };

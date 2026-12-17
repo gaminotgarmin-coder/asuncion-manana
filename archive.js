@@ -11,6 +11,146 @@ window.ARCHIVE = {
  ],
  "issues": [
   {
+   "issue": 17,
+   "date": "2026-12-18",
+   "note": "오늘은 이타이푸 요금 협상에서 파라과이가 내놓은 제안, 우에노은행의 손실 규모, 학교 대피소 현황, 7.5m까지 오른 강 수위를 담았습니다. 한국 쪽은 연합뉴스·코리아헤럴드만 열렸고 파라과이·코이카 관련 새 기사는 찾지 못했습니다. 표현 주제는 언론 인터뷰, 그리고 집·수리·이웃입니다.",
+   "news": [
+    {
+     "kind": "lead",
+     "tag": "이타이푸",
+     "cat": "정치·외교",
+     "date": "2026-12-17",
+     "title": "파라과이, 이타이푸 요금 1년 더 유지 제안…'원가 요금'은 내년 협의",
+     "summary": "외교장관은 전날 브라질 외교장관·광업에너지장관과 회의를 했다고 밝혔습니다. 산업통상장관이자 협상 대표는 2024년 4월 양해 각서 중 올해 말 만료되는 항목들을 그대로 두는 부속 합의서를 제안했다고 설명했습니다. 받아들여지면 올해와 같은 요금이 유지되고, 원가 요금이 무엇인지는 내년 초부터 따로 논의합니다. 이 제안은 서면으로 브라질 협상단에 전달돼 룰라 대통령에게 올라갈 예정입니다.",
+     "url": "https://www.hoy.com.py/nacionales/2026/12/17/itaipu-paraguay-propone-mantener-la-tarifa-por-otro-ano",
+     "src": "Diario HOY"
+    },
+    {
+     "kind": "brief",
+     "tag": "금융",
+     "cat": "경제·금융",
+     "date": "2026-12-17",
+     "title": "BCP, 우에노은행 손실 '20억 달러 이상'…자산 9.5조 과라니 대 부채 22.2조",
+     "summary": "중앙은행은 감독청을 통해 대통령, 의회, 감사원에 우에노은행의 정리 절차에 관한 기술 보고서를 보냈다고 밝혔습니다. 절차 시작 시점 자산은 25.1조 과라니였지만 이전 대상으로 인정된 자산은 9.5조 과라니이고 부채는 22.2조 과라니여서 약 12.7조 과라니(20억 달러 이상)가 부족합니다. 주요 원인으로 대출 자산 부실과 투자 조정을 들었습니다.",
+     "url": "https://www.lanacion.com.py/negocios/2026/12/17/bcp-confirma-agujero-de-mas-de-usd-2000-millones-en-ueno-tras-proceso-de-resolucion/",
+     "src": "La Nación"
+    },
+    {
+     "kind": "brief",
+     "tag": "교육·재난",
+     "cat": "보건·교육·사회",
+     "date": "2026-12-17",
+     "title": "교육부: 학교 161곳이 임시 대피소로 운영 중",
+     "summary": "교육부 최신 보고에 따르면 아순시온과 15개 주의 교육 시설 161곳이 임시 대피소로 쓰이고 있습니다. 냐음부쿠와 프레시덴테 아예스가 각각 28곳으로 가장 많고 콘셉시온 27곳, 산페드로 22곳이 뒤를 잇습니다. 시설은 가족들이 지낼 수 있게 정비됐다고 합니다.",
+     "url": "https://www.hoy.com.py/nacionales/2026/12/17/crisis-por-inundaciones-161-escuelas-y-colegios-funcionan-como-albergues",
+     "src": "Diario HOY"
+    },
+    {
+     "kind": "brief",
+     "tag": "수해",
+     "cat": "생활·일정",
+     "date": "2026-12-17",
+     "title": "파라과이강 아순시온 7.5m…'재난 수위' 도시 다섯 곳, 크리스마스 이후 8.5~8.9m 전망",
+     "summary": "기상수문청에 따르면 17일 강 수위가 하루 만에 67cm 올라 아순시온에서 7.5m에 이르렀습니다. 12월 3일 4.53m였던 수위가 2주 만에 거의 3m 상승한 셈입니다. 바예미, 콘셉시온, 로사리오, 아순시온, 비예타가 재난 수위로 분류됐고 피해 가족은 3만 2,830가구에 이릅니다. 청장은 연휴 뒤 8.5~8.9m 가능성을 언급했습니다.",
+     "url": "https://www.hoy.com.py/nacionales/2026/12/17/rio-paraguay-alcanza-nivel-de-desastre-en-asuncion-y-otras-cinco-ciudades",
+     "src": "Diario HOY"
+    },
+    {
+     "kind": "brief",
+     "tag": "도로",
+     "cat": "인프라·디지털",
+     "date": "2026-12-17",
+     "title": "공공사업부, 파손된 다리 7곳 복구·우회로…산페드로에 집중",
+     "summary": "공공사업부는 비로 구조 손상이나 절단이 생긴 다리 7곳에서 복구, 우회로 건설, 예방적 통행 차단을 진행하고 있다고 밝혔습니다. 산페드로 주의 헤후이강 구간에서는 제방 복구가 마무리 단계이고 17일부터 주민용 무료 보트가 운영됩니다. 이는 도로 비상위원회 대응 계획의 일부입니다.",
+     "url": "https://www.hoy.com.py/nacionales/2026/12/17/mopc-interviene-siete-puentes-danados-para-evitar-el-aislamiento-de-comunidades",
+     "src": "Diario HOY"
+    },
+    {
+     "kind": "brief",
+     "tag": "장보기",
+     "cat": "생활·일정",
+     "date": "2026-12-17",
+     "title": "'오페르타스 포라' 18일 시작…슈퍼마켓 31곳 최대 45% 할인",
+     "summary": "슈퍼마켓협회가 주관하는 '오페르타스 포라'가 18일부터 31개 매장에서 시작됩니다. 연말 소비가 몰리는 시기에 가계 부담을 줄이고 상거래를 활성화하려는 취지라고 합니다. 산업통상부 차관은 납품업체부터 이어지는 업계 전체의 노력이라고 설명했습니다.",
+     "url": "https://www.abc.com.py/economia/2026/12/17/compras-de-fin-de-ano-31-supermercados-ofreceran-descuentos-de-hasta-45/",
+     "src": "ABC Color"
+    },
+    {
+     "kind": "brief",
+     "tag": "축구",
+     "cat": "생활·일정",
+     "date": "2026-12-17",
+     "title": "2027 코파 수다메리카나 예선 추첨: 세로 포르테뇨 대 과라니",
+     "summary": "2027 코파 수다메리카나 예선 단계 추첨에서 파라과이 팀 대진이 정해졌습니다. 아르헨티나와 브라질을 뺀 8개국의 팀들이 맞붙고 이번에는 홈 앤드 어웨이 방식입니다. 파라과이 팀끼리 세로 포르테뇨와 과라니가 만나는 경기가 눈에 띕니다.",
+     "url": "https://www.abc.com.py/deportes/futbol/sudamericana/2026/12/17/sorteo-copa-sudamericana-2027-cerro-porteno-vs-guarani-en-la-fase-preliminar/",
+     "src": "ABC Color"
+    }
+   ],
+   "context": [
+    {
+     "title": "'원가 요금'이란",
+     "text": "기사에 따르면 파라과이는 올해 말 만료되는 2024년 양해 각서 항목을 연장하고, 내년에 원가 요금(tarifa a costo)이 무엇을 뜻하는지 논의하자고 제안했습니다. 원가 요금은 복잡한 사안이라 시간이 더 걸린다고 협상 대표가 설명했습니다. 구체적 계산 방식은 기사에 나오지 않아 따로 확인이 필요합니다.",
+     "url": "https://www.hoy.com.py/nacionales/2026/12/17/itaipu-paraguay-propone-mantener-la-tarifa-por-otro-ano",
+     "src": "Diario HOY"
+    },
+    {
+     "title": "학교가 대피소가 되면",
+     "text": "기사에 따르면 161개 교육 시설이 대피소로 쓰이고 있습니다. 새 학년 준비 시기와 겹쳐 수업과 시설 복구 일정에 영향이 있을 수 있습니다(추측). 교육 분야 협력을 논의할 때 현재 상황을 먼저 물어보면 좋겠습니다.",
+     "url": "https://www.hoy.com.py/nacionales/2026/12/17/crisis-por-inundaciones-161-escuelas-y-colegios-funcionan-como-albergues",
+     "src": "Diario HOY"
+    }
+   ],
+   "theme": "언론 인터뷰 / 집·수리·이웃",
+   "phrases": [
+    {
+     "es": "Gracias por recibirnos. ¿Podemos hacerle unas preguntas?",
+     "en": "Thank you for having us. May we ask you a few questions?",
+     "ko": "맞아 주셔서 감사합니다. 몇 가지 여쭤봐도 될까요?",
+     "when": "취재 인터뷰를 시작할 때",
+     "kind": "업무"
+    },
+    {
+     "es": "Nuestro objetivo es apoyar a las comunidades afectadas.",
+     "en": "Our goal is to support the affected communities.",
+     "ko": "저희 목표는 피해를 입은 지역 사회를 돕는 것입니다.",
+     "when": "언론에 사업 취지를 설명할 때",
+     "kind": "업무"
+    },
+    {
+     "es": "Prefiero no adelantar cifras hasta tener datos confirmados.",
+     "en": "I'd rather not give figures until we have confirmed data.",
+     "ko": "확인된 자료가 나올 때까지 수치는 말씀드리지 않겠습니다.",
+     "when": "확정되지 않은 숫자를 묻는 질문에 답할 때",
+     "kind": "업무"
+    },
+    {
+     "es": "Se rompió la llave del baño y gotea toda la noche.",
+     "en": "The bathroom faucet broke and it drips all night.",
+     "ko": "화장실 수도꼭지가 고장 나서 밤새 물이 샙니다.",
+     "when": "집주인이나 관리인에게 수리를 요청할 때",
+     "kind": "생활"
+    },
+    {
+     "es": "¿Me puede recomendar un plomero de confianza?",
+     "en": "Can you recommend a trustworthy plumber to me?",
+     "ko": "믿을 만한 배관공을 추천해 주실 수 있나요?",
+     "when": "이웃이나 관리인에게 기술자를 물을 때",
+     "kind": "생활"
+    },
+    {
+     "es": "Buen día, vecino. ¿Se le cortó la luz también?",
+     "en": "Good morning, neighbor. Did you lose power too?",
+     "ko": "안녕하세요, 이웃분. 그쪽도 전기가 끊겼나요?",
+     "when": "정전 때 이웃에게 말을 걸 때",
+     "kind": "생활"
+    }
+   ],
+   "guarani": {
+    "word": "Ko'ẽ porã",
+    "meaning": "좋은 아침"
+   }
+  },
+  {
    "issue": 16,
    "date": "2026-12-17",
    "note": "오늘은 이타이푸 요금 협상을 위한 외교장관의 브라질 방문, 11월까지의 재정적자, 재난 대응 조정 회의, 강 수위 전망과 금요일 폭풍 경보를 담았습니다. 한국 쪽은 연합뉴스·코리아헤럴드만 열렸고 파라과이·코이카 관련 새 기사는 찾지 못했습니다. 표현 주제는 타 공여기관과의 조율, 그리고 축구와 취미입니다.",
@@ -1589,6 +1729,66 @@ window.ARCHIVE = {
  ],
  "db": [
   {
+   "es": "Gracias por recibirnos. ¿Podemos hacerle unas preguntas?",
+   "en": "Thank you for having us. May we ask you a few questions?",
+   "ko": "맞아 주셔서 감사합니다. 몇 가지 여쭤봐도 될까요?",
+   "when": "취재 인터뷰를 시작할 때",
+   "tip": "recibirnos는 recibir + nos(우리를)입니다. 공식 자리라 usted 형태 hacerle(당신에게)를 썼습니다.",
+   "kind": "업무",
+   "d": "2026-12-18",
+   "theme": "언론 인터뷰 / 집·수리·이웃"
+  },
+  {
+   "es": "Nuestro objetivo es apoyar a las comunidades afectadas.",
+   "en": "Our goal is to support the affected communities.",
+   "ko": "저희 목표는 피해를 입은 지역 사회를 돕는 것입니다.",
+   "when": "언론에 사업 취지를 설명할 때",
+   "tip": "afectadas는 comunidades에 맞춰 여성 복수형입니다. 요즘 뉴스에 afectados가 자주 나옵니다.",
+   "kind": "업무",
+   "d": "2026-12-18",
+   "theme": "언론 인터뷰 / 집·수리·이웃"
+  },
+  {
+   "es": "Prefiero no adelantar cifras hasta tener datos confirmados.",
+   "en": "I'd rather not give figures until we have confirmed data.",
+   "ko": "확인된 자료가 나올 때까지 수치는 말씀드리지 않겠습니다.",
+   "when": "확정되지 않은 숫자를 묻는 질문에 답할 때",
+   "tip": "adelantar는 '미리 말하다'입니다. Prefiero no + 동사원형은 정중하게 거절하는 표현입니다.",
+   "kind": "업무",
+   "d": "2026-12-18",
+   "theme": "언론 인터뷰 / 집·수리·이웃"
+  },
+  {
+   "es": "Se rompió la llave del baño y gotea toda la noche.",
+   "en": "The bathroom faucet broke and it drips all night.",
+   "ko": "화장실 수도꼭지가 고장 나서 밤새 물이 샙니다.",
+   "when": "집주인이나 관리인에게 수리를 요청할 때",
+   "tip": "se rompió는 '(저절로) 고장 났다'는 뜻으로 책임을 따지지 않는 표현입니다. gotear는 물이 똑똑 떨어지는 것입니다.",
+   "kind": "생활",
+   "d": "2026-12-18",
+   "theme": "언론 인터뷰 / 집·수리·이웃"
+  },
+  {
+   "es": "¿Me puede recomendar un plomero de confianza?",
+   "en": "Can you recommend a trustworthy plumber to me?",
+   "ko": "믿을 만한 배관공을 추천해 주실 수 있나요?",
+   "when": "이웃이나 관리인에게 기술자를 물을 때",
+   "tip": "de confianza는 '믿을 만한'입니다. 파라과이에서 plomero는 배관공입니다.",
+   "kind": "생활",
+   "d": "2026-12-18",
+   "theme": "언론 인터뷰 / 집·수리·이웃"
+  },
+  {
+   "es": "Buen día, vecino. ¿Se le cortó la luz también?",
+   "en": "Good morning, neighbor. Did you lose power too?",
+   "ko": "안녕하세요, 이웃분. 그쪽도 전기가 끊겼나요?",
+   "when": "정전 때 이웃에게 말을 걸 때",
+   "tip": "¿Se le cortó la luz?는 '(그에게) 전기가 끊겼나요'라는 se 구문입니다. 영어 Did you lose power?와 짝을 이룹니다.",
+   "kind": "생활",
+   "d": "2026-12-18",
+   "theme": "언론 인터뷰 / 집·수리·이웃"
+  },
+  {
    "es": "¿Qué otros donantes ya están trabajando en esta zona?",
    "en": "Which other donors are already working in this area?",
    "ko": "이 지역에서 이미 활동 중인 다른 공여기관이 어디인가요?",
@@ -2610,6 +2810,12 @@ window.ARCHIVE = {
   }
  ],
  "gua": [
+  {
+   "word": "Ko'ẽ porã",
+   "say": "코에 포라",
+   "meaning": "좋은 아침",
+   "d": "2026-12-18"
+  },
   {
    "word": "Jahecha peve",
    "say": "자헤차 페베",
