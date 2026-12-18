@@ -11,6 +11,146 @@ window.ARCHIVE = {
  ],
  "issues": [
   {
+   "issue": 18,
+   "date": "2026-12-19",
+   "note": "오늘은 연말에 만료되는 이타이푸 요금 합의와 브라질의 답변 시점, 우에노 사태로 떨어진 소비자 신뢰, 엘니뇨가 위협하는 대두 수확, 오늘 밤 폭풍 소식을 담았습니다. 한국 쪽은 연합뉴스·코리아헤럴드 외에는 열리지 않았고 파라과이·코이카 관련 새 기사는 찾지 못했습니다. 표현 주제는 스몰토크(테레레·더위·가족), 그리고 쇼핑·환전·카드입니다.",
+   "news": [
+    {
+     "kind": "lead",
+     "tag": "이타이푸",
+     "cat": "정치·외교",
+     "date": "2026-12-18",
+     "title": "이타이푸 요금 합의 12월 31일 만료…정부 '브라질 답변은 다음 주'",
+     "summary": "산업통상장관이자 협상 대표는 파라과이의 제안에 대한 브라질의 답변이 다음 주에 올 것이라고 말했습니다. 제안은 현재 요금인 킬로와트·월당 19.28달러를 2027년 내내 연장하는 것입니다. 2024년에 맺은 양해가 12월 31일에 끝나기 때문에, 합의가 없으면 이타이푸가 요금도 예산도 없이 새해를 시작할 수 있다고 대표가 경고했습니다. 전문가들은 같은 요구를 되풀이한다는 점을 문제로 지적했습니다.",
+     "url": "https://www.ultimahora.com/itaipu-el-gobierno-espera-la-respuesta-de-brasil-la-proxima-semana",
+     "src": "Última Hora"
+    },
+    {
+     "kind": "brief",
+     "tag": "경기",
+     "cat": "경제·금융",
+     "date": "2026-12-18",
+     "title": "소비자신뢰지수 28.94, 2020년 7월 조사 이래 최저…한 달 새 16점 하락",
+     "summary": "중앙은행과 통계청이 함께 발표한 11월 소비자신뢰지수는 28.94점으로 조사를 시작한 2020년 7월 이후 가장 낮았습니다. 코로나 시기 최저는 42.6점이었습니다. 10월 45.30점보다 16.36점 내렸습니다. 기사는 우에노 사태가 경제 당국과 얽히며 신뢰를 크게 해쳤다고 설명합니다.",
+     "url": "https://www.abc.com.py/economia/2026/12/18/caso-ueno-desplomo-el-indice-de-confianza-del-consumidor-que-registro-minimo-historico-en-noviembre/",
+     "src": "ABC Color"
+    },
+    {
+     "kind": "brief",
+     "tag": "농업",
+     "cat": "경제·금융",
+     "date": "2026-12-18",
+     "title": "엘니뇨 홍수, 다음 대두 수확과 수출 위협…2~3월까지 비 이어질까 우려",
+     "summary": "농축산부 위험관리 책임자는 과도한 수분과 일조 부족이 대두 재배에 영향을 준다고 설명했습니다. 포화된 토양 때문에 밭에 들어가 제초와 방제를 할 수 없습니다. 비가 2~3월 수확기까지 이어지면 기계 진입이 어렵고 곡물 품질이 위험해집니다. 10월부터 12월 초까지 파라과이강과 파라나강 유역에 800mm가 내렸습니다.",
+     "url": "https://www.lanacion.com.py/negocios/2026/12/18/inundaciones-por-el-nino-amenazan-la-proxima-cosecha-de-soja-y-las-exportaciones-paraguayas/",
+     "src": "La Nación"
+    },
+    {
+     "kind": "brief",
+     "tag": "도로",
+     "cat": "인프라·디지털",
+     "date": "2026-12-18",
+     "title": "아르티가스 대로 복구 월요일 착수…400만 달러, 3개월",
+     "summary": "정부와 아순시온시는 두 번째로 붐비는 진입로인 아르티가스 대로의 복구 공사를 월요일에 시작한다고 발표했습니다. 이타이푸 공개 입찰과 이미 낙찰된 업체 두 곳이 참여하고, 상하수도와 전력 공사도 함께 합니다. 총 비용은 약 400만 달러, 기간은 날씨가 허락하면 약 3개월입니다.",
+     "url": "https://www.abc.com.py/nacionales/2026/12/18/gobierno-y-municipio-anuncian-obras-en-artigas-por-us-4-millones/",
+     "src": "ABC Color"
+    },
+    {
+     "kind": "brief",
+     "tag": "날씨",
+     "cat": "생활·일정",
+     "date": "2026-12-18",
+     "title": "폭풍이 남쪽에서 접근…기상청장 '12월 8일만큼 광범위하진 않으나 오래간다'",
+     "summary": "기상수문청장은 금요일 저녁부터 토요일 오전까지 폭풍이 네엠부쿠에서 시작해 아순시온과 중부, 동부, 북부로 천천히 이동한다고 설명했습니다. 돌풍은 8일보다 지역이 한정되지만 비가 더 오래 오고 누적량이 클 수 있습니다. 앞서 엔카르나시온에서는 24시간 안에 320mm가 내린 적이 있습니다.",
+     "url": "https://www.hoy.com.py/nacionales/2026/12/18/tormenta-avanza-desde-el-sur-esta-noche-sera-como-la-del-8-de-diciembre",
+     "src": "Diario HOY"
+    },
+    {
+     "kind": "brief",
+     "tag": "물가",
+     "cat": "생활·일정",
+     "date": "2026-12-18",
+     "title": "토마토 값 급등, 도매 kg당 2만 과라니 넘어…농축산부 '일조 부족 탓'",
+     "summary": "일부 대형 매장에서는 토마토가 kg당 2만 5천 과라니까지 올랐고, 아바스토 시장에서도 2만 과라니를 넘었다고 합니다. 한 상자는 30만 과라니가 넘기도 합니다. 농축산부는 일조가 부족해 열매가 익기 어렵다고 설명했습니다.",
+     "url": "https://www.hoy.com.py/nacionales/2026/12/18/tomate-por-las-nubes-antes-de-fin-de-ano-esto-explican-desde-el-mag",
+     "src": "Diario HOY"
+    },
+    {
+     "kind": "brief",
+     "tag": "쓰레기",
+     "cat": "생활·일정",
+     "date": "2026-12-18",
+     "title": "아순시온 쓰레기 수거 강화…수거차 27대 운행, 주민 민원은 계속",
+     "summary": "시장은 기자회견에서 수리를 마친 12대를 포함해 수거차 27대가 운행 중이라고 밝혔습니다. 폭풍으로 부러진 나뭇가지와 쓰러진 나무가 쌓였고 도시서비스국 인력이 곳곳에 배치됐습니다. 주민들은 수거가 늦다는 불만을 계속 제기하고 있습니다.",
+     "url": "https://www.hoy.com.py/nacionales/2026/12/18/refuerzan-servicio-de-recoleccion-mientras-pululan-quejas-por-basura-acumulada-en-asuncion",
+     "src": "Diario HOY"
+    }
+   ],
+   "context": [
+    {
+     "title": "이타이푸 요금 숫자 읽기",
+     "text": "기사에 따르면 현행 요금은 킬로와트·월당 19.28달러이고, 정부는 이를 2027년 내내 연장하자고 제안했습니다. 2024년 양해는 12월 31일에 만료됩니다. 협상 대표는 합의가 없으면 새해에 요금도 예산도 없이 시작할 수 있다고 경고했습니다.",
+     "url": "https://www.ultimahora.com/itaipu-el-gobierno-espera-la-respuesta-de-brasil-la-proxima-semana",
+     "src": "Última Hora"
+    },
+    {
+     "title": "소비자신뢰지수가 말해 주는 것",
+     "text": "이 지수는 통계청과 중앙은행이 2020년 7월부터 발표해 왔고 11월 값은 28.94점입니다. 10월보다 16.36점 낮고 코로나 시기 최저인 42.6점보다도 낮습니다. 신뢰 하락이 실제 소비와 투자 위축으로 이어지는지는 기사에서 확인되지 않았습니다.",
+     "url": "https://www.abc.com.py/economia/2026/12/18/caso-ueno-desplomo-el-indice-de-confianza-del-consumidor-que-registro-minimo-historico-en-noviembre/",
+     "src": "ABC Color"
+    }
+   ],
+   "theme": "스몰토크(테레레, 축구, 날씨, 가족) / 쇼핑·환전·카드",
+   "phrases": [
+    {
+     "es": "¿Gustás un tereré? Está bien fresquito.",
+     "en": "Would you like a tereré? It's nice and cold.",
+     "ko": "테레레 한잔 하실래요? 아주 시원해요.",
+     "when": "회의 전후 사무실에서 권할 때",
+     "kind": "업무"
+    },
+    {
+     "es": "Con este calor, mejor tomamos el tereré con hielo.",
+     "en": "In this heat, we'd better have the tereré with ice.",
+     "ko": "이 더위에는 테레레에 얼음을 넣는 게 낫겠어요.",
+     "when": "현지 직원과 더위 이야기를 나눌 때",
+     "kind": "업무"
+    },
+    {
+     "es": "¿Y su familia? ¿Están bien con la crecida?",
+     "en": "And your family? Are they all right with the flood?",
+     "ko": "가족분들은요? 강물이 불어도 괜찮으세요?",
+     "when": "재난 때 동료의 안부를 조심스럽게 물을 때",
+     "kind": "업무"
+    },
+    {
+     "es": "¿Aceptan tarjeta o solo efectivo?",
+     "en": "Do you accept cards or only cash?",
+     "ko": "카드 되나요, 현금만 되나요?",
+     "when": "가게나 노점에서 결제 전에 물을 때",
+     "kind": "생활"
+    },
+    {
+     "es": "¿A cuánto está el dólar hoy en la casa de cambio?",
+     "en": "What's the dollar rate today at the exchange house?",
+     "ko": "오늘 환전소 달러 시세가 얼마예요?",
+     "when": "환전소에서 시세를 물을 때",
+     "kind": "생활"
+    },
+    {
+     "es": "Me cobraron de más. ¿Me puede revisar la cuenta?",
+     "en": "I was overcharged. Can you check my bill?",
+     "ko": "돈이 더 청구됐어요. 계산서를 확인해 주실 수 있나요?",
+     "when": "영수증 금액이 이상할 때",
+     "kind": "생활"
+    }
+   ],
+   "guarani": {
+    "word": "Aiko porã",
+    "meaning": "잘 지내요"
+   }
+  },
+  {
    "issue": 17,
    "date": "2026-12-18",
    "note": "오늘은 이타이푸 요금 협상에서 파라과이가 내놓은 제안, 우에노은행의 손실 규모, 학교 대피소 현황, 7.5m까지 오른 강 수위를 담았습니다. 한국 쪽은 연합뉴스·코리아헤럴드만 열렸고 파라과이·코이카 관련 새 기사는 찾지 못했습니다. 표현 주제는 언론 인터뷰, 그리고 집·수리·이웃입니다.",
@@ -1729,6 +1869,66 @@ window.ARCHIVE = {
  ],
  "db": [
   {
+   "es": "¿Aceptan tarjeta o solo efectivo?",
+   "en": "Do you accept cards or only cash?",
+   "ko": "카드 되나요, 현금만 되나요?",
+   "when": "가게나 노점에서 결제 전에 물을 때",
+   "tip": "aceptan은 가게 사람들 전체를 가리키는 3인칭 복수입니다. 영어는 Do you accept card?보다 cards가 자연스럽습니다.",
+   "kind": "생활",
+   "d": "2026-12-19",
+   "theme": "스몰토크(테레레, 축구, 날씨, 가족) / 쇼핑·환전·카드"
+  },
+  {
+   "es": "¿Gustás un tereré? Está bien fresquito.",
+   "en": "Would you like a tereré? It's nice and cold.",
+   "ko": "테레레 한잔 하실래요? 아주 시원해요.",
+   "when": "회의 전후 사무실에서 권할 때",
+   "tip": "Gustás는 파라과이식 vos 활용형으로 ¿Querés?와 비슷합니다. 공식 자리에서는 ¿Gusta un tereré?도 무난합니다.",
+   "kind": "업무",
+   "d": "2026-12-19",
+   "theme": "스몰토크(테레레, 축구, 날씨, 가족) / 쇼핑·환전·카드"
+  },
+  {
+   "es": "Con este calor, mejor tomamos el tereré con hielo.",
+   "en": "In this heat, we'd better have the tereré with ice.",
+   "ko": "이 더위에는 테레레에 얼음을 넣는 게 낫겠어요.",
+   "when": "현지 직원과 더위 이야기를 나눌 때",
+   "tip": "mejor + 직설법은 '~하는 편이 낫다'입니다. con este calor는 '이런 더위에'라는 말머리입니다.",
+   "kind": "업무",
+   "d": "2026-12-19",
+   "theme": "스몰토크(테레레, 축구, 날씨, 가족) / 쇼핑·환전·카드"
+  },
+  {
+   "es": "¿Y su familia? ¿Están bien con la crecida?",
+   "en": "And your family? Are they all right with the flood?",
+   "ko": "가족분들은요? 강물이 불어도 괜찮으세요?",
+   "when": "재난 때 동료의 안부를 조심스럽게 물을 때",
+   "tip": "¿Y su familia?는 안부를 이어 가는 짧은 질문입니다. la crecida는 강물이 불어나는 것을 가리킵니다.",
+   "kind": "업무",
+   "d": "2026-12-19",
+   "theme": "스몰토크(테레레, 축구, 날씨, 가족) / 쇼핑·환전·카드"
+  },
+  {
+   "es": "¿A cuánto está el dólar hoy en la casa de cambio?",
+   "en": "What's the dollar rate today at the exchange house?",
+   "ko": "오늘 환전소 달러 시세가 얼마예요?",
+   "when": "환전소에서 시세를 물을 때",
+   "tip": "casa de cambio는 환전소입니다. estar a + 금액은 시세나 가격을 물을 때 씁니다.",
+   "kind": "생활",
+   "d": "2026-12-19",
+   "theme": "스몰토크(테레레, 축구, 날씨, 가족) / 쇼핑·환전·카드"
+  },
+  {
+   "es": "Me cobraron de más. ¿Me puede revisar la cuenta?",
+   "en": "I was overcharged. Can you check my bill?",
+   "ko": "돈이 더 청구됐어요. 계산서를 확인해 주실 수 있나요?",
+   "when": "영수증 금액이 이상할 때",
+   "tip": "cobrar de más는 '초과 청구하다'입니다. cobraron은 주어를 밝히지 않은 3인칭 복수로 '그쪽에서 청구했다'는 뉘앙스입니다.",
+   "kind": "생활",
+   "d": "2026-12-19",
+   "theme": "스몰토크(테레레, 축구, 날씨, 가족) / 쇼핑·환전·카드"
+  },
+  {
    "es": "Gracias por recibirnos. ¿Podemos hacerle unas preguntas?",
    "en": "Thank you for having us. May we ask you a few questions?",
    "ko": "맞아 주셔서 감사합니다. 몇 가지 여쭤봐도 될까요?",
@@ -2439,16 +2639,6 @@ window.ARCHIVE = {
    "theme": "일정 조정과 연기 / 시장에서 장보기"
   },
   {
-   "es": "¿Aceptan tarjeta o solo efectivo?",
-   "en": "Do you take cards, or is it cash only?",
-   "ko": "카드 되나요, 현금만 되나요?",
-   "when": "계산하기 전에",
-   "tip": "작은 가게나 노점은 현금만 받는 곳이 있을 수 있으니 소액권을 챙겨 가면 편합니다. 영어는 Do you take cards?가 흔한 표현입니다.",
-   "kind": "생활",
-   "d": "2026-12-07",
-   "theme": "일정 조정과 연기 / 시장에서 장보기"
-  },
-  {
    "es": "¿Podríamos pasar la reunión del jueves al viernes?",
    "en": "Could we move Thursday's meeting to Friday?",
    "ko": "목요일 회의를 금요일로 옮길 수 있을까요?",
@@ -2810,6 +3000,12 @@ window.ARCHIVE = {
   }
  ],
  "gua": [
+  {
+   "word": "Aiko porã",
+   "say": "아이코 포라",
+   "meaning": "잘 지내요",
+   "d": "2026-12-19"
+  },
   {
    "word": "Ko'ẽ porã",
    "say": "코에 포라",
