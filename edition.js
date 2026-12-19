@@ -1,220 +1,280 @@
 window.EDITION = {
-  "issue": 18,
-  "date": "2026-12-19",
-  "updated": "2026-12-19 06:40 (서울)",
-  "note": "오늘은 연말에 만료되는 이타이푸 요금 합의와 브라질의 답변 시점, 우에노 사태로 떨어진 소비자 신뢰, 엘니뇨가 위협하는 대두 수확, 오늘 밤 폭풍 소식을 담았습니다. 한국 쪽은 연합뉴스·코리아헤럴드 외에는 열리지 않았고 파라과이·코이카 관련 새 기사는 찾지 못했습니다. 표현 주제는 스몰토크(테레레·더위·가족), 그리고 쇼핑·환전·카드입니다.",
+  "issue": 19,
+  "date": "2026-12-20",
+  "updated": "2026-12-20 06:40 (서울)",
+  "note": "오늘은 아순시온 8.07m, 콘셉시온 역대 최고 수위를 기록한 강 소식과 SMS 재난 경보, 중소기업 지원 대출, 정부 부채 소식을 담았습니다. 한국 쪽은 연합뉴스·코리아헤럴드 외에는 열리지 않았고 파라과이·코이카 관련 새 기사는 찾지 못했습니다. 표현 주제는 운전기사·사무실 일상, 그리고 주말 여행·길 묻기입니다.",
   "lead": {
-    "tag": "이타이푸",
-    "cat": "정치·외교",
-    "date": "2026-12-18",
-    "title": "이타이푸 요금 합의 12월 31일 만료…정부 '브라질 답변은 다음 주'",
-    "summary": "산업통상장관이자 협상 대표는 파라과이의 제안에 대한 브라질의 답변이 다음 주에 올 것이라고 말했습니다. 제안은 현재 요금인 킬로와트·월당 19.28달러를 2027년 내내 연장하는 것입니다. 2024년에 맺은 양해가 12월 31일에 끝나기 때문에, 합의가 없으면 이타이푸가 요금도 예산도 없이 새해를 시작할 수 있다고 대표가 경고했습니다. 전문가들은 같은 요구를 되풀이한다는 점을 문제로 지적했습니다.",
-    "memo": "전날 기사에서는 '올해 유지'라고 소개됐고 이 기사에서는 2027년 연장으로 나와 표현이 다릅니다. 같은 제안의 서술 차이인지 확인이 필요합니다. 협상이 늦어지면 재정과 전력 정책이 흔들릴 수 있어 공여기관 협의에서도 영향을 받을 수 있습니다(추측).",
+    "tag": "수해",
+    "cat": "보건·교육·사회",
+    "date": "2026-12-19",
+    "title": "아순시온 강 수위 8.07m '재난 수준'…시장 \"더 어려운 날에 대비해야\"",
+    "summary": "파라과이강이 24시간 만에 37cm 올라 아순시온에서 8.07m에 이르렀습니다. 시장은 2주 만에 3m 넘게 불었다며 가용 역량을 모두 쓰고 있지만 부족하다고 밝혔습니다. 수문 보고서에 따르면 다섯 개 도시가 재난 수준이고 알베르디 8.60m 등은 위험 수준입니다.",
+    "memo": "대피 가구가 늘면 대피소 위생·보건과 식량 수요가 커질 수 있어 공여기관의 긴급 지원 조율이 중요해집니다(추측). 우리 사업지의 단원과 협력 기관 안전부터 확인하면 좋겠습니다.",
     "sources": [
       {
-        "name": "Última Hora",
-        "url": "https://www.ultimahora.com/itaipu-el-gobierno-espera-la-respuesta-de-brasil-la-proxima-semana"
+        "name": "Diario HOY",
+        "url": "https://www.hoy.com.py/nacionales/2026/12/19/asuncion-catastrofica-el-rio-llego-a-807-metros-y-piden-prepararse-para-dias-mas-dificiles"
       }
     ]
   },
   "briefs": [
     {
-      "tag": "경기",
-      "cat": "경제·금융",
-      "date": "2026-12-18",
-      "title": "소비자신뢰지수 28.94, 2020년 7월 조사 이래 최저…한 달 새 16점 하락",
-      "summary": "중앙은행과 통계청이 함께 발표한 11월 소비자신뢰지수는 28.94점으로 조사를 시작한 2020년 7월 이후 가장 낮았습니다. 코로나 시기 최저는 42.6점이었습니다. 10월 45.30점보다 16.36점 내렸습니다. 기사는 우에노 사태가 경제 당국과 얽히며 신뢰를 크게 해쳤다고 설명합니다.",
+      "tag": "경보",
+      "cat": "인프라·디지털",
+      "date": "2026-12-19",
+      "title": "대통령, 통신규제위에 SMS 기상·홍수 경보 지시…인터넷 없이도 수신",
+      "summary": "대통령은 통신규제위원회(Conatel)가 이동통신사와 함께 폭풍과 하천 범람 경보를 문자로 보내도록 지시했다고 SNS에 밝혔습니다. 이미 경보 문자를 보내고 있고 인터넷이 없어도 받을 수 있다고 했습니다. 극한 기상이 잦아지는 데 대응한 조치라고 기사는 설명합니다.",
       "source": {
-        "name": "ABC Color",
-        "url": "https://www.abc.com.py/economia/2026/12/18/caso-ueno-desplomo-el-indice-de-confianza-del-consumidor-que-registro-minimo-historico-en-noviembre/"
+        "name": "La Nación",
+        "url": "https://www.lanacion.com.py/politica/2026/12/19/gobierno-impulsa-avisos-de-tormentas-y-crecidas-de-rios-para-proteger-a-las-familias/"
       }
     },
     {
-      "tag": "농업",
+      "tag": "중소기업",
       "cat": "경제·금융",
-      "date": "2026-12-18",
-      "title": "엘니뇨 홍수, 다음 대두 수확과 수출 위협…2~3월까지 비 이어질까 우려",
-      "summary": "농축산부 위험관리 책임자는 과도한 수분과 일조 부족이 대두 재배에 영향을 준다고 설명했습니다. 포화된 토양 때문에 밭에 들어가 제초와 방제를 할 수 없습니다. 비가 2~3월 수확기까지 이어지면 기계 진입이 어렵고 곡물 품질이 위험해집니다. 10월부터 12월 초까지 파라과이강과 파라나강 유역에 800mm가 내렸습니다.",
+      "date": "2026-12-19",
+      "title": "산업통상부, 중소기업 대출 100억 과라니 마련…최대 5천만, 연 10.5%",
+      "summary": "산업통상부는 농업신용기관과 중소기업기금이 각 50억 과라니를 내 '헤피타소 미피메스' 상품을 열었다고 밝혔습니다. 대출 한도는 5천만 과라니, 금리는 연 10.5%, 거치 6개월에 상환은 최대 36개월입니다. 판매 감소로 연말 지출이 어려운 소상공인을 돕는 것이 목적입니다.",
       "source": {
         "name": "La Nación",
-        "url": "https://www.lanacion.com.py/negocios/2026/12/18/inundaciones-por-el-nino-amenazan-la-proxima-cosecha-de-soja-y-las-exportaciones-paraguayas/"
+        "url": "https://www.lanacion.com.py/negocios/2026/12/19/mic-articula-creditos-por-g-10000-millones-para-mipymes-afectadas-por-la-caida-de-ventas/"
+      }
+    },
+    {
+      "tag": "재정",
+      "cat": "경제·금융",
+      "date": "2026-12-19",
+      "title": "정부 유동 부채 10월 기준 1.09조 과라니(약 1억 8천만 달러), 작년 웃돌아",
+      "summary": "경제재정부 자료로는 1~10월 정부가 거래처와 채권자에게 진 유동 부채가 1.09조 과라니입니다. 지난해보다 크게 늘었고 11월 수치는 아직 공개되지 않았습니다.",
+      "source": {
+        "name": "Última Hora",
+        "url": "https://www.ultimahora.com/deuda-flotante-asciende-a-usd-180-millones-hasta-octubre-y-supera-al-del-ano-pasado"
+      }
+    },
+    {
+      "tag": "보건",
+      "cat": "보건·교육·사회",
+      "date": "2026-12-19",
+      "title": "보건부, 침수 지역 렙토스피라증 주의…장화·장갑 착용",
+      "summary": "보건부는 감염된 설치류 등 동물의 소변이 물과 흙을 오염시킬 수 있다고 설명했습니다. 상처나 눈·코·입 점막에 오염된 물이 닿으면 감염될 수 있고, 침수 거리 걷기, 구조, 진흙 치우기가 위험 행동입니다. 불가피할 때는 높은 방수 장화와 장갑을 착용하고 닿은 피부는 비누와 깨끗한 물로 씻으라고 권고했습니다.",
+      "source": {
+        "name": "Diario HOY",
+        "url": "https://www.hoy.com.py/nacionales/2026/12/19/salud-advierte-sobre-riesgo-de-enfermedad-causada-por-bacteria-en-areas-inundadas"
+      }
+    },
+    {
+      "tag": "수해",
+      "cat": "생활·일정",
+      "date": "2026-12-19",
+      "title": "콘셉시온 강 8.79m, 1992년 기록 8.66m 경신…COE '자발적 사전 대피' 권고",
+      "summary": "비상운영센터는 콘셉시온의 산호세올레로, 칼라베리타, 산로케 일부 가족에게 예방적·자발적 대피를 권고했습니다. 19일 강이 8.79m로 1992년 기록을 넘었고 강우량은 158.3mm였습니다. 당국은 물이 위험 지역으로 들어갈 가능성이 매우 높다고 경고했습니다.",
+      "source": {
+        "name": "ABC Color",
+        "url": "https://www.abc.com.py/nacionales/2026/12/19/record-historico-en-concepcion-el-rio-paraguay-supera-los-879-metros-tras-intensas-lluvias/"
       }
     },
     {
       "tag": "도로",
-      "cat": "인프라·디지털",
-      "date": "2026-12-18",
-      "title": "아르티가스 대로 복구 월요일 착수…400만 달러, 3개월",
-      "summary": "정부와 아순시온시는 두 번째로 붐비는 진입로인 아르티가스 대로의 복구 공사를 월요일에 시작한다고 발표했습니다. 이타이푸 공개 입찰과 이미 낙찰된 업체 두 곳이 참여하고, 상하수도와 전력 공사도 함께 합니다. 총 비용은 약 400만 달러, 기간은 날씨가 허락하면 약 3개월입니다.",
-      "source": {
-        "name": "ABC Color",
-        "url": "https://www.abc.com.py/nacionales/2026/12/18/gobierno-y-municipio-anuncian-obras-en-artigas-por-us-4-millones/"
-      }
-    },
-    {
-      "tag": "날씨",
       "cat": "생활·일정",
-      "date": "2026-12-18",
-      "title": "폭풍이 남쪽에서 접근…기상청장 '12월 8일만큼 광범위하진 않으나 오래간다'",
-      "summary": "기상수문청장은 금요일 저녁부터 토요일 오전까지 폭풍이 네엠부쿠에서 시작해 아순시온과 중부, 동부, 북부로 천천히 이동한다고 설명했습니다. 돌풍은 8일보다 지역이 한정되지만 비가 더 오래 오고 누적량이 클 수 있습니다. 앞서 엔카르나시온에서는 24시간 안에 320mm가 내린 적이 있습니다.",
+      "date": "2026-12-19",
+      "title": "아맘바이 벨라비스타 교차로 다리 붕괴…성탄 앞두고 고립",
+      "summary": "폭우 끝에 아맘바이의 벨라비스타 교차로 다리가 반으로 갈라지고 물이 흘러 지역이 고립됐습니다. 다리는 폐쇄됐고 산페드로와 카닌데유에서도 붕괴한 구조물이 있습니다. 나나와 다리는 바지선 충돌로 한쪽 차로가 닫혔습니다. 연휴 귀향길 계획은 최신 도로 상황을 확인해야 합니다.",
       "source": {
         "name": "Diario HOY",
-        "url": "https://www.hoy.com.py/nacionales/2026/12/18/tormenta-avanza-desde-el-sur-esta-noche-sera-como-la-del-8-de-diciembre"
-      }
-    },
-    {
-      "tag": "물가",
-      "cat": "생활·일정",
-      "date": "2026-12-18",
-      "title": "토마토 값 급등, 도매 kg당 2만 과라니 넘어…농축산부 '일조 부족 탓'",
-      "summary": "일부 대형 매장에서는 토마토가 kg당 2만 5천 과라니까지 올랐고, 아바스토 시장에서도 2만 과라니를 넘었다고 합니다. 한 상자는 30만 과라니가 넘기도 합니다. 농축산부는 일조가 부족해 열매가 익기 어렵다고 설명했습니다.",
-      "source": {
-        "name": "Diario HOY",
-        "url": "https://www.hoy.com.py/nacionales/2026/12/18/tomate-por-las-nubes-antes-de-fin-de-ano-esto-explican-desde-el-mag"
-      }
-    },
-    {
-      "tag": "쓰레기",
-      "cat": "생활·일정",
-      "date": "2026-12-18",
-      "title": "아순시온 쓰레기 수거 강화…수거차 27대 운행, 주민 민원은 계속",
-      "summary": "시장은 기자회견에서 수리를 마친 12대를 포함해 수거차 27대가 운행 중이라고 밝혔습니다. 폭풍으로 부러진 나뭇가지와 쓰러진 나무가 쌓였고 도시서비스국 인력이 곳곳에 배치됐습니다. 주민들은 수거가 늦다는 불만을 계속 제기하고 있습니다.",
-      "source": {
-        "name": "Diario HOY",
-        "url": "https://www.hoy.com.py/nacionales/2026/12/18/refuerzan-servicio-de-recoleccion-mientras-pululan-quejas-por-basura-acumulada-en-asuncion"
+        "url": "https://www.hoy.com.py/nacionales/2026/12/19/colapsa-un-puente-en-amambay-a-pocos-dias-de-la-nochebuena"
       }
     }
   ],
   "context": [
     {
-      "title": "이타이푸 요금 숫자 읽기",
-      "text": "기사에 따르면 현행 요금은 킬로와트·월당 19.28달러이고, 정부는 이를 2027년 내내 연장하자고 제안했습니다. 2024년 양해는 12월 31일에 만료됩니다. 협상 대표는 합의가 없으면 새해에 요금도 예산도 없이 시작할 수 있다고 경고했습니다.",
+      "title": "대피소와 렙토스피라증",
+      "text": "보건부 안내에 따르면 렙토스피라증은 설치류 등 동물의 소변으로 오염된 물과 흙에서 상처나 점막을 통해 옮을 수 있습니다. 침수 지역의 대피소·청소 활동에서는 장화, 장갑, 방수복을 쓰고 손을 비누로 씻는 것이 기본입니다. 증상과 치료는 기사에 자세히 나오지 않아 보건부 안내를 따로 확인해야 합니다.",
       "source": {
-        "name": "Última Hora",
-        "url": "https://www.ultimahora.com/itaipu-el-gobierno-espera-la-respuesta-de-brasil-la-proxima-semana"
+        "name": "Diario HOY",
+        "url": "https://www.hoy.com.py/nacionales/2026/12/19/salud-advierte-sobre-riesgo-de-enfermedad-causada-por-bacteria-en-areas-inundadas"
       }
     },
     {
-      "title": "소비자신뢰지수가 말해 주는 것",
-      "text": "이 지수는 통계청과 중앙은행이 2020년 7월부터 발표해 왔고 11월 값은 28.94점입니다. 10월보다 16.36점 낮고 코로나 시기 최저인 42.6점보다도 낮습니다. 신뢰 하락이 실제 소비와 투자 위축으로 이어지는지는 기사에서 확인되지 않았습니다.",
+      "title": "SMS 경보가 필요한 이유",
+      "text": "기사에 따르면 대통령은 인터넷이 없어도 받을 수 있는 문자 경보를 이동통신사와 함께 보내도록 지시했습니다. 앞서 12월 12일 호의 기상 레이더 고장 소식과 함께 보면 조기경보 체계 개선이 과제로 떠오릅니다(추측).",
       "source": {
-        "name": "ABC Color",
-        "url": "https://www.abc.com.py/economia/2026/12/18/caso-ueno-desplomo-el-indice-de-confianza-del-consumidor-que-registro-minimo-historico-en-noviembre/"
+        "name": "La Nación",
+        "url": "https://www.lanacion.com.py/politica/2026/12/19/gobierno-impulsa-avisos-de-tormentas-y-crecidas-de-rios-para-proteger-a-las-familias/"
       }
     }
   ],
   "watch": [
     {
-      "title": "브라질의 이타이푸 답변",
-      "text": "다음 주에 오겠다고 한 답변과 12월 31일 만료 전 합의 여부를 봅니다.",
-      "source": {
-        "name": "Última Hora",
-        "url": "https://www.ultimahora.com/itaipu-el-gobierno-espera-la-respuesta-de-brasil-la-proxima-semana"
-      }
-    },
-    {
-      "title": "오늘 밤 폭풍 피해",
-      "text": "기상청장이 말한 긴 강우가 강 수위와 대피소에 어떤 영향을 주는지 봅니다.",
+      "title": "아순시온 강 수위 8.07m 이후",
+      "text": "시장이 말한 '더 어려운 날'에 8.5~8.9m 전망이 맞는지 봅니다.",
       "source": {
         "name": "Diario HOY",
-        "url": "https://www.hoy.com.py/nacionales/2026/12/18/tormenta-avanza-desde-el-sur-esta-noche-sera-como-la-del-8-de-diciembre"
+        "url": "https://www.hoy.com.py/nacionales/2026/12/19/asuncion-catastrofica-el-rio-llego-a-807-metros-y-piden-prepararse-para-dias-mas-dificiles"
       }
     },
     {
-      "title": "아르티가스 대로 공사",
-      "text": "월요일 착공이 날씨 때문에 미뤄지는지 확인합니다.",
+      "title": "콘셉시온 대피 상황",
+      "text": "기록을 넘은 수위 속에서 대피가 어떻게 진행되는지 확인합니다.",
       "source": {
         "name": "ABC Color",
-        "url": "https://www.abc.com.py/nacionales/2026/12/18/gobierno-y-municipio-anuncian-obras-en-artigas-por-us-4-millones/"
+        "url": "https://www.abc.com.py/nacionales/2026/12/19/record-historico-en-concepcion-el-rio-paraguay-supera-los-879-metros-tras-intensas-lluvias/"
+      }
+    },
+    {
+      "title": "11월 유동 부채 공개",
+      "text": "아직 나오지 않은 11월 수치가 공개되는지 봅니다.",
+      "source": {
+        "name": "Última Hora",
+        "url": "https://www.ultimahora.com/deuda-flotante-asciende-a-usd-180-millones-hasta-octubre-y-supera-al-del-ano-pasado"
       }
     }
   ],
   "phrases": {
-    "theme": "스몰토크(테레레, 축구, 날씨, 가족) / 쇼핑·환전·카드",
-    "intro": "사무실에서 테레레와 더위, 안부를 나누는 세 문장과, 결제·환전·계산서를 확인하는 세 문장입니다.",
+    "theme": "운전기사·사무실 일상 / 주말 여행·길 묻기",
+    "intro": "운전기사와 사무실 직원에게 부탁하는 세 문장과, 길과 교통편을 묻는 세 문장입니다. 침수로 길이 막히는 요즘 상황을 반영했습니다.",
     "items": [
       {
-        "es": "¿Gustás un tereré? Está bien fresquito.",
-        "en": "Would you like a tereré? It's nice and cold.",
-        "ko": "테레레 한잔 하실래요? 아주 시원해요.",
-        "when": "회의 전후 사무실에서 권할 때",
+        "es": "Buen día. ¿A qué hora salimos hacia la reunión?",
+        "en": "Good morning. What time do we leave for the meeting?",
+        "ko": "안녕하세요. 회의에 몇 시에 출발하나요?",
+        "when": "운전기사와 하루 일정을 확인할 때",
         "kind": "업무",
-        "blank": "tereré",
-        "tip": "Gustás는 파라과이식 vos 활용형으로 ¿Querés?와 비슷합니다. 공식 자리에서는 ¿Gusta un tereré?도 무난합니다."
+        "blank": "salimos",
+        "tip": "salimos는 '우리가 출발한다'는 현재형으로, 가까운 계획도 현재형으로 말합니다. hacia는 '~쪽으로'입니다."
       },
       {
-        "es": "Con este calor, mejor tomamos el tereré con hielo.",
-        "en": "In this heat, we'd better have the tereré with ice.",
-        "ko": "이 더위에는 테레레에 얼음을 넣는 게 낫겠어요.",
-        "when": "현지 직원과 더위 이야기를 나눌 때",
+        "es": "Por favor, evite la avenida; hay agua en la calle.",
+        "en": "Please avoid the avenue; there is water on the street.",
+        "ko": "대로는 피해 주세요. 길에 물이 찼습니다.",
+        "when": "침수된 길을 우회하라고 부탁할 때",
         "kind": "업무",
-        "blank": "hielo",
-        "tip": "mejor + 직설법은 '~하는 편이 낫다'입니다. con este calor는 '이런 더위에'라는 말머리입니다."
+        "blank": "evite",
+        "tip": "evite는 usted에게 하는 명령형(evitar)으로 기사님께 정중하게 부탁할 때 어울립니다. 뒤에 por favor를 붙이면 부드러워집니다."
       },
       {
-        "es": "¿Y su familia? ¿Están bien con la crecida?",
-        "en": "And your family? Are they all right with the flood?",
-        "ko": "가족분들은요? 강물이 불어도 괜찮으세요?",
-        "when": "재난 때 동료의 안부를 조심스럽게 물을 때",
+        "es": "¿Podría dejar los documentos en mi escritorio?",
+        "en": "Could you leave the documents on my desk?",
+        "ko": "서류를 제 책상에 두어 주시겠어요?",
+        "when": "사무실 직원에게 일을 부탁할 때",
         "kind": "업무",
-        "blank": "familia",
-        "tip": "¿Y su familia?는 안부를 이어 가는 짧은 질문입니다. la crecida는 강물이 불어나는 것을 가리킵니다."
+        "blank": "escritorio",
+        "tip": "¿Podría...?는 조건법으로 '~해 주시겠어요?'라는 공손한 부탁입니다. escritorio는 책상, oficina는 사무실입니다."
       },
       {
-        "es": "¿Aceptan tarjeta o solo efectivo?",
-        "en": "Do you accept cards or only cash?",
-        "ko": "카드 되나요, 현금만 되나요?",
-        "when": "가게나 노점에서 결제 전에 물을 때",
+        "es": "Disculpe, ¿cómo llego a la terminal de ómnibus?",
+        "en": "Excuse me, how do I get to the bus terminal?",
+        "ko": "실례합니다, 버스터미널에는 어떻게 가나요?",
+        "when": "길에서 방향을 물을 때",
         "kind": "생활",
-        "blank": "tarjeta",
-        "tip": "aceptan은 가게 사람들 전체를 가리키는 3인칭 복수입니다. 영어는 Do you accept card?보다 cards가 자연스럽습니다."
+        "blank": "terminal",
+        "tip": "파라과이에서는 버스를 ómnibus라고 많이 부릅니다. ¿cómo llego a...?는 길을 묻는 기본 표현입니다."
       },
       {
-        "es": "¿A cuánto está el dólar hoy en la casa de cambio?",
-        "en": "What's the dollar rate today at the exchange house?",
-        "ko": "오늘 환전소 달러 시세가 얼마예요?",
-        "when": "환전소에서 시세를 물을 때",
+        "es": "¿Hay buses a Areguá este fin de semana?",
+        "en": "Are there buses to Areguá this weekend?",
+        "ko": "이번 주말에 아레구아행 버스가 있나요?",
+        "when": "주말 여행 전 교통편을 물을 때",
         "kind": "생활",
-        "blank": "cambio",
-        "tip": "casa de cambio는 환전소입니다. estar a + 금액은 시세나 가격을 물을 때 씁니다."
+        "blank": "buses",
+        "tip": "¿Hay...?는 '~이 있나요?'입니다. 뉴스에는 도로 폐쇄가 많으니 출발 전 최신 운행 여부를 꼭 확인하세요."
       },
       {
-        "es": "Me cobraron de más. ¿Me puede revisar la cuenta?",
-        "en": "I was overcharged. Can you check my bill?",
-        "ko": "돈이 더 청구됐어요. 계산서를 확인해 주실 수 있나요?",
-        "when": "영수증 금액이 이상할 때",
+        "es": "Gire a la derecha y siga derecho dos cuadras.",
+        "en": "Turn right and go straight for two blocks.",
+        "ko": "오른쪽으로 돌아서 두 블록 곧장 가세요.",
+        "when": "길 안내를 들을 때나 해 줄 때",
         "kind": "생활",
-        "blank": "cobraron",
-        "tip": "cobrar de más는 '초과 청구하다'입니다. cobraron은 주어를 밝히지 않은 3인칭 복수로 '그쪽에서 청구했다'는 뉘앙스입니다."
+        "blank": "cuadras",
+        "tip": "cuadra는 한 블록입니다. 파라과이에서는 거리를 미터보다 cuadras로 말하는 경우가 많습니다."
       }
     ]
   },
   "guarani": {
-    "word": "Aiko porã",
-    "say": "아이코 포라",
-    "meaning": "잘 지내요",
-    "reply": "Ha nde?",
-    "reply_ko": "당신은요?",
-    "use": "Mba'éichapa reiko?(어떻게 지내요?)에 대한 대표적인 대답입니다. 이어서 Ha nde?로 되물으면 자연스럽습니다."
+    "word": "Aguyjevete",
+    "say": "아구이제베테",
+    "meaning": "정말 고맙습니다",
+    "reply": "Mba'eve",
+    "reply_ko": "별것 아니에요",
+    "use": "Aguyje보다 더 크게 고마움을 표할 때 씁니다.."
   },
   "speaking": [
     {
-      "ko": "동료에게 얼음을 넣은 테레레를 권하기",
-      "es": "¿Gustás un tereré? Está bien fresquito.",
-      "en": "Would you like a tereré? It's nice and cold."
+      "ko": "침수된 길을 피해 달라고 정중히 부탁하기",
+      "es": "Por favor, evite la avenida; hay agua en la calle.",
+      "en": "Please avoid the avenue; there is water on the street."
     },
     {
-      "ko": "가게에서 카드가 되는지 묻기",
-      "es": "¿Aceptan tarjeta o solo efectivo?",
-      "en": "Do you accept cards or only cash?"
+      "ko": "직원에게 서류를 책상에 놓아 달라고 부탁하기",
+      "es": "¿Podría dejar los documentos en mi escritorio?",
+      "en": "Could you leave the documents on my desk?"
     },
     {
-      "ko": "계산서가 이상하다고 확인을 요청하기",
-      "es": "Me cobraron de más. ¿Me puede revisar la cuenta?",
-      "en": "I was overcharged. Can you check my bill?"
+      "ko": "행인에게 버스터미널 가는 길 묻기",
+      "es": "Disculpe, ¿cómo llego a la terminal de ómnibus?",
+      "en": "Excuse me, how do I get to the bus terminal?"
     }
   ],
   "review": [
+    {
+      "es": "¿Gustás un tereré? Está bien fresquito.",
+      "en": "Would you like a tereré? It's nice and cold.",
+      "ko": "테레레 한잔 하실래요? 아주 시원해요.",
+      "when": "회의 전후 사무실에서 권할 때",
+      "kind": "업무",
+      "blank": "tereré",
+      "tip": "Gustás는 파라과이식 vos 활용형으로 ¿Querés?와 비슷합니다. 공식 자리에서는 ¿Gusta un tereré?도 무난합니다.",
+      "d": "2026-12-19"
+    },
+    {
+      "es": "Con este calor, mejor tomamos el tereré con hielo.",
+      "en": "In this heat, we'd better have the tereré with ice.",
+      "ko": "이 더위에는 테레레에 얼음을 넣는 게 낫겠어요.",
+      "when": "현지 직원과 더위 이야기를 나눌 때",
+      "kind": "업무",
+      "blank": "hielo",
+      "tip": "mejor + 직설법은 '~하는 편이 낫다'입니다. con este calor는 '이런 더위에'라는 말머리입니다.",
+      "d": "2026-12-19"
+    },
+    {
+      "es": "¿Y su familia? ¿Están bien con la crecida?",
+      "en": "And your family? Are they all right with the flood?",
+      "ko": "가족분들은요? 강물이 불어도 괜찮으세요?",
+      "when": "재난 때 동료의 안부를 조심스럽게 물을 때",
+      "kind": "업무",
+      "blank": "familia",
+      "tip": "¿Y su familia?는 안부를 이어 가는 짧은 질문입니다. la crecida는 강물이 불어나는 것을 가리킵니다.",
+      "d": "2026-12-19"
+    },
+    {
+      "es": "¿Aceptan tarjeta o solo efectivo?",
+      "en": "Do you accept cards or only cash?",
+      "ko": "카드 되나요, 현금만 되나요?",
+      "when": "가게나 노점에서 결제 전에 물을 때",
+      "kind": "생활",
+      "blank": "tarjeta",
+      "tip": "aceptan은 가게 사람들 전체를 가리키는 3인칭 복수입니다. 영어는 Do you accept card?보다 cards가 자연스럽습니다.",
+      "d": "2026-12-19"
+    },
+    {
+      "es": "¿A cuánto está el dólar hoy en la casa de cambio?",
+      "en": "What's the dollar rate today at the exchange house?",
+      "ko": "오늘 환전소 달러 시세가 얼마예요?",
+      "when": "환전소에서 시세를 물을 때",
+      "kind": "생활",
+      "blank": "cambio",
+      "tip": "casa de cambio는 환전소입니다. estar a + 금액은 시세나 가격을 물을 때 씁니다.",
+      "d": "2026-12-19"
+    },
+    {
+      "es": "Me cobraron de más. ¿Me puede revisar la cuenta?",
+      "en": "I was overcharged. Can you check my bill?",
+      "ko": "돈이 더 청구됐어요. 계산서를 확인해 주실 수 있나요?",
+      "when": "영수증 금액이 이상할 때",
+      "kind": "생활",
+      "blank": "cobraron",
+      "tip": "cobrar de más는 '초과 청구하다'입니다. cobraron은 주어를 밝히지 않은 3인칭 복수로 '그쪽에서 청구했다'는 뉘앙스입니다.",
+      "d": "2026-12-19"
+    },
     {
       "es": "Gracias por recibirnos. ¿Podemos hacerle unas preguntas?",
       "en": "Thank you for having us. May we ask you a few questions?",
@@ -736,60 +796,6 @@ window.EDITION = {
       "blank": "constancia",
       "tip": "dejar constancia de = 공식 기록으로 남기다. 영어로 leave a record라고 직역하기보다 make a note of 또는 note this in the report라고 합니다.",
       "d": "2026-12-10"
-    },
-    {
-      "es": "Quisiéramos revisar juntos el borrador del Registro de Discusiones.",
-      "en": "We'd like to go through the draft Record of Discussions together.",
-      "ko": "협의의사록(R/D) 초안을 함께 한번 검토했으면 합니다.",
-      "when": "R/D 협의 회의를 시작할 때",
-      "blank": "revisar",
-      "tip": "R/D는 스페인어 문서에서 흔히 Registro de Discusiones라고 씁니다. Quisiéramos(querer 접속법 과거)는 Queremos보다 훨씬 부드러운 '~했으면 합니다'입니다.",
-      "d": "2026-12-09"
-    },
-    {
-      "es": "¿Podríamos ajustar un poco la redacción del artículo 3?",
-      "en": "Could we tweak the wording in Article 3 a bit?",
-      "ko": "3조 문구를 조금 다듬어도 될까요?",
-      "when": "문안의 표현을 고치자고 제안할 때",
-      "blank": "redacción",
-      "tip": "redacción = 문구, 표현 방식. 내용 자체를 바꾸자는 게 아니라는 뜻을 담으려면 modificar보다 ajustar가 덜 부담스럽습니다. 영어도 modify보다 tweak가 가볍게 들립니다.",
-      "d": "2026-12-09"
-    },
-    {
-      "es": "Esa cláusula tendríamos que consultarla con la sede en Seúl.",
-      "en": "We'd need to run that clause by our headquarters in Seoul.",
-      "ko": "그 조항은 서울 본부와 상의해 봐야 할 것 같습니다.",
-      "when": "그 자리에서 답할 수 없는 조항이 나왔을 때",
-      "blank": "cláusula",
-      "tip": "목적어(Esa cláusula)를 앞으로 빼면 동사 뒤에 대명사 la를 다시 붙입니다(consultarla). 영어로 consult it with headquarters보다 run it by headquarters가 실무에서 훨씬 자연스럽습니다.",
-      "d": "2026-12-09"
-    },
-    {
-      "es": "Proponemos que el ministerio asuma los costos de mantenimiento del laboratorio.",
-      "en": "We'd suggest that the ministry cover the lab's maintenance costs.",
-      "ko": "실험실 유지관리비는 보건부가 맡는 것으로 제안드립니다.",
-      "when": "현지 측 부담 사항을 문안에 넣자고 할 때",
-      "blank": "asuma",
-      "tip": "proponer que 뒤에는 접속법(asuma)이 옵니다. 오늘 소개한 KOICA 보건 실험실 사업과 바로 이어지는 문장입니다. 영어로 assume the costs라고 직역하기보다 cover the costs라고 합니다.",
-      "d": "2026-12-09"
-    },
-    {
-      "es": "En ese punto todavía no hay consenso; lo dejamos pendiente.",
-      "en": "We're not quite there yet on that point, so let's park it for now.",
-      "ko": "그 부분은 아직 의견이 모이지 않았으니 일단 보류하죠.",
-      "when": "합의가 안 된 쟁점을 다음으로 넘길 때",
-      "blank": "pendiente",
-      "tip": "dejar pendiente = 미결로 두다, 보류하다. 영어로 There is no consensus라고 하면 딱 잘라 말하는 느낌이라, 회의에서는 We're not quite there yet처럼 돌려 말합니다.",
-      "d": "2026-12-09"
-    },
-    {
-      "es": "Una vez acordado el texto, fijamos la fecha de la firma.",
-      "en": "Once we've agreed on the text, we can set a date for the signing.",
-      "ko": "문안이 합의되면 서명 날짜를 잡도록 하겠습니다.",
-      "when": "협상 마무리 단계에서 다음 순서를 정할 때",
-      "blank": "firma",
-      "tip": "Una vez + 과거분사 = ~하고 나면. firma는 '서명'이고 서명식은 ceremonia de firma라고 합니다.",
-      "d": "2026-12-09"
     }
   ]
 };

@@ -11,6 +11,146 @@ window.ARCHIVE = {
  ],
  "issues": [
   {
+   "issue": 19,
+   "date": "2026-12-20",
+   "note": "오늘은 아순시온 8.07m, 콘셉시온 역대 최고 수위를 기록한 강 소식과 SMS 재난 경보, 중소기업 지원 대출, 정부 부채 소식을 담았습니다. 한국 쪽은 연합뉴스·코리아헤럴드 외에는 열리지 않았고 파라과이·코이카 관련 새 기사는 찾지 못했습니다. 표현 주제는 운전기사·사무실 일상, 그리고 주말 여행·길 묻기입니다.",
+   "news": [
+    {
+     "kind": "lead",
+     "tag": "수해",
+     "cat": "보건·교육·사회",
+     "date": "2026-12-19",
+     "title": "아순시온 강 수위 8.07m '재난 수준'…시장 \"더 어려운 날에 대비해야\"",
+     "summary": "파라과이강이 24시간 만에 37cm 올라 아순시온에서 8.07m에 이르렀습니다. 시장은 2주 만에 3m 넘게 불었다며 가용 역량을 모두 쓰고 있지만 부족하다고 밝혔습니다. 수문 보고서에 따르면 다섯 개 도시가 재난 수준이고 알베르디 8.60m 등은 위험 수준입니다.",
+     "url": "https://www.hoy.com.py/nacionales/2026/12/19/asuncion-catastrofica-el-rio-llego-a-807-metros-y-piden-prepararse-para-dias-mas-dificiles",
+     "src": "Diario HOY"
+    },
+    {
+     "kind": "brief",
+     "tag": "경보",
+     "cat": "인프라·디지털",
+     "date": "2026-12-19",
+     "title": "대통령, 통신규제위에 SMS 기상·홍수 경보 지시…인터넷 없이도 수신",
+     "summary": "대통령은 통신규제위원회(Conatel)가 이동통신사와 함께 폭풍과 하천 범람 경보를 문자로 보내도록 지시했다고 SNS에 밝혔습니다. 이미 경보 문자를 보내고 있고 인터넷이 없어도 받을 수 있다고 했습니다. 극한 기상이 잦아지는 데 대응한 조치라고 기사는 설명합니다.",
+     "url": "https://www.lanacion.com.py/politica/2026/12/19/gobierno-impulsa-avisos-de-tormentas-y-crecidas-de-rios-para-proteger-a-las-familias/",
+     "src": "La Nación"
+    },
+    {
+     "kind": "brief",
+     "tag": "중소기업",
+     "cat": "경제·금융",
+     "date": "2026-12-19",
+     "title": "산업통상부, 중소기업 대출 100억 과라니 마련…최대 5천만, 연 10.5%",
+     "summary": "산업통상부는 농업신용기관과 중소기업기금이 각 50억 과라니를 내 '헤피타소 미피메스' 상품을 열었다고 밝혔습니다. 대출 한도는 5천만 과라니, 금리는 연 10.5%, 거치 6개월에 상환은 최대 36개월입니다. 판매 감소로 연말 지출이 어려운 소상공인을 돕는 것이 목적입니다.",
+     "url": "https://www.lanacion.com.py/negocios/2026/12/19/mic-articula-creditos-por-g-10000-millones-para-mipymes-afectadas-por-la-caida-de-ventas/",
+     "src": "La Nación"
+    },
+    {
+     "kind": "brief",
+     "tag": "재정",
+     "cat": "경제·금융",
+     "date": "2026-12-19",
+     "title": "정부 유동 부채 10월 기준 1.09조 과라니(약 1억 8천만 달러), 작년 웃돌아",
+     "summary": "경제재정부 자료로는 1~10월 정부가 거래처와 채권자에게 진 유동 부채가 1.09조 과라니입니다. 지난해보다 크게 늘었고 11월 수치는 아직 공개되지 않았습니다.",
+     "url": "https://www.ultimahora.com/deuda-flotante-asciende-a-usd-180-millones-hasta-octubre-y-supera-al-del-ano-pasado",
+     "src": "Última Hora"
+    },
+    {
+     "kind": "brief",
+     "tag": "보건",
+     "cat": "보건·교육·사회",
+     "date": "2026-12-19",
+     "title": "보건부, 침수 지역 렙토스피라증 주의…장화·장갑 착용",
+     "summary": "보건부는 감염된 설치류 등 동물의 소변이 물과 흙을 오염시킬 수 있다고 설명했습니다. 상처나 눈·코·입 점막에 오염된 물이 닿으면 감염될 수 있고, 침수 거리 걷기, 구조, 진흙 치우기가 위험 행동입니다. 불가피할 때는 높은 방수 장화와 장갑을 착용하고 닿은 피부는 비누와 깨끗한 물로 씻으라고 권고했습니다.",
+     "url": "https://www.hoy.com.py/nacionales/2026/12/19/salud-advierte-sobre-riesgo-de-enfermedad-causada-por-bacteria-en-areas-inundadas",
+     "src": "Diario HOY"
+    },
+    {
+     "kind": "brief",
+     "tag": "수해",
+     "cat": "생활·일정",
+     "date": "2026-12-19",
+     "title": "콘셉시온 강 8.79m, 1992년 기록 8.66m 경신…COE '자발적 사전 대피' 권고",
+     "summary": "비상운영센터는 콘셉시온의 산호세올레로, 칼라베리타, 산로케 일부 가족에게 예방적·자발적 대피를 권고했습니다. 19일 강이 8.79m로 1992년 기록을 넘었고 강우량은 158.3mm였습니다. 당국은 물이 위험 지역으로 들어갈 가능성이 매우 높다고 경고했습니다.",
+     "url": "https://www.abc.com.py/nacionales/2026/12/19/record-historico-en-concepcion-el-rio-paraguay-supera-los-879-metros-tras-intensas-lluvias/",
+     "src": "ABC Color"
+    },
+    {
+     "kind": "brief",
+     "tag": "도로",
+     "cat": "생활·일정",
+     "date": "2026-12-19",
+     "title": "아맘바이 벨라비스타 교차로 다리 붕괴…성탄 앞두고 고립",
+     "summary": "폭우 끝에 아맘바이의 벨라비스타 교차로 다리가 반으로 갈라지고 물이 흘러 지역이 고립됐습니다. 다리는 폐쇄됐고 산페드로와 카닌데유에서도 붕괴한 구조물이 있습니다. 나나와 다리는 바지선 충돌로 한쪽 차로가 닫혔습니다. 연휴 귀향길 계획은 최신 도로 상황을 확인해야 합니다.",
+     "url": "https://www.hoy.com.py/nacionales/2026/12/19/colapsa-un-puente-en-amambay-a-pocos-dias-de-la-nochebuena",
+     "src": "Diario HOY"
+    }
+   ],
+   "context": [
+    {
+     "title": "대피소와 렙토스피라증",
+     "text": "보건부 안내에 따르면 렙토스피라증은 설치류 등 동물의 소변으로 오염된 물과 흙에서 상처나 점막을 통해 옮을 수 있습니다. 침수 지역의 대피소·청소 활동에서는 장화, 장갑, 방수복을 쓰고 손을 비누로 씻는 것이 기본입니다. 증상과 치료는 기사에 자세히 나오지 않아 보건부 안내를 따로 확인해야 합니다.",
+     "url": "https://www.hoy.com.py/nacionales/2026/12/19/salud-advierte-sobre-riesgo-de-enfermedad-causada-por-bacteria-en-areas-inundadas",
+     "src": "Diario HOY"
+    },
+    {
+     "title": "SMS 경보가 필요한 이유",
+     "text": "기사에 따르면 대통령은 인터넷이 없어도 받을 수 있는 문자 경보를 이동통신사와 함께 보내도록 지시했습니다. 앞서 12월 12일 호의 기상 레이더 고장 소식과 함께 보면 조기경보 체계 개선이 과제로 떠오릅니다(추측).",
+     "url": "https://www.lanacion.com.py/politica/2026/12/19/gobierno-impulsa-avisos-de-tormentas-y-crecidas-de-rios-para-proteger-a-las-familias/",
+     "src": "La Nación"
+    }
+   ],
+   "theme": "운전기사·사무실 일상 / 주말 여행·길 묻기",
+   "phrases": [
+    {
+     "es": "Buen día. ¿A qué hora salimos hacia la reunión?",
+     "en": "Good morning. What time do we leave for the meeting?",
+     "ko": "안녕하세요. 회의에 몇 시에 출발하나요?",
+     "when": "운전기사와 하루 일정을 확인할 때",
+     "kind": "업무"
+    },
+    {
+     "es": "Por favor, evite la avenida; hay agua en la calle.",
+     "en": "Please avoid the avenue; there is water on the street.",
+     "ko": "대로는 피해 주세요. 길에 물이 찼습니다.",
+     "when": "침수된 길을 우회하라고 부탁할 때",
+     "kind": "업무"
+    },
+    {
+     "es": "¿Podría dejar los documentos en mi escritorio?",
+     "en": "Could you leave the documents on my desk?",
+     "ko": "서류를 제 책상에 두어 주시겠어요?",
+     "when": "사무실 직원에게 일을 부탁할 때",
+     "kind": "업무"
+    },
+    {
+     "es": "Disculpe, ¿cómo llego a la terminal de ómnibus?",
+     "en": "Excuse me, how do I get to the bus terminal?",
+     "ko": "실례합니다, 버스터미널에는 어떻게 가나요?",
+     "when": "길에서 방향을 물을 때",
+     "kind": "생활"
+    },
+    {
+     "es": "¿Hay buses a Areguá este fin de semana?",
+     "en": "Are there buses to Areguá this weekend?",
+     "ko": "이번 주말에 아레구아행 버스가 있나요?",
+     "when": "주말 여행 전 교통편을 물을 때",
+     "kind": "생활"
+    },
+    {
+     "es": "Gire a la derecha y siga derecho dos cuadras.",
+     "en": "Turn right and go straight for two blocks.",
+     "ko": "오른쪽으로 돌아서 두 블록 곧장 가세요.",
+     "when": "길 안내를 들을 때나 해 줄 때",
+     "kind": "생활"
+    }
+   ],
+   "guarani": {
+    "word": "Aguyjevete",
+    "meaning": "정말 고맙습니다"
+   }
+  },
+  {
    "issue": 18,
    "date": "2026-12-19",
    "note": "오늘은 연말에 만료되는 이타이푸 요금 합의와 브라질의 답변 시점, 우에노 사태로 떨어진 소비자 신뢰, 엘니뇨가 위협하는 대두 수확, 오늘 밤 폭풍 소식을 담았습니다. 한국 쪽은 연합뉴스·코리아헤럴드 외에는 열리지 않았고 파라과이·코이카 관련 새 기사는 찾지 못했습니다. 표현 주제는 스몰토크(테레레·더위·가족), 그리고 쇼핑·환전·카드입니다.",
@@ -1869,6 +2009,66 @@ window.ARCHIVE = {
  ],
  "db": [
   {
+   "es": "Buen día. ¿A qué hora salimos hacia la reunión?",
+   "en": "Good morning. What time do we leave for the meeting?",
+   "ko": "안녕하세요. 회의에 몇 시에 출발하나요?",
+   "when": "운전기사와 하루 일정을 확인할 때",
+   "tip": "salimos는 '우리가 출발한다'는 현재형으로, 가까운 계획도 현재형으로 말합니다. hacia는 '~쪽으로'입니다.",
+   "kind": "업무",
+   "d": "2026-12-20",
+   "theme": "운전기사·사무실 일상 / 주말 여행·길 묻기"
+  },
+  {
+   "es": "Por favor, evite la avenida; hay agua en la calle.",
+   "en": "Please avoid the avenue; there is water on the street.",
+   "ko": "대로는 피해 주세요. 길에 물이 찼습니다.",
+   "when": "침수된 길을 우회하라고 부탁할 때",
+   "tip": "evite는 usted에게 하는 명령형(evitar)으로 기사님께 정중하게 부탁할 때 어울립니다. 뒤에 por favor를 붙이면 부드러워집니다.",
+   "kind": "업무",
+   "d": "2026-12-20",
+   "theme": "운전기사·사무실 일상 / 주말 여행·길 묻기"
+  },
+  {
+   "es": "¿Podría dejar los documentos en mi escritorio?",
+   "en": "Could you leave the documents on my desk?",
+   "ko": "서류를 제 책상에 두어 주시겠어요?",
+   "when": "사무실 직원에게 일을 부탁할 때",
+   "tip": "¿Podría...?는 조건법으로 '~해 주시겠어요?'라는 공손한 부탁입니다. escritorio는 책상, oficina는 사무실입니다.",
+   "kind": "업무",
+   "d": "2026-12-20",
+   "theme": "운전기사·사무실 일상 / 주말 여행·길 묻기"
+  },
+  {
+   "es": "Disculpe, ¿cómo llego a la terminal de ómnibus?",
+   "en": "Excuse me, how do I get to the bus terminal?",
+   "ko": "실례합니다, 버스터미널에는 어떻게 가나요?",
+   "when": "길에서 방향을 물을 때",
+   "tip": "파라과이에서는 버스를 ómnibus라고 많이 부릅니다. ¿cómo llego a...?는 길을 묻는 기본 표현입니다.",
+   "kind": "생활",
+   "d": "2026-12-20",
+   "theme": "운전기사·사무실 일상 / 주말 여행·길 묻기"
+  },
+  {
+   "es": "¿Hay buses a Areguá este fin de semana?",
+   "en": "Are there buses to Areguá this weekend?",
+   "ko": "이번 주말에 아레구아행 버스가 있나요?",
+   "when": "주말 여행 전 교통편을 물을 때",
+   "tip": "¿Hay...?는 '~이 있나요?'입니다. 뉴스에는 도로 폐쇄가 많으니 출발 전 최신 운행 여부를 꼭 확인하세요.",
+   "kind": "생활",
+   "d": "2026-12-20",
+   "theme": "운전기사·사무실 일상 / 주말 여행·길 묻기"
+  },
+  {
+   "es": "Gire a la derecha y siga derecho dos cuadras.",
+   "en": "Turn right and go straight for two blocks.",
+   "ko": "오른쪽으로 돌아서 두 블록 곧장 가세요.",
+   "when": "길 안내를 들을 때나 해 줄 때",
+   "tip": "cuadra는 한 블록입니다. 파라과이에서는 거리를 미터보다 cuadras로 말하는 경우가 많습니다.",
+   "kind": "생활",
+   "d": "2026-12-20",
+   "theme": "운전기사·사무실 일상 / 주말 여행·길 묻기"
+  },
+  {
    "es": "¿Aceptan tarjeta o solo efectivo?",
    "en": "Do you accept cards or only cash?",
    "ko": "카드 되나요, 현금만 되나요?",
@@ -3000,6 +3200,12 @@ window.ARCHIVE = {
   }
  ],
  "gua": [
+  {
+   "word": "Aguyjevete",
+   "say": "아구이제베테",
+   "meaning": "정말 고맙습니다",
+   "d": "2026-12-20"
+  },
   {
    "word": "Aiko porã",
    "say": "아이코 포라",
