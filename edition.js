@@ -1,220 +1,280 @@
 window.EDITION = {
-  "issue": 19,
-  "date": "2026-12-20",
-  "updated": "2026-12-20 06:40 (서울)",
-  "note": "오늘은 아순시온 8.07m, 콘셉시온 역대 최고 수위를 기록한 강 소식과 SMS 재난 경보, 중소기업 지원 대출, 정부 부채 소식을 담았습니다. 한국 쪽은 연합뉴스·코리아헤럴드 외에는 열리지 않았고 파라과이·코이카 관련 새 기사는 찾지 못했습니다. 표현 주제는 운전기사·사무실 일상, 그리고 주말 여행·길 묻기입니다.",
+  "issue": 20,
+  "date": "2026-12-21",
+  "updated": "2026-12-21 06:40 (서울)",
+  "note": "오늘은 콘셉시온에서 9.04m까지 오른 강 수위, 국채 성격의 재무부 단기채 발행, 대피소 보건 과제, 아르헨티나와의 대피 협의 소식을 담았습니다. 한국 쪽은 연합뉴스·코리아헤럴드 외에는 열리지 않았고 파라과이·코이카 관련 새 기사는 찾지 못했습니다. 표현 주제는 은행·집 계약 생활 표현, 그리고 인사와 안부·가족 이야기입니다.",
   "lead": {
     "tag": "수해",
     "cat": "보건·교육·사회",
-    "date": "2026-12-19",
-    "title": "아순시온 강 수위 8.07m '재난 수준'…시장 \"더 어려운 날에 대비해야\"",
-    "summary": "파라과이강이 24시간 만에 37cm 올라 아순시온에서 8.07m에 이르렀습니다. 시장은 2주 만에 3m 넘게 불었다며 가용 역량을 모두 쓰고 있지만 부족하다고 밝혔습니다. 수문 보고서에 따르면 다섯 개 도시가 재난 수준이고 알베르디 8.60m 등은 위험 수준입니다.",
-    "memo": "대피 가구가 늘면 대피소 위생·보건과 식량 수요가 커질 수 있어 공여기관의 긴급 지원 조율이 중요해집니다(추측). 우리 사업지의 단원과 협력 기관 안전부터 확인하면 좋겠습니다.",
+    "date": "2026-12-20",
+    "title": "콘셉시온 파라과이강 9.04m, 역대 최고 경신…시내 중심까지 침수",
+    "summary": "일요일 콘셉시온에서 강 수위가 9.04m에 이르러 역대 기록을 깼다고 기사는 전합니다. 둑이 더는 물을 막지 못해 시내 중심가 주택이 처음으로 잠기기 시작했고 수백 명이 대피 중이며 당국은 추가 대피를 요청하고 있습니다. 기사는 이전 기록을 1983년의 8.82m로 소개했습니다.",
+    "memo": "전날 ABC 기사는 이전 기록을 1992년 8.66m라고 보도해 매체마다 기준이 달랐습니다. 기록 비교는 공식 수문 자료를 따로 확인해야 합니다. 현지 협력 기관과 단원 소식은 지역별로 연락해 확인하면 좋겠습니다(추측).",
     "sources": [
       {
-        "name": "Diario HOY",
-        "url": "https://www.hoy.com.py/nacionales/2026/12/19/asuncion-catastrofica-el-rio-llego-a-807-metros-y-piden-prepararse-para-dias-mas-dificiles"
+        "name": "Última Hora",
+        "url": "https://www.ultimahora.com/nueva-marca-historica-rio-paraguay-en-concepcion-llega-a-9-04-metros-e-inunda-el-centro"
       }
     ]
   },
   "briefs": [
     {
-      "tag": "경보",
-      "cat": "인프라·디지털",
-      "date": "2026-12-19",
-      "title": "대통령, 통신규제위에 SMS 기상·홍수 경보 지시…인터넷 없이도 수신",
-      "summary": "대통령은 통신규제위원회(Conatel)가 이동통신사와 함께 폭풍과 하천 범람 경보를 문자로 보내도록 지시했다고 SNS에 밝혔습니다. 이미 경보 문자를 보내고 있고 인터넷이 없어도 받을 수 있다고 했습니다. 극한 기상이 잦아지는 데 대응한 조치라고 기사는 설명합니다.",
-      "source": {
-        "name": "La Nación",
-        "url": "https://www.lanacion.com.py/politica/2026/12/19/gobierno-impulsa-avisos-de-tormentas-y-crecidas-de-rios-para-proteger-a-las-familias/"
-      }
-    },
-    {
-      "tag": "중소기업",
-      "cat": "경제·금융",
-      "date": "2026-12-19",
-      "title": "산업통상부, 중소기업 대출 100억 과라니 마련…최대 5천만, 연 10.5%",
-      "summary": "산업통상부는 농업신용기관과 중소기업기금이 각 50억 과라니를 내 '헤피타소 미피메스' 상품을 열었다고 밝혔습니다. 대출 한도는 5천만 과라니, 금리는 연 10.5%, 거치 6개월에 상환은 최대 36개월입니다. 판매 감소로 연말 지출이 어려운 소상공인을 돕는 것이 목적입니다.",
-      "source": {
-        "name": "La Nación",
-        "url": "https://www.lanacion.com.py/negocios/2026/12/19/mic-articula-creditos-por-g-10000-millones-para-mipymes-afectadas-por-la-caida-de-ventas/"
-      }
-    },
-    {
       "tag": "재정",
       "cat": "경제·금융",
-      "date": "2026-12-19",
-      "title": "정부 유동 부채 10월 기준 1.09조 과라니(약 1억 8천만 달러), 작년 웃돌아",
-      "summary": "경제재정부 자료로는 1~10월 정부가 거래처와 채권자에게 진 유동 부채가 1.09조 과라니입니다. 지난해보다 크게 늘었고 11월 수치는 아직 공개되지 않았습니다.",
+      "date": "2026-12-20",
+      "title": "월요일 재무부 단기채 첫 발행, 약 5억 달러…급여 지급에도 쓸 수 있어",
+      "summary": "정부는 올해 말까지의 재원 부족을 메우려고 이번 달부터 재무부 단기채(Letras del Tesoro)를 발행합니다. 월요일 첫 발행 규모는 약 5억 달러입니다. 관련 규정은 수입을 급여 지급에도 쓸 수 있게 하며, 경제재정부는 이 차입이 2026년 재정적자에 직접 영향을 주지 않는다고 주장합니다.",
       "source": {
         "name": "Última Hora",
-        "url": "https://www.ultimahora.com/deuda-flotante-asciende-a-usd-180-millones-hasta-octubre-y-supera-al-del-ano-pasado"
+        "url": "https://www.ultimahora.com/nueva-deuda-de-usd-500-millones-podra-usarse-incluso-para-salarios"
       }
     },
     {
       "tag": "보건",
       "cat": "보건·교육·사회",
-      "date": "2026-12-19",
-      "title": "보건부, 침수 지역 렙토스피라증 주의…장화·장갑 착용",
-      "summary": "보건부는 감염된 설치류 등 동물의 소변이 물과 흙을 오염시킬 수 있다고 설명했습니다. 상처나 눈·코·입 점막에 오염된 물이 닿으면 감염될 수 있고, 침수 거리 걷기, 구조, 진흙 치우기가 위험 행동입니다. 불가피할 때는 높은 방수 장화와 장갑을 착용하고 닿은 피부는 비누와 깨끗한 물로 씻으라고 권고했습니다.",
+      "date": "2026-12-20",
+      "title": "대피소 만원, 감염병 우려…49개 지역, 21명 사망, 진료 1만 7천 건 이상",
+      "summary": "보건 부문 집계(12월 18일 기준)로 홍수는 16개 지역 49개 지구, 34,314가구에 미쳤고 21명이 숨졌습니다. 의료 상담은 1만 7천 건을 넘었습니다. 보건부는 렙토스피라증, 뎅기열, 식중독 예방을 강화하고 있습니다.",
       "source": {
-        "name": "Diario HOY",
-        "url": "https://www.hoy.com.py/nacionales/2026/12/19/salud-advierte-sobre-riesgo-de-enfermedad-causada-por-bacteria-en-areas-inundadas"
+        "name": "ABC Color",
+        "url": "https://www.abc.com.py/nacionales/2026/12/20/el-nino-albergues-llenos-y-riesgo-de-brotes-el-desafio-sanitario-de-paraguay/"
       }
     },
     {
-      "tag": "수해",
-      "cat": "생활·일정",
-      "date": "2026-12-19",
-      "title": "콘셉시온 강 8.79m, 1992년 기록 8.66m 경신…COE '자발적 사전 대피' 권고",
-      "summary": "비상운영센터는 콘셉시온의 산호세올레로, 칼라베리타, 산로케 일부 가족에게 예방적·자발적 대피를 권고했습니다. 19일 강이 8.79m로 1992년 기록을 넘었고 강우량은 158.3mm였습니다. 당국은 물이 위험 지역으로 들어갈 가능성이 매우 높다고 경고했습니다.",
+      "tag": "국경 협력",
+      "cat": "정치·외교",
+      "date": "2026-12-20",
+      "title": "정부, 아르헨티나와 포르모사 대피 협의…해군 순찰선 알베르디로 출항",
+      "summary": "정부는 홍수 피해 가족을 이웃 아르헨티나 도시 포르모사로 대피시키는 방안을 아르헨티나 당국과 협의 중입니다. 해군 순찰선 카피탄 카브랄이 토요일 아순시온에서 출발해 알베르디로 갔고 대기하며 대피와 물류를 지원합니다. 국방장관은 군의 역할이 자재 수령과 임시 주거 건설 지원에 한정된다고 말했습니다.",
       "source": {
-        "name": "ABC Color",
-        "url": "https://www.abc.com.py/nacionales/2026/12/19/record-historico-en-concepcion-el-rio-paraguay-supera-los-879-metros-tras-intensas-lluvias/"
+        "name": "La Nación",
+        "url": "https://www.lanacion.com.py/politica/2026/12/20/gobierno-coordina-con-su-par-argentino-eventual-evacuacion-de-damnificados-hacia-formosa/"
+      }
+    },
+    {
+      "tag": "국경",
+      "cat": "인프라·디지털",
+      "date": "2026-12-20",
+      "title": "푸에르토 팔콘-클로린다 국경 21일 0시부터 임시 폐쇄",
+      "summary": "파라과이 쪽 통제 구역이 물에 잠겨 안전하게 국경 검사를 할 수 없어 21일 0시부터 임시 폐쇄됩니다. 이 국경은 파라과이와 아르헨티나를 산이그나시오 데 로욜라 국제교량으로 잇습니다. 다른 국경 통로도 일부 닫히거나 접근이 어렵다고 보도됩니다.",
+      "source": {
+        "name": "Última Hora",
+        "url": "https://www.ultimahora.com/paso-fronterizo-puerto-falcon-clorinda-se-cierra-temporalmente-por-inundaciones"
       }
     },
     {
       "tag": "도로",
       "cat": "생활·일정",
-      "date": "2026-12-19",
-      "title": "아맘바이 벨라비스타 교차로 다리 붕괴…성탄 앞두고 고립",
-      "summary": "폭우 끝에 아맘바이의 벨라비스타 교차로 다리가 반으로 갈라지고 물이 흘러 지역이 고립됐습니다. 다리는 폐쇄됐고 산페드로와 카닌데유에서도 붕괴한 구조물이 있습니다. 나나와 다리는 바지선 충돌로 한쪽 차로가 닫혔습니다. 연휴 귀향길 계획은 최신 도로 상황을 확인해야 합니다.",
+      "date": "2026-12-20",
+      "title": "아르티가스 대로 복구 월요일 착공…장관이 현장 점검",
+      "summary": "공공사업부 장관이 일요일 산티시마 트리니다드 모퉁이에서 시청 기술팀, 시공사와 착공 준비를 점검했습니다. 21일 월요일에 복구 공사가 시작됩니다. 사업비는 약 400만 달러이며 정부와 시청이 함께 진행합니다.",
+      "source": {
+        "name": "La Nación",
+        "url": "https://www.lanacion.com.py/pais/2026/12/20/manana-inician-obras-en-la-avenida-artigas-anuncia-titular-del-mopc/"
+      }
+    },
+    {
+      "tag": "위험 지역",
+      "cat": "생활·일정",
+      "date": "2026-12-20",
+      "title": "아순시온 침수 위험 지역 거주 6만 7천 명…바냐도 북·남에 집중",
+      "summary": "통계청장은 아순시온에서 침수 영향을 받을 수 있는 지역에 약 6만 7천 명이 산다고 밝혔습니다. 바냐도 노르테 3만 3천 명, 바냐도 수르 3만 명, 중간 지대 약 3천 명입니다. 이 지역에는 주택이 약 2만 채 있고 1만 8천 채가 상시 거주 중이며 약 7천 가구가 기초 필수 수요 한 가지 이상이 충족되지 않은 상태입니다.",
       "source": {
         "name": "Diario HOY",
-        "url": "https://www.hoy.com.py/nacionales/2026/12/19/colapsa-un-puente-en-amambay-a-pocos-dias-de-la-nochebuena"
+        "url": "https://www.hoy.com.py/nacionales/2026/12/20/67000-personas-viven-en-zonas-de-asuncion-con-riesgo-de-inundacion-segun-el-ine"
       }
     }
   ],
   "context": [
     {
-      "title": "대피소와 렙토스피라증",
-      "text": "보건부 안내에 따르면 렙토스피라증은 설치류 등 동물의 소변으로 오염된 물과 흙에서 상처나 점막을 통해 옮을 수 있습니다. 침수 지역의 대피소·청소 활동에서는 장화, 장갑, 방수복을 쓰고 손을 비누로 씻는 것이 기본입니다. 증상과 치료는 기사에 자세히 나오지 않아 보건부 안내를 따로 확인해야 합니다.",
+      "title": "재무부 단기채란",
+      "text": "기사에 따르면 수십 년 동안 공공 부채는 대출과 국채에 집중됐고, 정부는 이번 달부터 정부가 보증하는 단기 채무증서인 Letras del Tesoro를 발행합니다. 만기는 일정 기간 이내입니다. 발행은 올해 마지막 구간 재정 수요를 위한 것입니다. 구체적 만기와 금리는 기사 일부에만 나오므로 따로 확인이 필요합니다.",
       "source": {
-        "name": "Diario HOY",
-        "url": "https://www.hoy.com.py/nacionales/2026/12/19/salud-advierte-sobre-riesgo-de-enfermedad-causada-por-bacteria-en-areas-inundadas"
+        "name": "Última Hora",
+        "url": "https://www.ultimahora.com/nueva-deuda-de-usd-500-millones-podra-usarse-incluso-para-salarios"
       }
     },
     {
-      "title": "SMS 경보가 필요한 이유",
-      "text": "기사에 따르면 대통령은 인터넷이 없어도 받을 수 있는 문자 경보를 이동통신사와 함께 보내도록 지시했습니다. 앞서 12월 12일 호의 기상 레이더 고장 소식과 함께 보면 조기경보 체계 개선이 과제로 떠오릅니다(추측).",
+      "title": "바냐도란",
+      "text": "바냐도(bañado)는 강변의 저지대 습지 주거지를 가리킵니다. 통계청 설명으로는 아순시온 바냐도 북쪽과 남쪽에 약 6만 3천 명이 살고 있습니다. 강이 불어날 때마다 가장 먼저 피해를 입는 곳으로 기사에서 다뤄집니다.",
       "source": {
-        "name": "La Nación",
-        "url": "https://www.lanacion.com.py/politica/2026/12/19/gobierno-impulsa-avisos-de-tormentas-y-crecidas-de-rios-para-proteger-a-las-familias/"
+        "name": "Diario HOY",
+        "url": "https://www.hoy.com.py/nacionales/2026/12/20/67000-personas-viven-en-zonas-de-asuncion-con-riesgo-de-inundacion-segun-el-ine"
       }
     }
   ],
   "watch": [
     {
-      "title": "아순시온 강 수위 8.07m 이후",
-      "text": "시장이 말한 '더 어려운 날'에 8.5~8.9m 전망이 맞는지 봅니다.",
-      "source": {
-        "name": "Diario HOY",
-        "url": "https://www.hoy.com.py/nacionales/2026/12/19/asuncion-catastrofica-el-rio-llego-a-807-metros-y-piden-prepararse-para-dias-mas-dificiles"
-      }
-    },
-    {
-      "title": "콘셉시온 대피 상황",
-      "text": "기록을 넘은 수위 속에서 대피가 어떻게 진행되는지 확인합니다.",
-      "source": {
-        "name": "ABC Color",
-        "url": "https://www.abc.com.py/nacionales/2026/12/19/record-historico-en-concepcion-el-rio-paraguay-supera-los-879-metros-tras-intensas-lluvias/"
-      }
-    },
-    {
-      "title": "11월 유동 부채 공개",
-      "text": "아직 나오지 않은 11월 수치가 공개되는지 봅니다.",
+      "title": "콘셉시온 수위와 대피",
+      "text": "9.04m 이후 수위와 대피 규모가 어떻게 바뀌는지 봅니다.",
       "source": {
         "name": "Última Hora",
-        "url": "https://www.ultimahora.com/deuda-flotante-asciende-a-usd-180-millones-hasta-octubre-y-supera-al-del-ano-pasado"
+        "url": "https://www.ultimahora.com/nueva-marca-historica-rio-paraguay-en-concepcion-llega-a-9-04-metros-e-inunda-el-centro"
+      }
+    },
+    {
+      "title": "포르모사 대피 협의",
+      "text": "아르헨티나와의 대피 협의가 실제로 이어지는지 확인합니다.",
+      "source": {
+        "name": "La Nación",
+        "url": "https://www.lanacion.com.py/politica/2026/12/20/gobierno-coordina-con-su-par-argentino-eventual-evacuacion-de-damnificados-hacia-formosa/"
+      }
+    },
+    {
+      "title": "국경 폐쇄 기간",
+      "text": "푸에르토 팔콘 폐쇄가 언제 풀리는지 봅니다.",
+      "source": {
+        "name": "Última Hora",
+        "url": "https://www.ultimahora.com/paso-fronterizo-puerto-falcon-clorinda-se-cierra-temporalmente-por-inundaciones"
       }
     }
   ],
   "phrases": {
-    "theme": "운전기사·사무실 일상 / 주말 여행·길 묻기",
-    "intro": "운전기사와 사무실 직원에게 부탁하는 세 문장과, 길과 교통편을 묻는 세 문장입니다. 침수로 길이 막히는 요즘 상황을 반영했습니다.",
+    "theme": "병원·은행·집 계약 생활 표현 / 인사와 안부·가족 이야기",
+    "intro": "은행 계좌와 임대 계약에서 쓰는 세 문장과, 재난 속에서 안부와 연말 인사를 나누는 세 문장입니다.",
     "items": [
       {
-        "es": "Buen día. ¿A qué hora salimos hacia la reunión?",
-        "en": "Good morning. What time do we leave for the meeting?",
-        "ko": "안녕하세요. 회의에 몇 시에 출발하나요?",
-        "when": "운전기사와 하루 일정을 확인할 때",
+        "es": "Quisiera abrir una cuenta en dólares, por favor.",
+        "en": "I would like to open a dollar account, please.",
+        "ko": "달러 계좌를 개설하고 싶습니다.",
+        "when": "은행 창구에서 계좌를 만들 때",
         "kind": "업무",
-        "blank": "salimos",
-        "tip": "salimos는 '우리가 출발한다'는 현재형으로, 가까운 계획도 현재형으로 말합니다. hacia는 '~쪽으로'입니다."
+        "blank": "cuenta",
+        "tip": "Quisiera는 Quiero보다 정중한 표현입니다. cuenta en dólares는 달러 계좌이고 cuenta corriente는 당좌 계좌입니다."
       },
       {
-        "es": "Por favor, evite la avenida; hay agua en la calle.",
-        "en": "Please avoid the avenue; there is water on the street.",
-        "ko": "대로는 피해 주세요. 길에 물이 찼습니다.",
-        "when": "침수된 길을 우회하라고 부탁할 때",
+        "es": "¿Qué documentos necesito para firmar el contrato de alquiler?",
+        "en": "What documents do I need to sign the rental contract?",
+        "ko": "임대 계약을 하려면 어떤 서류가 필요한가요?",
+        "when": "집을 계약하기 전에 중개인에게 물을 때",
         "kind": "업무",
-        "blank": "evite",
-        "tip": "evite는 usted에게 하는 명령형(evitar)으로 기사님께 정중하게 부탁할 때 어울립니다. 뒤에 por favor를 붙이면 부드러워집니다."
+        "blank": "contrato",
+        "tip": "alquiler는 임대, firmar는 서명하다입니다. 서류 목록은 서면으로 받아 두는 것이 안전합니다."
       },
       {
-        "es": "¿Podría dejar los documentos en mi escritorio?",
-        "en": "Could you leave the documents on my desk?",
-        "ko": "서류를 제 책상에 두어 주시겠어요?",
-        "when": "사무실 직원에게 일을 부탁할 때",
+        "es": "¿El depósito de garantía se devuelve al final del contrato?",
+        "en": "Is the security deposit returned at the end of the contract?",
+        "ko": "보증금은 계약이 끝나면 돌려받나요?",
+        "when": "계약서 조항을 확인할 때",
         "kind": "업무",
-        "blank": "escritorio",
-        "tip": "¿Podría...?는 조건법으로 '~해 주시겠어요?'라는 공손한 부탁입니다. escritorio는 책상, oficina는 사무실입니다."
+        "blank": "depósito",
+        "tip": "depósito de garantía는 보증금입니다. se devuelve는 수동의 se로 '돌려주어진다'는 뜻입니다."
       },
       {
-        "es": "Disculpe, ¿cómo llego a la terminal de ómnibus?",
-        "en": "Excuse me, how do I get to the bus terminal?",
-        "ko": "실례합니다, 버스터미널에는 어떻게 가나요?",
-        "when": "길에서 방향을 물을 때",
+        "es": "¿Cómo está tu familia con todo esto del río?",
+        "en": "How is your family doing with all this river situation?",
+        "ko": "강물 때문에 가족분들은 어떻게 지내세요?",
+        "when": "재난 속에 이웃의 안부를 물을 때",
         "kind": "생활",
-        "blank": "terminal",
-        "tip": "파라과이에서는 버스를 ómnibus라고 많이 부릅니다. ¿cómo llego a...?는 길을 묻는 기본 표현입니다."
+        "blank": "familia",
+        "tip": "con todo esto는 '이 모든 일과 함께'라는 뜻으로 안부를 조심스럽게 묻는 말머리입니다."
       },
       {
-        "es": "¿Hay buses a Areguá este fin de semana?",
-        "en": "Are there buses to Areguá this weekend?",
-        "ko": "이번 주말에 아레구아행 버스가 있나요?",
-        "when": "주말 여행 전 교통편을 물을 때",
+        "es": "Gracias por preguntar. Estamos bien, gracias a Dios.",
+        "en": "Thanks for asking. We're fine, thank God.",
+        "ko": "물어봐 주셔서 고마워요. 덕분에 잘 지내요.",
+        "when": "안부 질문에 답할 때",
         "kind": "생활",
-        "blank": "buses",
-        "tip": "¿Hay...?는 '~이 있나요?'입니다. 뉴스에는 도로 폐쇄가 많으니 출발 전 최신 운행 여부를 꼭 확인하세요."
+        "blank": "preguntar",
+        "tip": "gracias a Dios는 파라과이에서 아주 흔한 안부 답변입니다. 종교와 무관하게 '다행히'라는 뜻으로 씁니다."
       },
       {
-        "es": "Gire a la derecha y siga derecho dos cuadras.",
-        "en": "Turn right and go straight for two blocks.",
-        "ko": "오른쪽으로 돌아서 두 블록 곧장 가세요.",
-        "when": "길 안내를 들을 때나 해 줄 때",
+        "es": "Ojalá que todos se encuentren a salvo esta Navidad.",
+        "en": "I hope everyone is safe this Christmas.",
+        "ko": "이번 성탄에 모두 무사하기를 바랍니다.",
+        "when": "연말 인사를 나눌 때",
         "kind": "생활",
-        "blank": "cuadras",
-        "tip": "cuadra는 한 블록입니다. 파라과이에서는 거리를 미터보다 cuadras로 말하는 경우가 많습니다."
+        "blank": "Ojalá",
+        "tip": "Ojalá que 뒤에는 접속법이 옵니다(se encuentren). 소망을 말할 때 쓰는 가장 흔한 표현입니다."
       }
     ]
   },
   "guarani": {
-    "word": "Aguyjevete",
-    "say": "아구이제베테",
-    "meaning": "정말 고맙습니다",
-    "reply": "Mba'eve",
-    "reply_ko": "별것 아니에요",
-    "use": "Aguyje보다 더 크게 고마움을 표할 때 씁니다.."
+    "word": "Iporãiterei",
+    "say": "이포라이테레이",
+    "meaning": "아주 좋아요",
+    "reply": "Che avei",
+    "reply_ko": "저도요",
+    "use": "Iporã(좋아요)에 '매우'를 뜻하는 -iterei를 붙인 말입니다. 칭찬이나 기쁜 소식에 반응할 때 씁니다."
   },
   "speaking": [
     {
-      "ko": "침수된 길을 피해 달라고 정중히 부탁하기",
-      "es": "Por favor, evite la avenida; hay agua en la calle.",
-      "en": "Please avoid the avenue; there is water on the street."
+      "ko": "달러 계좌를 만들고 싶다고 말하기",
+      "es": "Quisiera abrir una cuenta en dólares, por favor.",
+      "en": "I would like to open a dollar account, please."
     },
     {
-      "ko": "직원에게 서류를 책상에 놓아 달라고 부탁하기",
-      "es": "¿Podría dejar los documentos en mi escritorio?",
-      "en": "Could you leave the documents on my desk?"
+      "ko": "보증금을 돌려받는지 확인하기",
+      "es": "¿El depósito de garantía se devuelve al final del contrato?",
+      "en": "Is the security deposit returned at the end of the contract?"
     },
     {
-      "ko": "행인에게 버스터미널 가는 길 묻기",
-      "es": "Disculpe, ¿cómo llego a la terminal de ómnibus?",
-      "en": "Excuse me, how do I get to the bus terminal?"
+      "ko": "성탄 인사로 모두의 무사를 바라기",
+      "es": "Ojalá que todos se encuentren a salvo esta Navidad.",
+      "en": "I hope everyone is safe this Christmas."
     }
   ],
   "review": [
+    {
+      "es": "Buen día. ¿A qué hora salimos hacia la reunión?",
+      "en": "Good morning. What time do we leave for the meeting?",
+      "ko": "안녕하세요. 회의에 몇 시에 출발하나요?",
+      "when": "운전기사와 하루 일정을 확인할 때",
+      "kind": "업무",
+      "blank": "salimos",
+      "tip": "salimos는 '우리가 출발한다'는 현재형으로, 가까운 계획도 현재형으로 말합니다. hacia는 '~쪽으로'입니다.",
+      "d": "2026-12-20"
+    },
+    {
+      "es": "Por favor, evite la avenida; hay agua en la calle.",
+      "en": "Please avoid the avenue; there is water on the street.",
+      "ko": "대로는 피해 주세요. 길에 물이 찼습니다.",
+      "when": "침수된 길을 우회하라고 부탁할 때",
+      "kind": "업무",
+      "blank": "evite",
+      "tip": "evite는 usted에게 하는 명령형(evitar)으로 기사님께 정중하게 부탁할 때 어울립니다. 뒤에 por favor를 붙이면 부드러워집니다.",
+      "d": "2026-12-20"
+    },
+    {
+      "es": "¿Podría dejar los documentos en mi escritorio?",
+      "en": "Could you leave the documents on my desk?",
+      "ko": "서류를 제 책상에 두어 주시겠어요?",
+      "when": "사무실 직원에게 일을 부탁할 때",
+      "kind": "업무",
+      "blank": "escritorio",
+      "tip": "¿Podría...?는 조건법으로 '~해 주시겠어요?'라는 공손한 부탁입니다. escritorio는 책상, oficina는 사무실입니다.",
+      "d": "2026-12-20"
+    },
+    {
+      "es": "Disculpe, ¿cómo llego a la terminal de ómnibus?",
+      "en": "Excuse me, how do I get to the bus terminal?",
+      "ko": "실례합니다, 버스터미널에는 어떻게 가나요?",
+      "when": "길에서 방향을 물을 때",
+      "kind": "생활",
+      "blank": "terminal",
+      "tip": "파라과이에서는 버스를 ómnibus라고 많이 부릅니다. ¿cómo llego a...?는 길을 묻는 기본 표현입니다.",
+      "d": "2026-12-20"
+    },
+    {
+      "es": "¿Hay buses a Areguá este fin de semana?",
+      "en": "Are there buses to Areguá this weekend?",
+      "ko": "이번 주말에 아레구아행 버스가 있나요?",
+      "when": "주말 여행 전 교통편을 물을 때",
+      "kind": "생활",
+      "blank": "buses",
+      "tip": "¿Hay...?는 '~이 있나요?'입니다. 뉴스에는 도로 폐쇄가 많으니 출발 전 최신 운행 여부를 꼭 확인하세요.",
+      "d": "2026-12-20"
+    },
+    {
+      "es": "Gire a la derecha y siga derecho dos cuadras.",
+      "en": "Turn right and go straight for two blocks.",
+      "ko": "오른쪽으로 돌아서 두 블록 곧장 가세요.",
+      "when": "길 안내를 들을 때나 해 줄 때",
+      "kind": "생활",
+      "blank": "cuadras",
+      "tip": "cuadra는 한 블록입니다. 파라과이에서는 거리를 미터보다 cuadras로 말하는 경우가 많습니다.",
+      "d": "2026-12-20"
+    },
     {
       "es": "¿Gustás un tereré? Está bien fresquito.",
       "en": "Would you like a tereré? It's nice and cold.",
@@ -742,60 +802,6 @@ window.EDITION = {
       "blank": "lecciones",
       "tip": "Sería bueno + 동사원형은 부드러운 제안입니다. recoger는 '모아 담다'로, 영어로는 collect보다 capture the lessons learned가 개발협력 업계에서 굳어진 표현입니다.",
       "d": "2026-12-11"
-    },
-    {
-      "es": "Nos gustaría visitar el sitio del proyecto la próxima semana.",
-      "en": "We'd love to come out and see the project site next week.",
-      "ko": "다음 주에 사업 현장을 한번 둘러보고 싶습니다.",
-      "when": "현장 방문 일정을 처음 제안할 때",
-      "blank": "visitar",
-      "tip": "Nos gustaría + 동사원형은 Queremos보다 부드러운 희망 표현입니다. 영어로 visit the site도 맞지만, 말로는 come out and see가 더 자연스럽고 따뜻하게 들립니다.",
-      "d": "2026-12-10"
-    },
-    {
-      "es": "¿Quién nos va a acompañar durante el recorrido?",
-      "en": "Who'll be showing us around?",
-      "ko": "현장은 어느 분이 안내해 주시나요?",
-      "when": "현장 도착 전, 안내자를 확인할 때",
-      "blank": "recorrido",
-      "tip": "recorrido = 둘러보기, 순회 동선. 영어로 accompany us during the tour라고 직역하면 딱딱하고, show us around가 실제로 쓰는 말입니다.",
-      "d": "2026-12-10"
-    },
-    {
-      "es": "¿El temporal causó algún daño en las instalaciones?",
-      "en": "Did the storm do any damage to the facilities?",
-      "ko": "이번 폭풍으로 시설에 피해는 없었나요?",
-      "when": "재난 뒤 현장 상태를 먼저 물을 때",
-      "blank": "daño",
-      "tip": "temporal은 강풍과 비가 함께 오는 폭풍우로, 요즘 파라과이 뉴스에 매일 나옵니다. algún은 의문문에서 '혹시 무슨'이라는 느낌을 줍니다.",
-      "d": "2026-12-10"
-    },
-    {
-      "es": "¿Podría mostrarnos cómo se usa el equipo en la práctica?",
-      "en": "Could you walk us through how you actually use the equipment?",
-      "ko": "장비를 실제로 어떻게 쓰시는지 보여 주시겠어요?",
-      "when": "기증 장비의 활용 실태를 확인할 때",
-      "blank": "mostrarnos",
-      "tip": "mostrar + nos를 동사 뒤에 붙여 mostrarnos가 됩니다. 영어로는 show us도 되지만 단계별로 보여 달라는 뜻이면 walk us through가 딱 맞습니다.",
-      "d": "2026-12-10"
-    },
-    {
-      "es": "Me gustaría hablar también con algunos beneficiarios.",
-      "en": "I'd also like to hear from some of the people the project serves.",
-      "ko": "수혜자 몇 분과도 직접 이야기를 나눠 보고 싶습니다.",
-      "when": "담당자 설명 외에 현장 목소리를 듣고 싶을 때",
-      "blank": "beneficiarios",
-      "tip": "개발협력 영어에서도 beneficiaries를 쓰지만, 대화에서는 the people the project serves처럼 사람 중심으로 말하는 경우가 많습니다. hear from은 '의견을 듣다'라는 뜻입니다.",
-      "d": "2026-12-10"
-    },
-    {
-      "es": "Vamos a dejar constancia de esto en el informe de monitoreo.",
-      "en": "We'll make a note of this in the monitoring report.",
-      "ko": "이 내용은 모니터링 보고서에 기록해 두겠습니다.",
-      "when": "현장에서 확인한 문제를 공식화할 때",
-      "blank": "constancia",
-      "tip": "dejar constancia de = 공식 기록으로 남기다. 영어로 leave a record라고 직역하기보다 make a note of 또는 note this in the report라고 합니다.",
-      "d": "2026-12-10"
     }
   ]
 };

@@ -11,6 +11,146 @@ window.ARCHIVE = {
  ],
  "issues": [
   {
+   "issue": 20,
+   "date": "2026-12-21",
+   "note": "오늘은 콘셉시온에서 9.04m까지 오른 강 수위, 국채 성격의 재무부 단기채 발행, 대피소 보건 과제, 아르헨티나와의 대피 협의 소식을 담았습니다. 한국 쪽은 연합뉴스·코리아헤럴드 외에는 열리지 않았고 파라과이·코이카 관련 새 기사는 찾지 못했습니다. 표현 주제는 은행·집 계약 생활 표현, 그리고 인사와 안부·가족 이야기입니다.",
+   "news": [
+    {
+     "kind": "lead",
+     "tag": "수해",
+     "cat": "보건·교육·사회",
+     "date": "2026-12-20",
+     "title": "콘셉시온 파라과이강 9.04m, 역대 최고 경신…시내 중심까지 침수",
+     "summary": "일요일 콘셉시온에서 강 수위가 9.04m에 이르러 역대 기록을 깼다고 기사는 전합니다. 둑이 더는 물을 막지 못해 시내 중심가 주택이 처음으로 잠기기 시작했고 수백 명이 대피 중이며 당국은 추가 대피를 요청하고 있습니다. 기사는 이전 기록을 1983년의 8.82m로 소개했습니다.",
+     "url": "https://www.ultimahora.com/nueva-marca-historica-rio-paraguay-en-concepcion-llega-a-9-04-metros-e-inunda-el-centro",
+     "src": "Última Hora"
+    },
+    {
+     "kind": "brief",
+     "tag": "재정",
+     "cat": "경제·금융",
+     "date": "2026-12-20",
+     "title": "월요일 재무부 단기채 첫 발행, 약 5억 달러…급여 지급에도 쓸 수 있어",
+     "summary": "정부는 올해 말까지의 재원 부족을 메우려고 이번 달부터 재무부 단기채(Letras del Tesoro)를 발행합니다. 월요일 첫 발행 규모는 약 5억 달러입니다. 관련 규정은 수입을 급여 지급에도 쓸 수 있게 하며, 경제재정부는 이 차입이 2026년 재정적자에 직접 영향을 주지 않는다고 주장합니다.",
+     "url": "https://www.ultimahora.com/nueva-deuda-de-usd-500-millones-podra-usarse-incluso-para-salarios",
+     "src": "Última Hora"
+    },
+    {
+     "kind": "brief",
+     "tag": "보건",
+     "cat": "보건·교육·사회",
+     "date": "2026-12-20",
+     "title": "대피소 만원, 감염병 우려…49개 지역, 21명 사망, 진료 1만 7천 건 이상",
+     "summary": "보건 부문 집계(12월 18일 기준)로 홍수는 16개 지역 49개 지구, 34,314가구에 미쳤고 21명이 숨졌습니다. 의료 상담은 1만 7천 건을 넘었습니다. 보건부는 렙토스피라증, 뎅기열, 식중독 예방을 강화하고 있습니다.",
+     "url": "https://www.abc.com.py/nacionales/2026/12/20/el-nino-albergues-llenos-y-riesgo-de-brotes-el-desafio-sanitario-de-paraguay/",
+     "src": "ABC Color"
+    },
+    {
+     "kind": "brief",
+     "tag": "국경 협력",
+     "cat": "정치·외교",
+     "date": "2026-12-20",
+     "title": "정부, 아르헨티나와 포르모사 대피 협의…해군 순찰선 알베르디로 출항",
+     "summary": "정부는 홍수 피해 가족을 이웃 아르헨티나 도시 포르모사로 대피시키는 방안을 아르헨티나 당국과 협의 중입니다. 해군 순찰선 카피탄 카브랄이 토요일 아순시온에서 출발해 알베르디로 갔고 대기하며 대피와 물류를 지원합니다. 국방장관은 군의 역할이 자재 수령과 임시 주거 건설 지원에 한정된다고 말했습니다.",
+     "url": "https://www.lanacion.com.py/politica/2026/12/20/gobierno-coordina-con-su-par-argentino-eventual-evacuacion-de-damnificados-hacia-formosa/",
+     "src": "La Nación"
+    },
+    {
+     "kind": "brief",
+     "tag": "국경",
+     "cat": "인프라·디지털",
+     "date": "2026-12-20",
+     "title": "푸에르토 팔콘-클로린다 국경 21일 0시부터 임시 폐쇄",
+     "summary": "파라과이 쪽 통제 구역이 물에 잠겨 안전하게 국경 검사를 할 수 없어 21일 0시부터 임시 폐쇄됩니다. 이 국경은 파라과이와 아르헨티나를 산이그나시오 데 로욜라 국제교량으로 잇습니다. 다른 국경 통로도 일부 닫히거나 접근이 어렵다고 보도됩니다.",
+     "url": "https://www.ultimahora.com/paso-fronterizo-puerto-falcon-clorinda-se-cierra-temporalmente-por-inundaciones",
+     "src": "Última Hora"
+    },
+    {
+     "kind": "brief",
+     "tag": "도로",
+     "cat": "생활·일정",
+     "date": "2026-12-20",
+     "title": "아르티가스 대로 복구 월요일 착공…장관이 현장 점검",
+     "summary": "공공사업부 장관이 일요일 산티시마 트리니다드 모퉁이에서 시청 기술팀, 시공사와 착공 준비를 점검했습니다. 21일 월요일에 복구 공사가 시작됩니다. 사업비는 약 400만 달러이며 정부와 시청이 함께 진행합니다.",
+     "url": "https://www.lanacion.com.py/pais/2026/12/20/manana-inician-obras-en-la-avenida-artigas-anuncia-titular-del-mopc/",
+     "src": "La Nación"
+    },
+    {
+     "kind": "brief",
+     "tag": "위험 지역",
+     "cat": "생활·일정",
+     "date": "2026-12-20",
+     "title": "아순시온 침수 위험 지역 거주 6만 7천 명…바냐도 북·남에 집중",
+     "summary": "통계청장은 아순시온에서 침수 영향을 받을 수 있는 지역에 약 6만 7천 명이 산다고 밝혔습니다. 바냐도 노르테 3만 3천 명, 바냐도 수르 3만 명, 중간 지대 약 3천 명입니다. 이 지역에는 주택이 약 2만 채 있고 1만 8천 채가 상시 거주 중이며 약 7천 가구가 기초 필수 수요 한 가지 이상이 충족되지 않은 상태입니다.",
+     "url": "https://www.hoy.com.py/nacionales/2026/12/20/67000-personas-viven-en-zonas-de-asuncion-con-riesgo-de-inundacion-segun-el-ine",
+     "src": "Diario HOY"
+    }
+   ],
+   "context": [
+    {
+     "title": "재무부 단기채란",
+     "text": "기사에 따르면 수십 년 동안 공공 부채는 대출과 국채에 집중됐고, 정부는 이번 달부터 정부가 보증하는 단기 채무증서인 Letras del Tesoro를 발행합니다. 만기는 일정 기간 이내입니다. 발행은 올해 마지막 구간 재정 수요를 위한 것입니다. 구체적 만기와 금리는 기사 일부에만 나오므로 따로 확인이 필요합니다.",
+     "url": "https://www.ultimahora.com/nueva-deuda-de-usd-500-millones-podra-usarse-incluso-para-salarios",
+     "src": "Última Hora"
+    },
+    {
+     "title": "바냐도란",
+     "text": "바냐도(bañado)는 강변의 저지대 습지 주거지를 가리킵니다. 통계청 설명으로는 아순시온 바냐도 북쪽과 남쪽에 약 6만 3천 명이 살고 있습니다. 강이 불어날 때마다 가장 먼저 피해를 입는 곳으로 기사에서 다뤄집니다.",
+     "url": "https://www.hoy.com.py/nacionales/2026/12/20/67000-personas-viven-en-zonas-de-asuncion-con-riesgo-de-inundacion-segun-el-ine",
+     "src": "Diario HOY"
+    }
+   ],
+   "theme": "병원·은행·집 계약 생활 표현 / 인사와 안부·가족 이야기",
+   "phrases": [
+    {
+     "es": "Quisiera abrir una cuenta en dólares, por favor.",
+     "en": "I would like to open a dollar account, please.",
+     "ko": "달러 계좌를 개설하고 싶습니다.",
+     "when": "은행 창구에서 계좌를 만들 때",
+     "kind": "업무"
+    },
+    {
+     "es": "¿Qué documentos necesito para firmar el contrato de alquiler?",
+     "en": "What documents do I need to sign the rental contract?",
+     "ko": "임대 계약을 하려면 어떤 서류가 필요한가요?",
+     "when": "집을 계약하기 전에 중개인에게 물을 때",
+     "kind": "업무"
+    },
+    {
+     "es": "¿El depósito de garantía se devuelve al final del contrato?",
+     "en": "Is the security deposit returned at the end of the contract?",
+     "ko": "보증금은 계약이 끝나면 돌려받나요?",
+     "when": "계약서 조항을 확인할 때",
+     "kind": "업무"
+    },
+    {
+     "es": "¿Cómo está tu familia con todo esto del río?",
+     "en": "How is your family doing with all this river situation?",
+     "ko": "강물 때문에 가족분들은 어떻게 지내세요?",
+     "when": "재난 속에 이웃의 안부를 물을 때",
+     "kind": "생활"
+    },
+    {
+     "es": "Gracias por preguntar. Estamos bien, gracias a Dios.",
+     "en": "Thanks for asking. We're fine, thank God.",
+     "ko": "물어봐 주셔서 고마워요. 덕분에 잘 지내요.",
+     "when": "안부 질문에 답할 때",
+     "kind": "생활"
+    },
+    {
+     "es": "Ojalá que todos se encuentren a salvo esta Navidad.",
+     "en": "I hope everyone is safe this Christmas.",
+     "ko": "이번 성탄에 모두 무사하기를 바랍니다.",
+     "when": "연말 인사를 나눌 때",
+     "kind": "생활"
+    }
+   ],
+   "guarani": {
+    "word": "Iporãiterei",
+    "meaning": "아주 좋아요"
+   }
+  },
+  {
    "issue": 19,
    "date": "2026-12-20",
    "note": "오늘은 아순시온 8.07m, 콘셉시온 역대 최고 수위를 기록한 강 소식과 SMS 재난 경보, 중소기업 지원 대출, 정부 부채 소식을 담았습니다. 한국 쪽은 연합뉴스·코리아헤럴드 외에는 열리지 않았고 파라과이·코이카 관련 새 기사는 찾지 못했습니다. 표현 주제는 운전기사·사무실 일상, 그리고 주말 여행·길 묻기입니다.",
@@ -2009,6 +2149,66 @@ window.ARCHIVE = {
  ],
  "db": [
   {
+   "es": "Quisiera abrir una cuenta en dólares, por favor.",
+   "en": "I would like to open a dollar account, please.",
+   "ko": "달러 계좌를 개설하고 싶습니다.",
+   "when": "은행 창구에서 계좌를 만들 때",
+   "tip": "Quisiera는 Quiero보다 정중한 표현입니다. cuenta en dólares는 달러 계좌이고 cuenta corriente는 당좌 계좌입니다.",
+   "kind": "업무",
+   "d": "2026-12-21",
+   "theme": "병원·은행·집 계약 생활 표현 / 인사와 안부·가족 이야기"
+  },
+  {
+   "es": "¿Qué documentos necesito para firmar el contrato de alquiler?",
+   "en": "What documents do I need to sign the rental contract?",
+   "ko": "임대 계약을 하려면 어떤 서류가 필요한가요?",
+   "when": "집을 계약하기 전에 중개인에게 물을 때",
+   "tip": "alquiler는 임대, firmar는 서명하다입니다. 서류 목록은 서면으로 받아 두는 것이 안전합니다.",
+   "kind": "업무",
+   "d": "2026-12-21",
+   "theme": "병원·은행·집 계약 생활 표현 / 인사와 안부·가족 이야기"
+  },
+  {
+   "es": "¿El depósito de garantía se devuelve al final del contrato?",
+   "en": "Is the security deposit returned at the end of the contract?",
+   "ko": "보증금은 계약이 끝나면 돌려받나요?",
+   "when": "계약서 조항을 확인할 때",
+   "tip": "depósito de garantía는 보증금입니다. se devuelve는 수동의 se로 '돌려주어진다'는 뜻입니다.",
+   "kind": "업무",
+   "d": "2026-12-21",
+   "theme": "병원·은행·집 계약 생활 표현 / 인사와 안부·가족 이야기"
+  },
+  {
+   "es": "¿Cómo está tu familia con todo esto del río?",
+   "en": "How is your family doing with all this river situation?",
+   "ko": "강물 때문에 가족분들은 어떻게 지내세요?",
+   "when": "재난 속에 이웃의 안부를 물을 때",
+   "tip": "con todo esto는 '이 모든 일과 함께'라는 뜻으로 안부를 조심스럽게 묻는 말머리입니다.",
+   "kind": "생활",
+   "d": "2026-12-21",
+   "theme": "병원·은행·집 계약 생활 표현 / 인사와 안부·가족 이야기"
+  },
+  {
+   "es": "Gracias por preguntar. Estamos bien, gracias a Dios.",
+   "en": "Thanks for asking. We're fine, thank God.",
+   "ko": "물어봐 주셔서 고마워요. 덕분에 잘 지내요.",
+   "when": "안부 질문에 답할 때",
+   "tip": "gracias a Dios는 파라과이에서 아주 흔한 안부 답변입니다. 종교와 무관하게 '다행히'라는 뜻으로 씁니다.",
+   "kind": "생활",
+   "d": "2026-12-21",
+   "theme": "병원·은행·집 계약 생활 표현 / 인사와 안부·가족 이야기"
+  },
+  {
+   "es": "Ojalá que todos se encuentren a salvo esta Navidad.",
+   "en": "I hope everyone is safe this Christmas.",
+   "ko": "이번 성탄에 모두 무사하기를 바랍니다.",
+   "when": "연말 인사를 나눌 때",
+   "tip": "Ojalá que 뒤에는 접속법이 옵니다(se encuentren). 소망을 말할 때 쓰는 가장 흔한 표현입니다.",
+   "kind": "생활",
+   "d": "2026-12-21",
+   "theme": "병원·은행·집 계약 생활 표현 / 인사와 안부·가족 이야기"
+  },
+  {
    "es": "Buen día. ¿A qué hora salimos hacia la reunión?",
    "en": "Good morning. What time do we leave for the meeting?",
    "ko": "안녕하세요. 회의에 몇 시에 출발하나요?",
@@ -3200,6 +3400,12 @@ window.ARCHIVE = {
   }
  ],
  "gua": [
+  {
+   "word": "Iporãiterei",
+   "say": "이포라이테레이",
+   "meaning": "아주 좋아요",
+   "d": "2026-12-21"
+  },
   {
    "word": "Aguyjevete",
    "say": "아구이제베테",
