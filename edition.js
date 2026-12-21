@@ -1,220 +1,280 @@
 window.EDITION = {
-  "issue": 20,
-  "date": "2026-12-21",
-  "updated": "2026-12-21 06:40 (서울)",
-  "note": "오늘은 콘셉시온에서 9.04m까지 오른 강 수위, 국채 성격의 재무부 단기채 발행, 대피소 보건 과제, 아르헨티나와의 대피 협의 소식을 담았습니다. 한국 쪽은 연합뉴스·코리아헤럴드 외에는 열리지 않았고 파라과이·코이카 관련 새 기사는 찾지 못했습니다. 표현 주제는 은행·집 계약 생활 표현, 그리고 인사와 안부·가족 이야기입니다.",
+  "issue": 21,
+  "date": "2026-12-22",
+  "updated": "2026-12-22 06:40 (서울)",
+  "note": "오늘은 독일의 46만 5천 유로 인도적 지원, 피해 16만 명으로 늘어난 홍수 현황, 아순시온 수위 9.95m 전망, 성탄절 40도 넘는 폭염 예보를 담았습니다. 한국 쪽은 연합뉴스·코리아헤럴드 외에는 열리지 않았고 파라과이·코이카 관련 새 기사는 찾지 못했습니다. 표현 주제는 숫자·날짜·금액 읽기, 그리고 음식 알레르기·입맛입니다.",
   "lead": {
-    "tag": "수해",
-    "cat": "보건·교육·사회",
-    "date": "2026-12-20",
-    "title": "콘셉시온 파라과이강 9.04m, 역대 최고 경신…시내 중심까지 침수",
-    "summary": "일요일 콘셉시온에서 강 수위가 9.04m에 이르러 역대 기록을 깼다고 기사는 전합니다. 둑이 더는 물을 막지 못해 시내 중심가 주택이 처음으로 잠기기 시작했고 수백 명이 대피 중이며 당국은 추가 대피를 요청하고 있습니다. 기사는 이전 기록을 1983년의 8.82m로 소개했습니다.",
-    "memo": "전날 ABC 기사는 이전 기록을 1992년 8.66m라고 보도해 매체마다 기준이 달랐습니다. 기록 비교는 공식 수문 자료를 따로 확인해야 합니다. 현지 협력 기관과 단원 소식은 지역별로 연락해 확인하면 좋겠습니다(추측).",
+    "tag": "국제 지원",
+    "cat": "공여기관",
+    "date": "2026-12-21",
+    "title": "독일, 파라과이 홍수 지원에 46만 5천 유로…정수 필터·텐트·모기장",
+    "summary": "독일 대사관은 21일 홍수 피해자 지원에 모두 46만 5천 유로를 쓰겠다고 밝혔습니다. 물품은 정수 필터, 텐트, 모기장 등입니다. 지원은 독일연방 기술지원청이 제공하고 유럽연합 시민보호 메커니즘을 통해 전달됩니다. 같은 기사는 비상사태청 집계로 피해 가구가 40,769가구라고 전했고 대만, 미국, 이스라엘, 아랍에미리트도 지원 의사를 밝혔다고 언급했습니다.",
+    "memo": "공여국별 지원이 늘면서 현물 지원의 중복과 배분 조정이 중요해집니다(추측). 한국 쪽 지원 소식은 이 기사에서는 확인되지 않았습니다. 공여기관 협의에서는 어떤 물품이 부족한지 먼저 물어보면 좋겠습니다.",
     "sources": [
       {
-        "name": "Última Hora",
-        "url": "https://www.ultimahora.com/nueva-marca-historica-rio-paraguay-en-concepcion-llega-a-9-04-metros-e-inunda-el-centro"
+        "name": "La Nación",
+        "url": "https://www.lanacion.com.py/politica/2026/12/21/alemania-destina-465000-euros-en-ayuda-humanitaria-para-paraguay/"
       }
     ]
   },
   "briefs": [
     {
-      "tag": "재정",
-      "cat": "경제·금융",
-      "date": "2026-12-20",
-      "title": "월요일 재무부 단기채 첫 발행, 약 5억 달러…급여 지급에도 쓸 수 있어",
-      "summary": "정부는 올해 말까지의 재원 부족을 메우려고 이번 달부터 재무부 단기채(Letras del Tesoro)를 발행합니다. 월요일 첫 발행 규모는 약 5억 달러입니다. 관련 규정은 수입을 급여 지급에도 쓸 수 있게 하며, 경제재정부는 이 차입이 2026년 재정적자에 직접 영향을 주지 않는다고 주장합니다.",
-      "source": {
-        "name": "Última Hora",
-        "url": "https://www.ultimahora.com/nueva-deuda-de-usd-500-millones-podra-usarse-incluso-para-salarios"
-      }
-    },
-    {
-      "tag": "보건",
+      "tag": "피해 집계",
       "cat": "보건·교육·사회",
-      "date": "2026-12-20",
-      "title": "대피소 만원, 감염병 우려…49개 지역, 21명 사망, 진료 1만 7천 건 이상",
-      "summary": "보건 부문 집계(12월 18일 기준)로 홍수는 16개 지역 49개 지구, 34,314가구에 미쳤고 21명이 숨졌습니다. 의료 상담은 1만 7천 건을 넘었습니다. 보건부는 렙토스피라증, 뎅기열, 식중독 예방을 강화하고 있습니다.",
-      "source": {
-        "name": "ABC Color",
-        "url": "https://www.abc.com.py/nacionales/2026/12/20/el-nino-albergues-llenos-y-riesgo-de-brotes-el-desafio-sanitario-de-paraguay/"
-      }
-    },
-    {
-      "tag": "국경 협력",
-      "cat": "정치·외교",
-      "date": "2026-12-20",
-      "title": "정부, 아르헨티나와 포르모사 대피 협의…해군 순찰선 알베르디로 출항",
-      "summary": "정부는 홍수 피해 가족을 이웃 아르헨티나 도시 포르모사로 대피시키는 방안을 아르헨티나 당국과 협의 중입니다. 해군 순찰선 카피탄 카브랄이 토요일 아순시온에서 출발해 알베르디로 갔고 대기하며 대피와 물류를 지원합니다. 국방장관은 군의 역할이 자재 수령과 임시 주거 건설 지원에 한정된다고 말했습니다.",
+      "date": "2026-12-21",
+      "title": "홍수 피해 약 4만 1천 가구·16만 명…아순시온에서만 1만 2천 가구 대피",
+      "summary": "비상사태청은 21일 피해 가구가 약 4만 1천 가구, 16만 명이라고 밝혔습니다. 집을 떠난 대피 가구와 물에 둘러싸였지만 집에 남은 피해 가구를 모두 포함한 수치입니다. 아순시온에서는 약 1만 2천 가구가 집을 떠나 일주일 전의 두 배가 됐고, 대피는 중산층·중상류층 지역으로도 번졌습니다. 강은 이날 8.50m로 재난 수준입니다.",
       "source": {
         "name": "La Nación",
-        "url": "https://www.lanacion.com.py/politica/2026/12/20/gobierno-coordina-con-su-par-argentino-eventual-evacuacion-de-damnificados-hacia-formosa/"
+        "url": "https://www.lanacion.com.py/politica/2026/12/21/inundaciones-afectan-a-160000-personas-y-ponen-en-alerta-a-varias-ciudades/"
       }
     },
     {
-      "tag": "국경",
-      "cat": "인프라·디지털",
-      "date": "2026-12-20",
-      "title": "푸에르토 팔콘-클로린다 국경 21일 0시부터 임시 폐쇄",
-      "summary": "파라과이 쪽 통제 구역이 물에 잠겨 안전하게 국경 검사를 할 수 없어 21일 0시부터 임시 폐쇄됩니다. 이 국경은 파라과이와 아르헨티나를 산이그나시오 데 로욜라 국제교량으로 잇습니다. 다른 국경 통로도 일부 닫히거나 접근이 어렵다고 보도됩니다.",
-      "source": {
-        "name": "Última Hora",
-        "url": "https://www.ultimahora.com/paso-fronterizo-puerto-falcon-clorinda-se-cierra-temporalmente-por-inundaciones"
-      }
-    },
-    {
-      "tag": "도로",
-      "cat": "생활·일정",
-      "date": "2026-12-20",
-      "title": "아르티가스 대로 복구 월요일 착공…장관이 현장 점검",
-      "summary": "공공사업부 장관이 일요일 산티시마 트리니다드 모퉁이에서 시청 기술팀, 시공사와 착공 준비를 점검했습니다. 21일 월요일에 복구 공사가 시작됩니다. 사업비는 약 400만 달러이며 정부와 시청이 함께 진행합니다.",
-      "source": {
-        "name": "La Nación",
-        "url": "https://www.lanacion.com.py/pais/2026/12/20/manana-inician-obras-en-la-avenida-artigas-anuncia-titular-del-mopc/"
-      }
-    },
-    {
-      "tag": "위험 지역",
-      "cat": "생활·일정",
-      "date": "2026-12-20",
-      "title": "아순시온 침수 위험 지역 거주 6만 7천 명…바냐도 북·남에 집중",
-      "summary": "통계청장은 아순시온에서 침수 영향을 받을 수 있는 지역에 약 6만 7천 명이 산다고 밝혔습니다. 바냐도 노르테 3만 3천 명, 바냐도 수르 3만 명, 중간 지대 약 3천 명입니다. 이 지역에는 주택이 약 2만 채 있고 1만 8천 채가 상시 거주 중이며 약 7천 가구가 기초 필수 수요 한 가지 이상이 충족되지 않은 상태입니다.",
+      "tag": "투자 분쟁",
+      "cat": "경제·금융",
+      "date": "2026-12-21",
+      "title": "영국 에너지 기업 아토메, 국제투자분쟁해결센터에 중재 신청 예고…'마지막 기회'",
+      "summary": "아토메는 3개월의 우호적 협의 기간이 끝났다며 6월 특별 전력 공급 제도를 폐지한 파라과이에 대해 중재를 신청할 수 있다고 밝혔습니다. 1월 중순에 국제투자분쟁해결센터(ICSID)에 신청서를 낼 계획이며 상당한 손해배상을 청구할 방침입니다. 그 전에 정부가 합의안을 낼 '마지막 기회'를 주겠다고 했습니다.",
       "source": {
         "name": "Diario HOY",
-        "url": "https://www.hoy.com.py/nacionales/2026/12/20/67000-personas-viven-en-zonas-de-asuncion-con-riesgo-de-inundacion-segun-el-ine"
+        "url": "https://www.hoy.com.py/nacionales/2026/12/21/atome-anuncia-arbitraje-contra-paraguay-pero-da-una-ultima-oportunidad"
+      }
+    },
+    {
+      "tag": "수출",
+      "cat": "경제·금융",
+      "date": "2026-12-21",
+      "title": "마킬라 수출 11월까지 14.3억 달러, 사상 최고…작년보다 23% 증가",
+      "summary": "마킬라 수출업 위원회는 1~11월 수출이 14억 3천만 달러로 전년 같은 기간보다 23% 늘었다고 밝혔습니다. 자동차 부품이 30%로 가장 많고 의류·섬유 16%, 음료, 알루미늄이 뒤를 이었습니다. 11월 말 일자리는 35,840개이고 11월 한 달 수출은 1억 3,100만 달러입니다.",
+      "source": {
+        "name": "La Nación",
+        "url": "https://www.lanacion.com.py/negocios/2026/12/21/maquila-alcanza-exportaciones-record-por-usd-1430-millones-y-crece-un-23-hasta-noviembre/"
+      }
+    },
+    {
+      "tag": "수위 전망",
+      "cat": "생활·일정",
+      "date": "2026-12-21",
+      "title": "아순시온 강 28일 9.95m 전망…1983년 기록 9.01m 넘고 1만 5천 명 이주 가능",
+      "summary": "대통령실이 공개한 수문 모델은 12월 28일 아순시온에서 최고 9.95m를 예상합니다. 1983년 기록 9.01m를 약 1m 넘는 수치입니다. 21일 아침 수위는 8.50m였고 시는 코스타네라 전역의 세 번째 대규모 대피를 경고했습니다. 주말에 다시 폭풍이 오면 유량이 더 늘 수 있다고 합니다.",
+      "source": {
+        "name": "ABC Color",
+        "url": "https://www.abc.com.py/nacionales/2026/12/21/rio-paraguay-amenaza-con-llegar-a-995-metros-y-obligaria-a-reubicar-a-15000-personas-en-asuncion/"
+      }
+    },
+    {
+      "tag": "폭염",
+      "cat": "생활·일정",
+      "date": "2026-12-21",
+      "title": "성탄 연휴 최고 42~43도 폭염 예보…22~25일 고온 다습",
+      "summary": "기상수문청은 22일부터 25일까지 최고기온이 42~43도에 이르고 습도가 높아 체감온도는 더 오를 것이라는 특별 보고서를 냈습니다. 노체부에나와 성탄절에 전국이 영향을 받아 폭염이 될 수 있습니다. 북쪽에서 중간 정도의 강한 바람이 불고 비 가능성은 낮습니다.",
+      "source": {
+        "name": "La Nación",
+        "url": "https://www.lanacion.com.py/pais/2026/12/21/meteorologia-pronostica-maximas-de-hasta-43-grados-y-posible-ola-de-calor-durante-navidad/"
+      }
+    },
+    {
+      "tag": "물가",
+      "cat": "생활·일정",
+      "date": "2026-12-21",
+      "title": "수입 과일·채소 공급 우려…연말 수요 앞두고 가격 오를 수 있어",
+      "summary": "청과 수입상 단체는 수입 제한과 물류 어려움으로 아바스토 시장의 청과 물량이 걱정이라고 밝혔습니다. 연말 수요가 늘어 소비자 가격에도 영향이 있을 수 있다고 경고했습니다.",
+      "source": {
+        "name": "ABC Color",
+        "url": "https://www.abc.com.py/economia/2026/12/21/que-pasa-con-las-frutas-y-verduras-importadores-advierten-sobre-el-abastecimiento/"
       }
     }
   ],
   "context": [
     {
-      "title": "재무부 단기채란",
-      "text": "기사에 따르면 수십 년 동안 공공 부채는 대출과 국채에 집중됐고, 정부는 이번 달부터 정부가 보증하는 단기 채무증서인 Letras del Tesoro를 발행합니다. 만기는 일정 기간 이내입니다. 발행은 올해 마지막 구간 재정 수요를 위한 것입니다. 구체적 만기와 금리는 기사 일부에만 나오므로 따로 확인이 필요합니다.",
+      "title": "ICSID 중재란",
+      "text": "기사에 따르면 아토메는 국제투자분쟁해결센터(CIADI, ICSID)에 중재를 신청하겠다고 했습니다. 이 센터는 외국인 투자자와 국가 사이의 분쟁을 다룹니다. 이번 분쟁은 6월 특별 전력 공급 제도 폐지가 발단입니다. 실제 신청과 결과는 아직 정해지지 않았습니다.",
       "source": {
-        "name": "Última Hora",
-        "url": "https://www.ultimahora.com/nueva-deuda-de-usd-500-millones-podra-usarse-incluso-para-salarios"
+        "name": "Diario HOY",
+        "url": "https://www.hoy.com.py/nacionales/2026/12/21/atome-anuncia-arbitraje-contra-paraguay-pero-da-una-ultima-oportunidad"
       }
     },
     {
-      "title": "바냐도란",
-      "text": "바냐도(bañado)는 강변의 저지대 습지 주거지를 가리킵니다. 통계청 설명으로는 아순시온 바냐도 북쪽과 남쪽에 약 6만 3천 명이 살고 있습니다. 강이 불어날 때마다 가장 먼저 피해를 입는 곳으로 기사에서 다뤄집니다.",
+      "title": "수치로 보는 홍수 피해",
+      "text": "비상사태청 집계가 독일 지원 기사에서는 40,769가구, 다른 기사에서는 약 4만 1천 가구와 16만 명으로 나옵니다. 이처럼 같은 날 기사끼리 표현이 다릅니다. 반올림 차이일 수 있으나 집계 기준 시점이 다를 수 있어 공식 발표를 따로 확인해야 합니다.",
       "source": {
-        "name": "Diario HOY",
-        "url": "https://www.hoy.com.py/nacionales/2026/12/20/67000-personas-viven-en-zonas-de-asuncion-con-riesgo-de-inundacion-segun-el-ine"
+        "name": "La Nación",
+        "url": "https://www.lanacion.com.py/politica/2026/12/21/inundaciones-afectan-a-160000-personas-y-ponen-en-alerta-a-varias-ciudades/"
       }
     }
   ],
   "watch": [
     {
-      "title": "콘셉시온 수위와 대피",
-      "text": "9.04m 이후 수위와 대피 규모가 어떻게 바뀌는지 봅니다.",
+      "title": "아순시온 수위 28일 전망",
+      "text": "9.95m 전망이 맞는지 보고 대피 규모를 확인합니다.",
       "source": {
-        "name": "Última Hora",
-        "url": "https://www.ultimahora.com/nueva-marca-historica-rio-paraguay-en-concepcion-llega-a-9-04-metros-e-inunda-el-centro"
+        "name": "ABC Color",
+        "url": "https://www.abc.com.py/nacionales/2026/12/21/rio-paraguay-amenaza-con-llegar-a-995-metros-y-obligaria-a-reubicar-a-15000-personas-en-asuncion/"
       }
     },
     {
-      "title": "포르모사 대피 협의",
-      "text": "아르헨티나와의 대피 협의가 실제로 이어지는지 확인합니다.",
+      "title": "아토메 중재 신청",
+      "text": "1월 중순 신청 전에 정부가 합의안을 내는지 봅니다.",
+      "source": {
+        "name": "Diario HOY",
+        "url": "https://www.hoy.com.py/nacionales/2026/12/21/atome-anuncia-arbitraje-contra-paraguay-pero-da-una-ultima-oportunidad"
+      }
+    },
+    {
+      "title": "성탄 폭염",
+      "text": "42~43도 예보가 대피소 보건 문제에 어떤 영향을 주는지 봅니다.",
       "source": {
         "name": "La Nación",
-        "url": "https://www.lanacion.com.py/politica/2026/12/20/gobierno-coordina-con-su-par-argentino-eventual-evacuacion-de-damnificados-hacia-formosa/"
-      }
-    },
-    {
-      "title": "국경 폐쇄 기간",
-      "text": "푸에르토 팔콘 폐쇄가 언제 풀리는지 봅니다.",
-      "source": {
-        "name": "Última Hora",
-        "url": "https://www.ultimahora.com/paso-fronterizo-puerto-falcon-clorinda-se-cierra-temporalmente-por-inundaciones"
+        "url": "https://www.lanacion.com.py/pais/2026/12/21/meteorologia-pronostica-maximas-de-hasta-43-grados-y-posible-ola-de-calor-durante-navidad/"
       }
     }
   ],
   "phrases": {
-    "theme": "병원·은행·집 계약 생활 표현 / 인사와 안부·가족 이야기",
-    "intro": "은행 계좌와 임대 계약에서 쓰는 세 문장과, 재난 속에서 안부와 연말 인사를 나누는 세 문장입니다.",
+    "theme": "숫자·날짜·금액 읽기 / 음식 알레르기·입맛",
+    "intro": "금액과 날짜, 시간을 말하고 확인하는 세 문장과, 식당에서 알레르기와 입맛을 전하는 세 문장입니다.",
     "items": [
       {
-        "es": "Quisiera abrir una cuenta en dólares, por favor.",
-        "en": "I would like to open a dollar account, please.",
-        "ko": "달러 계좌를 개설하고 싶습니다.",
-        "when": "은행 창구에서 계좌를 만들 때",
+        "es": "El total asciende a ciento veinte millones de guaraníes.",
+        "en": "The total comes to one hundred twenty million guaraníes.",
+        "ko": "합계는 1억 2천만 과라니입니다.",
+        "when": "예산이나 금액을 구두로 확인할 때",
         "kind": "업무",
-        "blank": "cuenta",
-        "tip": "Quisiera는 Quiero보다 정중한 표현입니다. cuenta en dólares는 달러 계좌이고 cuenta corriente는 당좌 계좌입니다."
+        "blank": "asciende",
+        "tip": "ascender a는 '(합계가) ~에 이르다'입니다. 억 단위는 millones로 세어 ciento veinte millones처럼 말합니다."
       },
       {
-        "es": "¿Qué documentos necesito para firmar el contrato de alquiler?",
-        "en": "What documents do I need to sign the rental contract?",
-        "ko": "임대 계약을 하려면 어떤 서류가 필요한가요?",
-        "when": "집을 계약하기 전에 중개인에게 물을 때",
+        "es": "La reunión es el martes veintidós a las diez y media.",
+        "en": "The meeting is on Tuesday the twenty-second at ten thirty.",
+        "ko": "회의는 22일 화요일 10시 30분입니다.",
+        "when": "날짜와 시간을 확인할 때",
         "kind": "업무",
-        "blank": "contrato",
-        "tip": "alquiler는 임대, firmar는 서명하다입니다. 서류 목록은 서면으로 받아 두는 것이 안전합니다."
+        "blank": "veintidós",
+        "tip": "날짜는 el + 요일 + 숫자로 말합니다. y media는 '30분', y cuarto는 '15분'입니다."
       },
       {
-        "es": "¿El depósito de garantía se devuelve al final del contrato?",
-        "en": "Is the security deposit returned at the end of the contract?",
-        "ko": "보증금은 계약이 끝나면 돌려받나요?",
-        "when": "계약서 조항을 확인할 때",
+        "es": "¿Me puede repetir la cifra más despacio, por favor?",
+        "en": "Can you repeat the figure more slowly, please?",
+        "ko": "그 숫자를 더 천천히 다시 말씀해 주시겠어요?",
+        "when": "숫자를 잘못 들었을 때",
         "kind": "업무",
-        "blank": "depósito",
-        "tip": "depósito de garantía는 보증금입니다. se devuelve는 수동의 se로 '돌려주어진다'는 뜻입니다."
+        "blank": "cifra",
+        "tip": "más despacio는 '더 천천히'입니다. 큰 숫자는 메모하며 되묻는 것이 실수를 줄입니다."
       },
       {
-        "es": "¿Cómo está tu familia con todo esto del río?",
-        "en": "How is your family doing with all this river situation?",
-        "ko": "강물 때문에 가족분들은 어떻게 지내세요?",
-        "when": "재난 속에 이웃의 안부를 물을 때",
+        "es": "Soy alérgico a los mariscos. ¿Este plato los lleva?",
+        "en": "I'm allergic to shellfish. Does this dish contain them?",
+        "ko": "저는 해산물 알레르기가 있어요. 이 요리에 들어가나요?",
+        "when": "식당에서 알레르기를 알릴 때",
         "kind": "생활",
-        "blank": "familia",
-        "tip": "con todo esto는 '이 모든 일과 함께'라는 뜻으로 안부를 조심스럽게 묻는 말머리입니다."
+        "blank": "alérgico",
+        "tip": "alérgico a + 명사입니다. 여성이면 alérgica입니다. llevar는 음식에 '들어 있다'는 뜻으로도 씁니다."
       },
       {
-        "es": "Gracias por preguntar. Estamos bien, gracias a Dios.",
-        "en": "Thanks for asking. We're fine, thank God.",
-        "ko": "물어봐 주셔서 고마워요. 덕분에 잘 지내요.",
-        "when": "안부 질문에 답할 때",
+        "es": "No como carne de cerdo. ¿Podría pedirlo sin eso?",
+        "en": "I don't eat pork. Could I order it without that?",
+        "ko": "저는 돼지고기를 안 먹어요. 그것 없이 주문할 수 있나요?",
+        "when": "메뉴에서 재료를 빼 달라고 할 때",
         "kind": "생활",
-        "blank": "preguntar",
-        "tip": "gracias a Dios는 파라과이에서 아주 흔한 안부 답변입니다. 종교와 무관하게 '다행히'라는 뜻으로 씁니다."
+        "blank": "cerdo",
+        "tip": "sin + 명사로 '~ 없이'를 말합니다. 파라과이 음식에는 고기가 많이 들어가 미리 묻는 편이 안전합니다."
       },
       {
-        "es": "Ojalá que todos se encuentren a salvo esta Navidad.",
-        "en": "I hope everyone is safe this Christmas.",
-        "ko": "이번 성탄에 모두 무사하기를 바랍니다.",
-        "when": "연말 인사를 나눌 때",
+        "es": "Me gusta, pero prefiero que no sea muy picante.",
+        "en": "I like it, but I'd prefer it not to be very spicy.",
+        "ko": "맛있지만 너무 맵지 않았으면 좋겠어요.",
+        "when": "입맛을 말하며 조절을 부탁할 때",
         "kind": "생활",
-        "blank": "Ojalá",
-        "tip": "Ojalá que 뒤에는 접속법이 옵니다(se encuentren). 소망을 말할 때 쓰는 가장 흔한 표현입니다."
+        "blank": "picante",
+        "tip": "prefiero que 뒤에는 접속법(sea)이 옵니다. 한국 음식의 매운맛 표현에도 muy picante를 그대로 씁니다."
       }
     ]
   },
   "guarani": {
-    "word": "Iporãiterei",
-    "say": "이포라이테레이",
-    "meaning": "아주 좋아요",
-    "reply": "Che avei",
-    "reply_ko": "저도요",
-    "use": "Iporã(좋아요)에 '매우'를 뜻하는 -iterei를 붙인 말입니다. 칭찬이나 기쁜 소식에 반응할 때 씁니다."
+    "word": "Heẽ",
+    "say": "헤엥",
+    "meaning": "네(긍정)",
+    "reply": "Nahániri",
+    "reply_ko": "아니요",
+    "use": "과라니어의 '네'와 '아니요'입니다. 스페인어 sí, no와 섞어 일상에서 자주 씁니다."
   },
   "speaking": [
     {
-      "ko": "달러 계좌를 만들고 싶다고 말하기",
-      "es": "Quisiera abrir una cuenta en dólares, por favor.",
-      "en": "I would like to open a dollar account, please."
+      "ko": "합계 금액을 확인해 말하기",
+      "es": "El total asciende a ciento veinte millones de guaraníes.",
+      "en": "The total comes to one hundred twenty million guaraníes."
     },
     {
-      "ko": "보증금을 돌려받는지 확인하기",
-      "es": "¿El depósito de garantía se devuelve al final del contrato?",
-      "en": "Is the security deposit returned at the end of the contract?"
+      "ko": "숫자를 더 천천히 다시 말해 달라고 부탁하기",
+      "es": "¿Me puede repetir la cifra más despacio, por favor?",
+      "en": "Can you repeat the figure more slowly, please?"
     },
     {
-      "ko": "성탄 인사로 모두의 무사를 바라기",
-      "es": "Ojalá que todos se encuentren a salvo esta Navidad.",
-      "en": "I hope everyone is safe this Christmas."
+      "ko": "식당에서 해산물 알레르기 알리기",
+      "es": "Soy alérgico a los mariscos. ¿Este plato los lleva?",
+      "en": "I'm allergic to shellfish. Does this dish contain them?"
     }
   ],
   "review": [
+    {
+      "es": "Quisiera abrir una cuenta en dólares, por favor.",
+      "en": "I would like to open a dollar account, please.",
+      "ko": "달러 계좌를 개설하고 싶습니다.",
+      "when": "은행 창구에서 계좌를 만들 때",
+      "kind": "업무",
+      "blank": "cuenta",
+      "tip": "Quisiera는 Quiero보다 정중한 표현입니다. cuenta en dólares는 달러 계좌이고 cuenta corriente는 당좌 계좌입니다.",
+      "d": "2026-12-21"
+    },
+    {
+      "es": "¿Qué documentos necesito para firmar el contrato de alquiler?",
+      "en": "What documents do I need to sign the rental contract?",
+      "ko": "임대 계약을 하려면 어떤 서류가 필요한가요?",
+      "when": "집을 계약하기 전에 중개인에게 물을 때",
+      "kind": "업무",
+      "blank": "contrato",
+      "tip": "alquiler는 임대, firmar는 서명하다입니다. 서류 목록은 서면으로 받아 두는 것이 안전합니다.",
+      "d": "2026-12-21"
+    },
+    {
+      "es": "¿El depósito de garantía se devuelve al final del contrato?",
+      "en": "Is the security deposit returned at the end of the contract?",
+      "ko": "보증금은 계약이 끝나면 돌려받나요?",
+      "when": "계약서 조항을 확인할 때",
+      "kind": "업무",
+      "blank": "depósito",
+      "tip": "depósito de garantía는 보증금입니다. se devuelve는 수동의 se로 '돌려주어진다'는 뜻입니다.",
+      "d": "2026-12-21"
+    },
+    {
+      "es": "¿Cómo está tu familia con todo esto del río?",
+      "en": "How is your family doing with all this river situation?",
+      "ko": "강물 때문에 가족분들은 어떻게 지내세요?",
+      "when": "재난 속에 이웃의 안부를 물을 때",
+      "kind": "생활",
+      "blank": "familia",
+      "tip": "con todo esto는 '이 모든 일과 함께'라는 뜻으로 안부를 조심스럽게 묻는 말머리입니다.",
+      "d": "2026-12-21"
+    },
+    {
+      "es": "Gracias por preguntar. Estamos bien, gracias a Dios.",
+      "en": "Thanks for asking. We're fine, thank God.",
+      "ko": "물어봐 주셔서 고마워요. 덕분에 잘 지내요.",
+      "when": "안부 질문에 답할 때",
+      "kind": "생활",
+      "blank": "preguntar",
+      "tip": "gracias a Dios는 파라과이에서 아주 흔한 안부 답변입니다. 종교와 무관하게 '다행히'라는 뜻으로 씁니다.",
+      "d": "2026-12-21"
+    },
+    {
+      "es": "Ojalá que todos se encuentren a salvo esta Navidad.",
+      "en": "I hope everyone is safe this Christmas.",
+      "ko": "이번 성탄에 모두 무사하기를 바랍니다.",
+      "when": "연말 인사를 나눌 때",
+      "kind": "생활",
+      "blank": "Ojalá",
+      "tip": "Ojalá que 뒤에는 접속법이 옵니다(se encuentren). 소망을 말할 때 쓰는 가장 흔한 표현입니다.",
+      "d": "2026-12-21"
+    },
     {
       "es": "Buen día. ¿A qué hora salimos hacia la reunión?",
       "en": "Good morning. What time do we leave for the meeting?",
@@ -748,60 +808,6 @@ window.EDITION = {
       "blank": "alternativa",
       "tip": "거절만 하고 끝내지 말고 이 문장으로 마무리하면 관계가 상하지 않습니다. 영어로 search an alternative라고 직역하기보다 look at other options라고 합니다.",
       "d": "2026-12-12"
-    },
-    {
-      "es": "¿Podría darnos un panorama de los principales resultados del proyecto?",
-      "en": "Could you give us an overview of the project's main results?",
-      "ko": "사업의 주요 성과를 간단히 짚어 주시겠어요?",
-      "when": "성과 보고 회의를 시작할 때",
-      "blank": "resultados",
-      "tip": "panorama = 전체 그림, 개요. 영어로 give us a panorama라고 하지 않고 give us an overview 또는 take us through the main results라고 합니다.",
-      "d": "2026-12-11"
-    },
-    {
-      "es": "Comparado con la línea de base, el indicador mejoró un 15 %.",
-      "en": "That's a 15 percent improvement over the baseline.",
-      "ko": "기초선과 비교하면 지표가 15% 좋아졌습니다.",
-      "when": "수치로 성과를 보고할 때",
-      "blank": "indicador",
-      "tip": "línea de base = 기초선(baseline). 파라과이 문서에는 de 없이 línea base도 자주 보입니다. 영어는 the indicator improved by 15%보다 a 15 percent improvement over the baseline이 보고에서 자연스럽습니다.",
-      "d": "2026-12-11"
-    },
-    {
-      "es": "El temporal retrasó algunas actividades, pero mantenemos el cronograma general.",
-      "en": "The storm set a few activities back, but we're still on track overall.",
-      "ko": "폭풍으로 일부 활동이 늦어졌지만 전체 일정은 지키고 있습니다.",
-      "when": "외부 요인으로 생긴 지연을 설명할 때",
-      "blank": "cronograma",
-      "tip": "cronograma = 일정표, retrasar = 늦추다. 영어로 we maintain the general schedule이라고 직역하면 어색하고, still on track overall이 실제로 쓰는 말입니다.",
-      "d": "2026-12-11"
-    },
-    {
-      "es": "¿Qué factores explican que no se haya alcanzado la meta?",
-      "en": "What do you think kept us from hitting the target?",
-      "ko": "목표에 못 미친 이유가 뭐라고 보세요?",
-      "when": "달성률이 낮은 지표를 짚을 때",
-      "blank": "meta",
-      "tip": "explicar que 뒤에 부정 사실이 오면 접속법(se haya alcanzado)을 씁니다. 영어로 What factors explain...은 보고서 문체라, 회의에서는 What kept us from...? 또는 What got in the way?라고 묻습니다.",
-      "d": "2026-12-11"
-    },
-    {
-      "es": "El mantenimiento de los equipos será clave para la sostenibilidad.",
-      "en": "Keeping the equipment well maintained will be key to sustainability.",
-      "ko": "장비를 꾸준히 유지보수하는 것이 지속가능성의 핵심입니다.",
-      "when": "기자재 지원 사업을 평가할 때",
-      "blank": "mantenimiento",
-      "tip": "오늘 IPS 장비 감사 기사와 바로 이어지는 문장입니다. ser clave para = ~에 핵심이다. 영어도 be key to 다음에 명사나 -ing가 옵니다.",
-      "d": "2026-12-11"
-    },
-    {
-      "es": "Sería bueno recoger las lecciones aprendidas en la evaluación final.",
-      "en": "It'd be good to capture the lessons learned in the final evaluation.",
-      "ko": "최종 평가에 이번 사업에서 얻은 교훈도 정리해 두면 좋겠습니다.",
-      "when": "평가 범위를 협의할 때",
-      "blank": "lecciones",
-      "tip": "Sería bueno + 동사원형은 부드러운 제안입니다. recoger는 '모아 담다'로, 영어로는 collect보다 capture the lessons learned가 개발협력 업계에서 굳어진 표현입니다.",
-      "d": "2026-12-11"
     }
   ]
 };
