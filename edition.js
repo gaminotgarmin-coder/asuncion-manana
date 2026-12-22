@@ -1,220 +1,280 @@
 window.EDITION = {
-  "issue": 21,
-  "date": "2026-12-22",
-  "updated": "2026-12-22 06:40 (서울)",
-  "note": "오늘은 독일의 46만 5천 유로 인도적 지원, 피해 16만 명으로 늘어난 홍수 현황, 아순시온 수위 9.95m 전망, 성탄절 40도 넘는 폭염 예보를 담았습니다. 한국 쪽은 연합뉴스·코리아헤럴드 외에는 열리지 않았고 파라과이·코이카 관련 새 기사는 찾지 못했습니다. 표현 주제는 숫자·날짜·금액 읽기, 그리고 음식 알레르기·입맛입니다.",
+  "issue": 22,
+  "date": "2026-12-23",
+  "updated": "2026-12-23 06:40 (서울)",
+  "note": "오늘은 대만 대사관의 2027년 장학생 모집, 2027년 초 20억 달러 국제채 발행 계획, 중앙은행의 대출 재조정 조치, 콘셉시온 상수도 중단 소식을 담았습니다. 한국 쪽은 연합뉴스·코리아헤럴드 외에는 열리지 않았고 파라과이·코이카 관련 새 기사는 찾지 못했습니다. 표현 주제는 동의와 반대 표현, 그리고 휴대폰·인터넷·배달입니다.",
   "lead": {
-    "tag": "국제 지원",
+    "tag": "장학",
     "cat": "공여기관",
-    "date": "2026-12-21",
-    "title": "독일, 파라과이 홍수 지원에 46만 5천 유로…정수 필터·텐트·모기장",
-    "summary": "독일 대사관은 21일 홍수 피해자 지원에 모두 46만 5천 유로를 쓰겠다고 밝혔습니다. 물품은 정수 필터, 텐트, 모기장 등입니다. 지원은 독일연방 기술지원청이 제공하고 유럽연합 시민보호 메커니즘을 통해 전달됩니다. 같은 기사는 비상사태청 집계로 피해 가구가 40,769가구라고 전했고 대만, 미국, 이스라엘, 아랍에미리트도 지원 의사를 밝혔다고 언급했습니다.",
-    "memo": "공여국별 지원이 늘면서 현물 지원의 중복과 배분 조정이 중요해집니다(추측). 한국 쪽 지원 소식은 이 기사에서는 확인되지 않았습니다. 공여기관 협의에서는 어떤 물품이 부족한지 먼저 물어보면 좋겠습니다.",
+    "date": "2026-12-22",
+    "title": "대만 대사관, 2027학년도 학·석·박사 장학생 모집…학부 5개·대학원 30개 과정",
+    "summary": "대만 대사관이 경제재정부, 교육과학부와 함께 2027학년도 장학생 모집을 열었다고 밝혔습니다. 대상은 과학·기술·공학·수학(STEM), 보건 등 전략 분야입니다. 학부 5개와 대학원 30개 과정(석사 27, 박사 3)이 있고 온라인 접수는 2월 3일까지입니다. 기사는 1991년부터 대만 정부가 장학 지원을 해 왔다고도 소개합니다.",
+    "memo": "다른 공여국의 장학 프로그램은 현지 인재 육성 사업을 설계할 때 비교 대상이 됩니다(추측). 한국 쪽 장학·연수 소식은 이 기사에서는 확인되지 않았습니다.",
     "sources": [
       {
-        "name": "La Nación",
-        "url": "https://www.lanacion.com.py/politica/2026/12/21/alemania-destina-465000-euros-en-ayuda-humanitaria-para-paraguay/"
+        "name": "Última Hora",
+        "url": "https://www.ultimahora.com/embajada-de-taiwan-anuncia-convocatoria-de-becas-de-grado-y-posgrado-para-el-2027"
       }
     ]
   },
   "briefs": [
     {
-      "tag": "피해 집계",
-      "cat": "보건·교육·사회",
-      "date": "2026-12-21",
-      "title": "홍수 피해 약 4만 1천 가구·16만 명…아순시온에서만 1만 2천 가구 대피",
-      "summary": "비상사태청은 21일 피해 가구가 약 4만 1천 가구, 16만 명이라고 밝혔습니다. 집을 떠난 대피 가구와 물에 둘러싸였지만 집에 남은 피해 가구를 모두 포함한 수치입니다. 아순시온에서는 약 1만 2천 가구가 집을 떠나 일주일 전의 두 배가 됐고, 대피는 중산층·중상류층 지역으로도 번졌습니다. 강은 이날 8.50m로 재난 수준입니다.",
+      "tag": "국채",
+      "cat": "경제·금융",
+      "date": "2026-12-22",
+      "title": "재정장관 '1~2월 중 20억 달러 국제채 발행'…올해 재정적자는 GDP 3.6%로 마감 전망",
+      "summary": "블룸버그 보도를 인용한 기사에 따르면 경제재정부 장관은 2027년 1~2월에 약 20억 달러의 국제 채권을 발행할 준비를 하고 있다고 밝혔습니다. 여기에 다자기관 대출이 더해진다고 합니다. 올해 재정적자는 GDP의 3.6%로 끝날 것이라고 확인했습니다. 우에노 사태에 대한 책임은 피했다고 기사는 전합니다.",
       "source": {
-        "name": "La Nación",
-        "url": "https://www.lanacion.com.py/politica/2026/12/21/inundaciones-afectan-a-160000-personas-y-ponen-en-alerta-a-varias-ciudades/"
+        "name": "Última Hora",
+        "url": "https://www.ultimahora.com/mef-prepara-emision-de-bonos-globales-por-usd-2-000-millones-para-principios-de-2027"
       }
     },
     {
-      "tag": "투자 분쟁",
+      "tag": "금융",
       "cat": "경제·금융",
-      "date": "2026-12-21",
-      "title": "영국 에너지 기업 아토메, 국제투자분쟁해결센터에 중재 신청 예고…'마지막 기회'",
-      "summary": "아토메는 3개월의 우호적 협의 기간이 끝났다며 6월 특별 전력 공급 제도를 폐지한 파라과이에 대해 중재를 신청할 수 있다고 밝혔습니다. 1월 중순에 국제투자분쟁해결센터(ICSID)에 신청서를 낼 계획이며 상당한 손해배상을 청구할 방침입니다. 그 전에 정부가 합의안을 낼 '마지막 기회'를 주겠다고 했습니다.",
+      "date": "2026-12-22",
+      "title": "중앙은행, 폭풍·우에노 피해자 대출 갱신·재융자·재조정 예외 조치",
+      "summary": "중앙은행은 폭풍과 우에노은행 정리 절차의 직간접 영향을 받은 개인과 기업의 대출 갱신, 재융자, 재구조화를 쉽게 하는 예외 조치를 승인했습니다. 생산자 단체와 농촌연합 등의 요청에 따른 것입니다. 엘니뇨와 홍수가 농업뿐 아니라 산업·상업·서비스업의 상환 능력도 일시적으로 해칠 수 있다고 판단했습니다.",
+      "source": {
+        "name": "ABC Color",
+        "url": "https://www.abc.com.py/economia/2026/12/22/bcp-habilita-refinanciacion-de-creditos-para-afectados-por-temporales-y-caso-ueno-bank/"
+      }
+    },
+    {
+      "tag": "지방 재정",
+      "cat": "정치·외교",
+      "date": "2026-12-22",
+      "title": "정부, 77개 지자체에 로열티 1,420억 과라니 이전…첫날 326억 집행",
+      "summary": "대통령은 홍수 대응을 위해 21일부터 로열티 1,420억 과라니(약 2,290만 달러)를 지자체에 풀겠다고 발표했습니다. 첫날 326억 과라니(약 530만 달러)가 지급됐습니다. 국가비상법 7757/2026에 근거합니다.",
+      "source": {
+        "name": "Última Hora",
+        "url": "https://www.ultimahora.com/gobierno-va-a-transferir-mas-de-g-142-000-millones-en-royalties-a-77-municipios"
+      }
+    },
+    {
+      "tag": "상수도",
+      "cat": "인프라·디지털",
+      "date": "2026-12-22",
+      "title": "콘셉시온 상수도 정수장 침수로 가동 중단…주민 4만 명 식수 끊겨",
+      "summary": "파라과이강 역대급 홍수로 콘셉시온 정수장이 화요일 아침부터 멈췄고 도시 전체에 식수 공급이 끊겼다고 기사는 전합니다. 영향을 받는 주민은 약 4만 명으로 소개됩니다. 아순시온 정수장은 계속 가동 중입니다.",
+      "source": {
+        "name": "Última Hora",
+        "url": "https://www.ultimahora.com/inundacion-historica-en-concepcion-deja-a-essap-fuera-de-servicio-y-familias-se-quedan-sin-agua-potable"
+      }
+    },
+    {
+      "tag": "도로",
+      "cat": "생활·일정",
+      "date": "2026-12-22",
+      "title": "아맘바이, 다리 약 20곳 붕괴로 고립…주지사 '매우 위중'",
+      "summary": "주지사는 방송 인터뷰에서 주 전체에서 약 20개 다리가 무너졌다고 밝혔습니다. 세로 코라, 벨라비스타 노르테, 카피탄 바도 등이 해당하며 수도와 연결하는 주요 통로인 네아 개울 다리가 가장 위중합니다. 공공사업부가 복구 중이며 오늘 밤이나 내일 재개통될 수 있다고 했습니다.",
       "source": {
         "name": "Diario HOY",
-        "url": "https://www.hoy.com.py/nacionales/2026/12/21/atome-anuncia-arbitraje-contra-paraguay-pero-da-una-ultima-oportunidad"
+        "url": "https://www.hoy.com.py/nacionales/2026/12/22/amambay-aislada-por-las-inundaciones-y-el-derrumbe-de-mas-de-20-puentes"
       }
     },
     {
-      "tag": "수출",
-      "cat": "경제·금융",
-      "date": "2026-12-21",
-      "title": "마킬라 수출 11월까지 14.3억 달러, 사상 최고…작년보다 23% 증가",
-      "summary": "마킬라 수출업 위원회는 1~11월 수출이 14억 3천만 달러로 전년 같은 기간보다 23% 늘었다고 밝혔습니다. 자동차 부품이 30%로 가장 많고 의류·섬유 16%, 음료, 알루미늄이 뒤를 이었습니다. 11월 말 일자리는 35,840개이고 11월 한 달 수출은 1억 3,100만 달러입니다.",
+      "tag": "날씨",
+      "cat": "생활·일정",
+      "date": "2026-12-22",
+      "title": "12월 8일급 슈퍼셀 폭풍, 남부·동부로…최대 48시간 지속 가능",
+      "summary": "항만청의 한 엔지니어는 대규모 폭풍 슈퍼셀이 남쪽과 동쪽으로 접근 중이라고 경고했습니다. 12월 8일 아순시온을 덮친 폭풍과 비슷하고 강한 비, 돌풍, 낙뢰가 최대 48시간 이어질 수 있다고 합니다. 시우다드 델 에스테도 영향을 받을 수 있다고 했습니다.",
       "source": {
         "name": "La Nación",
-        "url": "https://www.lanacion.com.py/negocios/2026/12/21/maquila-alcanza-exportaciones-record-por-usd-1430-millones-y-crece-un-23-hasta-noviembre/"
-      }
-    },
-    {
-      "tag": "수위 전망",
-      "cat": "생활·일정",
-      "date": "2026-12-21",
-      "title": "아순시온 강 28일 9.95m 전망…1983년 기록 9.01m 넘고 1만 5천 명 이주 가능",
-      "summary": "대통령실이 공개한 수문 모델은 12월 28일 아순시온에서 최고 9.95m를 예상합니다. 1983년 기록 9.01m를 약 1m 넘는 수치입니다. 21일 아침 수위는 8.50m였고 시는 코스타네라 전역의 세 번째 대규모 대피를 경고했습니다. 주말에 다시 폭풍이 오면 유량이 더 늘 수 있다고 합니다.",
-      "source": {
-        "name": "ABC Color",
-        "url": "https://www.abc.com.py/nacionales/2026/12/21/rio-paraguay-amenaza-con-llegar-a-995-metros-y-obligaria-a-reubicar-a-15000-personas-en-asuncion/"
-      }
-    },
-    {
-      "tag": "폭염",
-      "cat": "생활·일정",
-      "date": "2026-12-21",
-      "title": "성탄 연휴 최고 42~43도 폭염 예보…22~25일 고온 다습",
-      "summary": "기상수문청은 22일부터 25일까지 최고기온이 42~43도에 이르고 습도가 높아 체감온도는 더 오를 것이라는 특별 보고서를 냈습니다. 노체부에나와 성탄절에 전국이 영향을 받아 폭염이 될 수 있습니다. 북쪽에서 중간 정도의 강한 바람이 불고 비 가능성은 낮습니다.",
-      "source": {
-        "name": "La Nación",
-        "url": "https://www.lanacion.com.py/pais/2026/12/21/meteorologia-pronostica-maximas-de-hasta-43-grados-y-posible-ola-de-calor-durante-navidad/"
-      }
-    },
-    {
-      "tag": "물가",
-      "cat": "생활·일정",
-      "date": "2026-12-21",
-      "title": "수입 과일·채소 공급 우려…연말 수요 앞두고 가격 오를 수 있어",
-      "summary": "청과 수입상 단체는 수입 제한과 물류 어려움으로 아바스토 시장의 청과 물량이 걱정이라고 밝혔습니다. 연말 수요가 늘어 소비자 가격에도 영향이 있을 수 있다고 경고했습니다.",
-      "source": {
-        "name": "ABC Color",
-        "url": "https://www.abc.com.py/economia/2026/12/21/que-pasa-con-las-frutas-y-verduras-importadores-advierten-sobre-el-abastecimiento/"
+        "url": "https://www.lanacion.com.py/pais/2026/12/22/temporal-similar-al-del-8-de-diciembre-afectaria-al-sur-y-este-del-pais-en-los-proximos-dias/"
       }
     }
   ],
   "context": [
     {
-      "title": "ICSID 중재란",
-      "text": "기사에 따르면 아토메는 국제투자분쟁해결센터(CIADI, ICSID)에 중재를 신청하겠다고 했습니다. 이 센터는 외국인 투자자와 국가 사이의 분쟁을 다룹니다. 이번 분쟁은 6월 특별 전력 공급 제도 폐지가 발단입니다. 실제 신청과 결과는 아직 정해지지 않았습니다.",
+      "title": "재정적자 숫자, 기준 시점 확인",
+      "text": "12월 16일 호 기사는 1~11월 누적 적자를 GDP 2.4%로 소개했고, 이번 기사는 장관이 올해 말 3.6%로 끝날 것이라고 말했다고 전합니다. 두 수치는 기준 시점이 달라 같은 지표인지 따로 확인해야 합니다.",
       "source": {
-        "name": "Diario HOY",
-        "url": "https://www.hoy.com.py/nacionales/2026/12/21/atome-anuncia-arbitraje-contra-paraguay-pero-da-una-ultima-oportunidad"
+        "name": "Última Hora",
+        "url": "https://www.ultimahora.com/mef-prepara-emision-de-bonos-globales-por-usd-2-000-millones-para-principios-de-2027"
       }
     },
     {
-      "title": "수치로 보는 홍수 피해",
-      "text": "비상사태청 집계가 독일 지원 기사에서는 40,769가구, 다른 기사에서는 약 4만 1천 가구와 16만 명으로 나옵니다. 이처럼 같은 날 기사끼리 표현이 다릅니다. 반올림 차이일 수 있으나 집계 기준 시점이 다를 수 있어 공식 발표를 따로 확인해야 합니다.",
+      "title": "대출 재조정이란",
+      "text": "기사에 따르면 중앙은행은 대출 갱신, 재융자, 재구조화를 쉽게 하는 예외 조치를 승인했습니다. 상환 능력이 일시적으로 떨어진 채무자에게 상환 조건을 다시 정할 여지를 주는 조치입니다. 구체적 기준과 적용 기간은 기사에 자세히 나오지 않아 따로 확인이 필요합니다.",
       "source": {
-        "name": "La Nación",
-        "url": "https://www.lanacion.com.py/politica/2026/12/21/inundaciones-afectan-a-160000-personas-y-ponen-en-alerta-a-varias-ciudades/"
+        "name": "ABC Color",
+        "url": "https://www.abc.com.py/economia/2026/12/22/bcp-habilita-refinanciacion-de-creditos-para-afectados-por-temporales-y-caso-ueno-bank/"
       }
     }
   ],
   "watch": [
     {
-      "title": "아순시온 수위 28일 전망",
-      "text": "9.95m 전망이 맞는지 보고 대피 규모를 확인합니다.",
+      "title": "국제채 발행",
+      "text": "1~2월 20억 달러 규모 발행 일정과 조건을 지켜봅니다.",
       "source": {
-        "name": "ABC Color",
-        "url": "https://www.abc.com.py/nacionales/2026/12/21/rio-paraguay-amenaza-con-llegar-a-995-metros-y-obligaria-a-reubicar-a-15000-personas-en-asuncion/"
+        "name": "Última Hora",
+        "url": "https://www.ultimahora.com/mef-prepara-emision-de-bonos-globales-por-usd-2-000-millones-para-principios-de-2027"
       }
     },
     {
-      "title": "아토메 중재 신청",
-      "text": "1월 중순 신청 전에 정부가 합의안을 내는지 봅니다.",
+      "title": "콘셉시온 식수 복구",
+      "text": "정수장이 다시 가동되는 시점을 확인합니다.",
       "source": {
-        "name": "Diario HOY",
-        "url": "https://www.hoy.com.py/nacionales/2026/12/21/atome-anuncia-arbitraje-contra-paraguay-pero-da-una-ultima-oportunidad"
+        "name": "Última Hora",
+        "url": "https://www.ultimahora.com/inundacion-historica-en-concepcion-deja-a-essap-fuera-de-servicio-y-familias-se-quedan-sin-agua-potable"
       }
     },
     {
-      "title": "성탄 폭염",
-      "text": "42~43도 예보가 대피소 보건 문제에 어떤 영향을 주는지 봅니다.",
+      "title": "슈퍼셀 폭풍 피해",
+      "text": "남부와 동부의 폭풍 피해와 강 수위에 미치는 영향을 봅니다.",
       "source": {
         "name": "La Nación",
-        "url": "https://www.lanacion.com.py/pais/2026/12/21/meteorologia-pronostica-maximas-de-hasta-43-grados-y-posible-ola-de-calor-durante-navidad/"
+        "url": "https://www.lanacion.com.py/pais/2026/12/22/temporal-similar-al-del-8-de-diciembre-afectaria-al-sur-y-este-del-pais-en-los-proximos-dias/"
       }
     }
   ],
   "phrases": {
-    "theme": "숫자·날짜·금액 읽기 / 음식 알레르기·입맛",
-    "intro": "금액과 날짜, 시간을 말하고 확인하는 세 문장과, 식당에서 알레르기와 입맛을 전하는 세 문장입니다.",
+    "theme": "동의와 반대 표현 / 휴대폰·인터넷·배달",
+    "intro": "회의에서 동의하고 정중하게 이견을 내는 세 문장과, 인터넷·데이터·배달 문제를 말하는 세 문장입니다.",
     "items": [
       {
-        "es": "El total asciende a ciento veinte millones de guaraníes.",
-        "en": "The total comes to one hundred twenty million guaraníes.",
-        "ko": "합계는 1억 2천만 과라니입니다.",
-        "when": "예산이나 금액을 구두로 확인할 때",
+        "es": "Estoy de acuerdo con la propuesta en general.",
+        "en": "I agree with the proposal in general.",
+        "ko": "제안에 대체로 동의합니다.",
+        "when": "회의에서 큰 틀에서 찬성할 때",
         "kind": "업무",
-        "blank": "asciende",
-        "tip": "ascender a는 '(합계가) ~에 이르다'입니다. 억 단위는 millones로 세어 ciento veinte millones처럼 말합니다."
+        "blank": "acuerdo",
+        "tip": "estar de acuerdo con는 '~에 동의하다'입니다. en general을 붙이면 세부에는 유보가 있다는 뉘앙스가 됩니다."
       },
       {
-        "es": "La reunión es el martes veintidós a las diez y media.",
-        "en": "The meeting is on Tuesday the twenty-second at ten thirty.",
-        "ko": "회의는 22일 화요일 10시 30분입니다.",
-        "when": "날짜와 시간을 확인할 때",
+        "es": "Entiendo su punto, pero tengo una duda sobre el plazo.",
+        "en": "I understand your point, but I have a question about the timeline.",
+        "ko": "말씀은 이해하지만 기한에 의문이 있습니다.",
+        "when": "정중하게 이견을 낼 때",
         "kind": "업무",
-        "blank": "veintidós",
-        "tip": "날짜는 el + 요일 + 숫자로 말합니다. y media는 '30분', y cuarto는 '15분'입니다."
+        "blank": "duda",
+        "tip": "tengo una duda는 '의문이 있다'로 반대를 부드럽게 시작하는 표현입니다. plazo는 기한입니다."
       },
       {
-        "es": "¿Me puede repetir la cifra más despacio, por favor?",
-        "en": "Can you repeat the figure more slowly, please?",
-        "ko": "그 숫자를 더 천천히 다시 말씀해 주시겠어요?",
-        "when": "숫자를 잘못 들었을 때",
+        "es": "No estoy seguro de que sea viable con este presupuesto.",
+        "en": "I'm not sure it's feasible with this budget.",
+        "ko": "이 예산으로 가능할지 확신이 서지 않습니다.",
+        "when": "예산에 대한 우려를 표현할 때",
         "kind": "업무",
-        "blank": "cifra",
-        "tip": "más despacio는 '더 천천히'입니다. 큰 숫자는 메모하며 되묻는 것이 실수를 줄입니다."
+        "blank": "viable",
+        "tip": "no estoy seguro de que 뒤에는 접속법(sea)이 옵니다. viable은 '실현 가능한'입니다."
       },
       {
-        "es": "Soy alérgico a los mariscos. ¿Este plato los lleva?",
-        "en": "I'm allergic to shellfish. Does this dish contain them?",
-        "ko": "저는 해산물 알레르기가 있어요. 이 요리에 들어가나요?",
-        "when": "식당에서 알레르기를 알릴 때",
+        "es": "¿Tienen wifi gratis? Se me acabaron los datos.",
+        "en": "Do you have free wifi? I ran out of data.",
+        "ko": "무료 와이파이 있나요? 데이터를 다 썼어요.",
+        "when": "카페에서 인터넷을 쓸 때",
         "kind": "생활",
-        "blank": "alérgico",
-        "tip": "alérgico a + 명사입니다. 여성이면 alérgica입니다. llevar는 음식에 '들어 있다'는 뜻으로도 씁니다."
+        "blank": "datos",
+        "tip": "Se me acabaron은 '(나도 모르게) 다 떨어졌다'를 뜻하는 se 구문입니다. datos는 모바일 데이터입니다."
       },
       {
-        "es": "No como carne de cerdo. ¿Podría pedirlo sin eso?",
-        "en": "I don't eat pork. Could I order it without that?",
-        "ko": "저는 돼지고기를 안 먹어요. 그것 없이 주문할 수 있나요?",
-        "when": "메뉴에서 재료를 빼 달라고 할 때",
+        "es": "Pedí la comida por delivery, pero todavía no llega.",
+        "en": "I ordered the food for delivery, but it still hasn't arrived.",
+        "ko": "배달로 음식을 주문했는데 아직 안 와요.",
+        "when": "배달이 늦을 때",
         "kind": "생활",
-        "blank": "cerdo",
-        "tip": "sin + 명사로 '~ 없이'를 말합니다. 파라과이 음식에는 고기가 많이 들어가 미리 묻는 편이 안전합니다."
+        "blank": "delivery",
+        "tip": "파라과이에서는 delivery를 그대로 씁니다. todavía no llega는 '아직 도착하지 않았다'입니다."
       },
       {
-        "es": "Me gusta, pero prefiero que no sea muy picante.",
-        "en": "I like it, but I'd prefer it not to be very spicy.",
-        "ko": "맛있지만 너무 맵지 않았으면 좋겠어요.",
-        "when": "입맛을 말하며 조절을 부탁할 때",
+        "es": "Se cortó el internet con la tormenta. ¿Podés revisar el módem?",
+        "en": "The internet went out with the storm. Can you check the modem?",
+        "ko": "폭풍 때문에 인터넷이 끊겼어요. 모뎀을 확인해 주실 수 있나요?",
+        "when": "이웃이나 기사에게 인터넷 문제를 말할 때",
         "kind": "생활",
-        "blank": "picante",
-        "tip": "prefiero que 뒤에는 접속법(sea)이 옵니다. 한국 음식의 매운맛 표현에도 muy picante를 그대로 씁니다."
+        "blank": "módem",
+        "tip": "Podés는 파라과이식 vos 활용형입니다. 공식 자리에서는 ¿Puede revisar el módem?이 무난합니다."
       }
     ]
   },
   "guarani": {
-    "word": "Heẽ",
-    "say": "헤엥",
-    "meaning": "네(긍정)",
-    "reply": "Nahániri",
-    "reply_ko": "아니요",
-    "use": "과라니어의 '네'와 '아니요'입니다. 스페인어 sí, no와 섞어 일상에서 자주 씁니다."
+    "word": "Ko'ẽrõ",
+    "say": "코에로",
+    "meaning": "내일",
+    "reply": "Ko'ẽrõ peve",
+    "reply_ko": "내일까지(내일 봐요)",
+    "use": "헤어질 때 약속을 확인하는 인사로 씁니다. 스페인어 hasta mañana와 같은 구조입니다."
   },
   "speaking": [
     {
-      "ko": "합계 금액을 확인해 말하기",
-      "es": "El total asciende a ciento veinte millones de guaraníes.",
-      "en": "The total comes to one hundred twenty million guaraníes."
+      "ko": "제안에 큰 틀에서 동의하기",
+      "es": "Estoy de acuerdo con la propuesta en general.",
+      "en": "I agree with the proposal in general."
     },
     {
-      "ko": "숫자를 더 천천히 다시 말해 달라고 부탁하기",
-      "es": "¿Me puede repetir la cifra más despacio, por favor?",
-      "en": "Can you repeat the figure more slowly, please?"
+      "ko": "기한에 의문이 있다고 정중히 말하기",
+      "es": "Entiendo su punto, pero tengo una duda sobre el plazo.",
+      "en": "I understand your point, but I have a question about the timeline."
     },
     {
-      "ko": "식당에서 해산물 알레르기 알리기",
-      "es": "Soy alérgico a los mariscos. ¿Este plato los lleva?",
-      "en": "I'm allergic to shellfish. Does this dish contain them?"
+      "ko": "배달이 아직 안 왔다고 말하기",
+      "es": "Pedí la comida por delivery, pero todavía no llega.",
+      "en": "I ordered the food for delivery, but it still hasn't arrived."
     }
   ],
   "review": [
+    {
+      "es": "El total asciende a ciento veinte millones de guaraníes.",
+      "en": "The total comes to one hundred twenty million guaraníes.",
+      "ko": "합계는 1억 2천만 과라니입니다.",
+      "when": "예산이나 금액을 구두로 확인할 때",
+      "kind": "업무",
+      "blank": "asciende",
+      "tip": "ascender a는 '(합계가) ~에 이르다'입니다. 억 단위는 millones로 세어 ciento veinte millones처럼 말합니다.",
+      "d": "2026-12-22"
+    },
+    {
+      "es": "La reunión es el martes veintidós a las diez y media.",
+      "en": "The meeting is on Tuesday the twenty-second at ten thirty.",
+      "ko": "회의는 22일 화요일 10시 30분입니다.",
+      "when": "날짜와 시간을 확인할 때",
+      "kind": "업무",
+      "blank": "veintidós",
+      "tip": "날짜는 el + 요일 + 숫자로 말합니다. y media는 '30분', y cuarto는 '15분'입니다.",
+      "d": "2026-12-22"
+    },
+    {
+      "es": "¿Me puede repetir la cifra más despacio, por favor?",
+      "en": "Can you repeat the figure more slowly, please?",
+      "ko": "그 숫자를 더 천천히 다시 말씀해 주시겠어요?",
+      "when": "숫자를 잘못 들었을 때",
+      "kind": "업무",
+      "blank": "cifra",
+      "tip": "más despacio는 '더 천천히'입니다. 큰 숫자는 메모하며 되묻는 것이 실수를 줄입니다.",
+      "d": "2026-12-22"
+    },
+    {
+      "es": "Soy alérgico a los mariscos. ¿Este plato los lleva?",
+      "en": "I'm allergic to shellfish. Does this dish contain them?",
+      "ko": "저는 해산물 알레르기가 있어요. 이 요리에 들어가나요?",
+      "when": "식당에서 알레르기를 알릴 때",
+      "kind": "생활",
+      "blank": "alérgico",
+      "tip": "alérgico a + 명사입니다. 여성이면 alérgica입니다. llevar는 음식에 '들어 있다'는 뜻으로도 씁니다.",
+      "d": "2026-12-22"
+    },
+    {
+      "es": "No como carne de cerdo. ¿Podría pedirlo sin eso?",
+      "en": "I don't eat pork. Could I order it without that?",
+      "ko": "저는 돼지고기를 안 먹어요. 그것 없이 주문할 수 있나요?",
+      "when": "메뉴에서 재료를 빼 달라고 할 때",
+      "kind": "생활",
+      "blank": "cerdo",
+      "tip": "sin + 명사로 '~ 없이'를 말합니다. 파라과이 음식에는 고기가 많이 들어가 미리 묻는 편이 안전합니다.",
+      "d": "2026-12-22"
+    },
+    {
+      "es": "Me gusta, pero prefiero que no sea muy picante.",
+      "en": "I like it, but I'd prefer it not to be very spicy.",
+      "ko": "맛있지만 너무 맵지 않았으면 좋겠어요.",
+      "when": "입맛을 말하며 조절을 부탁할 때",
+      "kind": "생활",
+      "blank": "picante",
+      "tip": "prefiero que 뒤에는 접속법(sea)이 옵니다. 한국 음식의 매운맛 표현에도 muy picante를 그대로 씁니다.",
+      "d": "2026-12-22"
+    },
     {
       "es": "Quisiera abrir una cuenta en dólares, por favor.",
       "en": "I would like to open a dollar account, please.",
@@ -754,60 +814,6 @@ window.EDITION = {
       "blank": "recomienda",
       "tip": "날씨는 hace + 명사(hace calor, hace frío)로 말합니다. 오늘 기사처럼 33~38도가 되는 날 바로 쓸 수 있습니다.",
       "d": "2026-12-13"
-    },
-    {
-      "es": "Quisiera plantear una preocupación sobre el cronograma.",
-      "en": "I'd like to raise a concern about the timeline.",
-      "ko": "일정과 관련해 한 가지 우려를 말씀드리고 싶습니다.",
-      "when": "회의에서 문제를 처음 꺼낼 때",
-      "blank": "plantear",
-      "tip": "plantear = (문제·의견을) 꺼내 놓다. 영어 raise a concern과 거의 그대로 대응합니다. Quisiera는 Quiero보다 한결 부드럽습니다.",
-      "d": "2026-12-12"
-    },
-    {
-      "es": "Entiendo su pedido, pero lamentablemente no podemos hacerlo.",
-      "en": "I understand the request, but unfortunately that's not something we can do.",
-      "ko": "요청하신 취지는 이해하지만, 아쉽게도 그건 어렵습니다.",
-      "when": "요청을 정중하게 거절할 때",
-      "blank": "lamentablemente",
-      "tip": "파라과이에서는 요청을 solicitud보다 pedido라고 많이 합니다. 영어로 we cannot do it이라고 하면 퉁명스럽게 들려 that's not something we can do처럼 돌려 말합니다.",
-      "d": "2026-12-12"
-    },
-    {
-      "es": "Ese gasto no está en el acuerdo, así que no podemos cubrirlo.",
-      "en": "That cost isn't in the agreement, so we can't cover it.",
-      "ko": "그 비용은 협약에 들어 있지 않아서 저희가 부담할 수 없습니다.",
-      "when": "협약 범위 밖의 비용 요청을 거절할 때",
-      "blank": "cubrirlo",
-      "tip": "목적어 대명사 lo는 동사원형 뒤에 붙여 cubrirlo가 됩니다. 비용을 대다는 스페인어도 영어도 cubrir / cover를 씁니다.",
-      "d": "2026-12-12"
-    },
-    {
-      "es": "En vez de efectivo, preferimos apoyar con donaciones en especie.",
-      "en": "Rather than cash, we'd prefer to help with in-kind donations.",
-      "ko": "현금보다는 현물로 지원하는 쪽이 좋겠습니다.",
-      "when": "현금 지원 요청에 대안을 제시할 때",
-      "blank": "especie",
-      "tip": "en especie = 현물로. 오늘 SEN 장관이 바로 이 표현으로 현물 기부를 요청했습니다. 영어는 in kind이고, 명사 앞에서는 in-kind로 붙여 씁니다.",
-      "d": "2026-12-12"
-    },
-    {
-      "es": "Me temo que ese plazo es demasiado ajustado para nosotros.",
-      "en": "I'm afraid that deadline is a bit too tight for us.",
-      "ko": "죄송하지만 그 기한은 저희에게 너무 빠듯합니다.",
-      "when": "무리한 마감을 받았을 때",
-      "blank": "ajustado",
-      "tip": "Me temo que는 영어 I'm afraid와 똑같이 나쁜 소식 앞에 붙이는 쿠션입니다. plazo ajustado = 빠듯한 기한. 영어는 a bit을 넣어 강도를 낮추는 게 자연스럽습니다.",
-      "d": "2026-12-12"
-    },
-    {
-      "es": "¿Podríamos buscar juntos una alternativa?",
-      "en": "Could we look at some other options together?",
-      "ko": "다른 방법을 함께 찾아보면 어떨까요?",
-      "when": "거절 뒤 대화를 이어 갈 때",
-      "blank": "alternativa",
-      "tip": "거절만 하고 끝내지 말고 이 문장으로 마무리하면 관계가 상하지 않습니다. 영어로 search an alternative라고 직역하기보다 look at other options라고 합니다.",
-      "d": "2026-12-12"
     }
   ]
 };

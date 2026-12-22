@@ -11,6 +11,146 @@ window.ARCHIVE = {
  ],
  "issues": [
   {
+   "issue": 22,
+   "date": "2026-12-23",
+   "note": "오늘은 대만 대사관의 2027년 장학생 모집, 2027년 초 20억 달러 국제채 발행 계획, 중앙은행의 대출 재조정 조치, 콘셉시온 상수도 중단 소식을 담았습니다. 한국 쪽은 연합뉴스·코리아헤럴드 외에는 열리지 않았고 파라과이·코이카 관련 새 기사는 찾지 못했습니다. 표현 주제는 동의와 반대 표현, 그리고 휴대폰·인터넷·배달입니다.",
+   "news": [
+    {
+     "kind": "lead",
+     "tag": "장학",
+     "cat": "공여기관",
+     "date": "2026-12-22",
+     "title": "대만 대사관, 2027학년도 학·석·박사 장학생 모집…학부 5개·대학원 30개 과정",
+     "summary": "대만 대사관이 경제재정부, 교육과학부와 함께 2027학년도 장학생 모집을 열었다고 밝혔습니다. 대상은 과학·기술·공학·수학(STEM), 보건 등 전략 분야입니다. 학부 5개와 대학원 30개 과정(석사 27, 박사 3)이 있고 온라인 접수는 2월 3일까지입니다. 기사는 1991년부터 대만 정부가 장학 지원을 해 왔다고도 소개합니다.",
+     "url": "https://www.ultimahora.com/embajada-de-taiwan-anuncia-convocatoria-de-becas-de-grado-y-posgrado-para-el-2027",
+     "src": "Última Hora"
+    },
+    {
+     "kind": "brief",
+     "tag": "국채",
+     "cat": "경제·금융",
+     "date": "2026-12-22",
+     "title": "재정장관 '1~2월 중 20억 달러 국제채 발행'…올해 재정적자는 GDP 3.6%로 마감 전망",
+     "summary": "블룸버그 보도를 인용한 기사에 따르면 경제재정부 장관은 2027년 1~2월에 약 20억 달러의 국제 채권을 발행할 준비를 하고 있다고 밝혔습니다. 여기에 다자기관 대출이 더해진다고 합니다. 올해 재정적자는 GDP의 3.6%로 끝날 것이라고 확인했습니다. 우에노 사태에 대한 책임은 피했다고 기사는 전합니다.",
+     "url": "https://www.ultimahora.com/mef-prepara-emision-de-bonos-globales-por-usd-2-000-millones-para-principios-de-2027",
+     "src": "Última Hora"
+    },
+    {
+     "kind": "brief",
+     "tag": "금융",
+     "cat": "경제·금융",
+     "date": "2026-12-22",
+     "title": "중앙은행, 폭풍·우에노 피해자 대출 갱신·재융자·재조정 예외 조치",
+     "summary": "중앙은행은 폭풍과 우에노은행 정리 절차의 직간접 영향을 받은 개인과 기업의 대출 갱신, 재융자, 재구조화를 쉽게 하는 예외 조치를 승인했습니다. 생산자 단체와 농촌연합 등의 요청에 따른 것입니다. 엘니뇨와 홍수가 농업뿐 아니라 산업·상업·서비스업의 상환 능력도 일시적으로 해칠 수 있다고 판단했습니다.",
+     "url": "https://www.abc.com.py/economia/2026/12/22/bcp-habilita-refinanciacion-de-creditos-para-afectados-por-temporales-y-caso-ueno-bank/",
+     "src": "ABC Color"
+    },
+    {
+     "kind": "brief",
+     "tag": "지방 재정",
+     "cat": "정치·외교",
+     "date": "2026-12-22",
+     "title": "정부, 77개 지자체에 로열티 1,420억 과라니 이전…첫날 326억 집행",
+     "summary": "대통령은 홍수 대응을 위해 21일부터 로열티 1,420억 과라니(약 2,290만 달러)를 지자체에 풀겠다고 발표했습니다. 첫날 326억 과라니(약 530만 달러)가 지급됐습니다. 국가비상법 7757/2026에 근거합니다.",
+     "url": "https://www.ultimahora.com/gobierno-va-a-transferir-mas-de-g-142-000-millones-en-royalties-a-77-municipios",
+     "src": "Última Hora"
+    },
+    {
+     "kind": "brief",
+     "tag": "상수도",
+     "cat": "인프라·디지털",
+     "date": "2026-12-22",
+     "title": "콘셉시온 상수도 정수장 침수로 가동 중단…주민 4만 명 식수 끊겨",
+     "summary": "파라과이강 역대급 홍수로 콘셉시온 정수장이 화요일 아침부터 멈췄고 도시 전체에 식수 공급이 끊겼다고 기사는 전합니다. 영향을 받는 주민은 약 4만 명으로 소개됩니다. 아순시온 정수장은 계속 가동 중입니다.",
+     "url": "https://www.ultimahora.com/inundacion-historica-en-concepcion-deja-a-essap-fuera-de-servicio-y-familias-se-quedan-sin-agua-potable",
+     "src": "Última Hora"
+    },
+    {
+     "kind": "brief",
+     "tag": "도로",
+     "cat": "생활·일정",
+     "date": "2026-12-22",
+     "title": "아맘바이, 다리 약 20곳 붕괴로 고립…주지사 '매우 위중'",
+     "summary": "주지사는 방송 인터뷰에서 주 전체에서 약 20개 다리가 무너졌다고 밝혔습니다. 세로 코라, 벨라비스타 노르테, 카피탄 바도 등이 해당하며 수도와 연결하는 주요 통로인 네아 개울 다리가 가장 위중합니다. 공공사업부가 복구 중이며 오늘 밤이나 내일 재개통될 수 있다고 했습니다.",
+     "url": "https://www.hoy.com.py/nacionales/2026/12/22/amambay-aislada-por-las-inundaciones-y-el-derrumbe-de-mas-de-20-puentes",
+     "src": "Diario HOY"
+    },
+    {
+     "kind": "brief",
+     "tag": "날씨",
+     "cat": "생활·일정",
+     "date": "2026-12-22",
+     "title": "12월 8일급 슈퍼셀 폭풍, 남부·동부로…최대 48시간 지속 가능",
+     "summary": "항만청의 한 엔지니어는 대규모 폭풍 슈퍼셀이 남쪽과 동쪽으로 접근 중이라고 경고했습니다. 12월 8일 아순시온을 덮친 폭풍과 비슷하고 강한 비, 돌풍, 낙뢰가 최대 48시간 이어질 수 있다고 합니다. 시우다드 델 에스테도 영향을 받을 수 있다고 했습니다.",
+     "url": "https://www.lanacion.com.py/pais/2026/12/22/temporal-similar-al-del-8-de-diciembre-afectaria-al-sur-y-este-del-pais-en-los-proximos-dias/",
+     "src": "La Nación"
+    }
+   ],
+   "context": [
+    {
+     "title": "재정적자 숫자, 기준 시점 확인",
+     "text": "12월 16일 호 기사는 1~11월 누적 적자를 GDP 2.4%로 소개했고, 이번 기사는 장관이 올해 말 3.6%로 끝날 것이라고 말했다고 전합니다. 두 수치는 기준 시점이 달라 같은 지표인지 따로 확인해야 합니다.",
+     "url": "https://www.ultimahora.com/mef-prepara-emision-de-bonos-globales-por-usd-2-000-millones-para-principios-de-2027",
+     "src": "Última Hora"
+    },
+    {
+     "title": "대출 재조정이란",
+     "text": "기사에 따르면 중앙은행은 대출 갱신, 재융자, 재구조화를 쉽게 하는 예외 조치를 승인했습니다. 상환 능력이 일시적으로 떨어진 채무자에게 상환 조건을 다시 정할 여지를 주는 조치입니다. 구체적 기준과 적용 기간은 기사에 자세히 나오지 않아 따로 확인이 필요합니다.",
+     "url": "https://www.abc.com.py/economia/2026/12/22/bcp-habilita-refinanciacion-de-creditos-para-afectados-por-temporales-y-caso-ueno-bank/",
+     "src": "ABC Color"
+    }
+   ],
+   "theme": "동의와 반대 표현 / 휴대폰·인터넷·배달",
+   "phrases": [
+    {
+     "es": "Estoy de acuerdo con la propuesta en general.",
+     "en": "I agree with the proposal in general.",
+     "ko": "제안에 대체로 동의합니다.",
+     "when": "회의에서 큰 틀에서 찬성할 때",
+     "kind": "업무"
+    },
+    {
+     "es": "Entiendo su punto, pero tengo una duda sobre el plazo.",
+     "en": "I understand your point, but I have a question about the timeline.",
+     "ko": "말씀은 이해하지만 기한에 의문이 있습니다.",
+     "when": "정중하게 이견을 낼 때",
+     "kind": "업무"
+    },
+    {
+     "es": "No estoy seguro de que sea viable con este presupuesto.",
+     "en": "I'm not sure it's feasible with this budget.",
+     "ko": "이 예산으로 가능할지 확신이 서지 않습니다.",
+     "when": "예산에 대한 우려를 표현할 때",
+     "kind": "업무"
+    },
+    {
+     "es": "¿Tienen wifi gratis? Se me acabaron los datos.",
+     "en": "Do you have free wifi? I ran out of data.",
+     "ko": "무료 와이파이 있나요? 데이터를 다 썼어요.",
+     "when": "카페에서 인터넷을 쓸 때",
+     "kind": "생활"
+    },
+    {
+     "es": "Pedí la comida por delivery, pero todavía no llega.",
+     "en": "I ordered the food for delivery, but it still hasn't arrived.",
+     "ko": "배달로 음식을 주문했는데 아직 안 와요.",
+     "when": "배달이 늦을 때",
+     "kind": "생활"
+    },
+    {
+     "es": "Se cortó el internet con la tormenta. ¿Podés revisar el módem?",
+     "en": "The internet went out with the storm. Can you check the modem?",
+     "ko": "폭풍 때문에 인터넷이 끊겼어요. 모뎀을 확인해 주실 수 있나요?",
+     "when": "이웃이나 기사에게 인터넷 문제를 말할 때",
+     "kind": "생활"
+    }
+   ],
+   "guarani": {
+    "word": "Ko'ẽrõ",
+    "meaning": "내일"
+   }
+  },
+  {
    "issue": 21,
    "date": "2026-12-22",
    "note": "오늘은 독일의 46만 5천 유로 인도적 지원, 피해 16만 명으로 늘어난 홍수 현황, 아순시온 수위 9.95m 전망, 성탄절 40도 넘는 폭염 예보를 담았습니다. 한국 쪽은 연합뉴스·코리아헤럴드 외에는 열리지 않았고 파라과이·코이카 관련 새 기사는 찾지 못했습니다. 표현 주제는 숫자·날짜·금액 읽기, 그리고 음식 알레르기·입맛입니다.",
@@ -2289,6 +2429,66 @@ window.ARCHIVE = {
  ],
  "db": [
   {
+   "es": "Estoy de acuerdo con la propuesta en general.",
+   "en": "I agree with the proposal in general.",
+   "ko": "제안에 대체로 동의합니다.",
+   "when": "회의에서 큰 틀에서 찬성할 때",
+   "tip": "estar de acuerdo con는 '~에 동의하다'입니다. en general을 붙이면 세부에는 유보가 있다는 뉘앙스가 됩니다.",
+   "kind": "업무",
+   "d": "2026-12-23",
+   "theme": "동의와 반대 표현 / 휴대폰·인터넷·배달"
+  },
+  {
+   "es": "Entiendo su punto, pero tengo una duda sobre el plazo.",
+   "en": "I understand your point, but I have a question about the timeline.",
+   "ko": "말씀은 이해하지만 기한에 의문이 있습니다.",
+   "when": "정중하게 이견을 낼 때",
+   "tip": "tengo una duda는 '의문이 있다'로 반대를 부드럽게 시작하는 표현입니다. plazo는 기한입니다.",
+   "kind": "업무",
+   "d": "2026-12-23",
+   "theme": "동의와 반대 표현 / 휴대폰·인터넷·배달"
+  },
+  {
+   "es": "No estoy seguro de que sea viable con este presupuesto.",
+   "en": "I'm not sure it's feasible with this budget.",
+   "ko": "이 예산으로 가능할지 확신이 서지 않습니다.",
+   "when": "예산에 대한 우려를 표현할 때",
+   "tip": "no estoy seguro de que 뒤에는 접속법(sea)이 옵니다. viable은 '실현 가능한'입니다.",
+   "kind": "업무",
+   "d": "2026-12-23",
+   "theme": "동의와 반대 표현 / 휴대폰·인터넷·배달"
+  },
+  {
+   "es": "¿Tienen wifi gratis? Se me acabaron los datos.",
+   "en": "Do you have free wifi? I ran out of data.",
+   "ko": "무료 와이파이 있나요? 데이터를 다 썼어요.",
+   "when": "카페에서 인터넷을 쓸 때",
+   "tip": "Se me acabaron은 '(나도 모르게) 다 떨어졌다'를 뜻하는 se 구문입니다. datos는 모바일 데이터입니다.",
+   "kind": "생활",
+   "d": "2026-12-23",
+   "theme": "동의와 반대 표현 / 휴대폰·인터넷·배달"
+  },
+  {
+   "es": "Pedí la comida por delivery, pero todavía no llega.",
+   "en": "I ordered the food for delivery, but it still hasn't arrived.",
+   "ko": "배달로 음식을 주문했는데 아직 안 와요.",
+   "when": "배달이 늦을 때",
+   "tip": "파라과이에서는 delivery를 그대로 씁니다. todavía no llega는 '아직 도착하지 않았다'입니다.",
+   "kind": "생활",
+   "d": "2026-12-23",
+   "theme": "동의와 반대 표현 / 휴대폰·인터넷·배달"
+  },
+  {
+   "es": "Se cortó el internet con la tormenta. ¿Podés revisar el módem?",
+   "en": "The internet went out with the storm. Can you check the modem?",
+   "ko": "폭풍 때문에 인터넷이 끊겼어요. 모뎀을 확인해 주실 수 있나요?",
+   "when": "이웃이나 기사에게 인터넷 문제를 말할 때",
+   "tip": "Podés는 파라과이식 vos 활용형입니다. 공식 자리에서는 ¿Puede revisar el módem?이 무난합니다.",
+   "kind": "생활",
+   "d": "2026-12-23",
+   "theme": "동의와 반대 표현 / 휴대폰·인터넷·배달"
+  },
+  {
    "es": "El total asciende a ciento veinte millones de guaraníes.",
    "en": "The total comes to one hundred twenty million guaraníes.",
    "ko": "합계는 1억 2천만 과라니입니다.",
@@ -3600,6 +3800,12 @@ window.ARCHIVE = {
   }
  ],
  "gua": [
+  {
+   "word": "Ko'ẽrõ",
+   "say": "코에로",
+   "meaning": "내일",
+   "d": "2026-12-23"
+  },
   {
    "word": "Heẽ",
    "say": "헤엥",
